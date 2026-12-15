@@ -1,0 +1,906 @@
+[
+  {
+    "id": 19,
+    "name": "Fruit Salad",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/fruit-salad.jpg",
+    "description": "Refreshing bowl of seasonal diced apples, pomegranates, sweet kiwi, and oranges with mint and lime."
+  },
+  {
+    "id": 20,
+    "name": "Sprouts Salad",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Sprout-Salad.jpg",
+    "description": "Crunchy sprouted green moong beans tossed with diced cucumbers, tomatoes, chaat masala, and lemon."
+  },
+  {
+    "id": 21,
+    "name": "Roasted Chana",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/roasted-chana.jpg",
+    "description": "Crunchy dry-roasted chickpeas tossed in aromatic turmeric, rock salt, and roasted cumin powder."
+  },
+  {
+    "id": 22,
+    "name": "Mixed Nuts",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/mixed-nuts.jpg",
+    "description": "Nutrient-rich powerhouse blend of raw almonds, walnut halves, pistachios, and pumpkin seeds."
+  },
+  {
+    "id": 23,
+    "name": "Yogurt with Fruits",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/yogurt-with-fruit.jpg",
+    "description": "Probiotic creamy Greek yogurt layered with wild blueberries, sliced strawberries, and a touch of raw honey."
+  },
+  {
+    "id": 24,
+    "name": "Boiled Egg Chaat",
+    "category": "Snacks",
+    "dietary_type": "Eggetarian",
+    "image_url": "/images/recipes/snacks/boiled-egg-chart.jpg",
+    "description": "Hard-boiled farm eggs sliced and seasoned with crunchy onions, green chilies, chaat masala, and lemon."
+  },
+  {
+    "id": 217,
+    "name": "Apple Peanut Butter Bites",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/apple-peanut-bites.jpg",
+    "description": "Fresh apple slices topped with peanut butter for a quick and filling snack."
+  },
+  {
+    "id": 218,
+    "name": "Cucumber Hummus Sticks",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/cucumber-hummus-sticks.png",
+    "description": "Crunchy cucumber sticks served with creamy chickpea hummus."
+  },
+  {
+    "id": 219,
+    "name": "Banana Oat Energy Balls",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Banana -Oat -Energy-balls.jpg",
+    "description": "No-bake snack balls made with banana, oats and peanut butter."
+  },
+  {
+    "id": 220,
+    "name": "Masala Sweet Corn",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/masala-corn-sweet-corn.jpg",
+    "description": "Boiled sweet corn tossed with lemon juice and mild Indian spices."
+  },
+  {
+    "id": 221,
+    "name": "Carrot Cucumber Salad",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/carrot-cucumber-salad.jpg",
+    "description": "A refreshing raw vegetable salad with lemon dressing."
+  },
+  {
+    "id": 222,
+    "name": "Roasted Pumpkin Seeds",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/roasted-pumpkin-seeds.jpg",
+    "description": "Crunchy pumpkin seeds roasted with a light seasoning."
+  },
+  {
+    "id": 223,
+    "name": "Greek Yogurt Berry Bowl",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/greek-yogurt-berry-bowl.png",
+    "description": "A creamy yogurt snack topped with fresh berries."
+  },
+  {
+    "id": 224,
+    "name": "Spiced Roasted Makhana",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Spiced -Roasted -Makhana.jpg",
+    "description": "Light and crunchy fox nuts roasted with turmeric and black pepper."
+  },
+  {
+    "id": 225,
+    "name": "Boiled Chana Chaat",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Boiled -Chana -Chaat.jpg",
+    "description": "A tangy chickpea snack mixed with onion, tomato and lemon."
+  },
+  {
+    "id": 226,
+    "name": "Avocado Whole Wheat Toast",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Avocado -Whole -Wheat -Toast.jpg",
+    "description": "Whole wheat toast topped with mashed avocado and lemon seasoning."
+  },
+  {
+    "id": 227,
+    "name": "Sprouted Moong Salad",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/moongdal-salad.jpg",
+    "description": "A refreshing salad made with sprouted green gram, cucumber, tomato and lemon."
+  },
+  {
+    "id": 228,
+    "name": "Sweet Potato Chaat",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Sweet-Potato-Chaat.jpg",
+    "description": "Boiled sweet potato cubes tossed with lemon juice and mild Indian spices."
+  },
+  {
+    "id": 229,
+    "name": "Paneer Cucumber Bites",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/paneer-cucumber-bites.jpg",
+    "description": "Fresh cucumber rounds topped with lightly seasoned paneer cubes."
+  },
+  {
+    "id": 230,
+    "name": "Baked Vegetable Cutlets",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Baked -Vegetable -Cutlets.jpg",
+    "description": "Oven-baked cutlets prepared with potato, carrot, peas and mild spices."
+  },
+  {
+    "id": 231,
+    "name": "Papaya Lime Fruit Bowl",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/papaya-lime-fruit-bowl.jpg",
+    "description": "A simple fruit snack made with ripe papaya and fresh lime juice."
+  },
+  {
+    "id": 232,
+    "name": "Besan Vegetable Pancakes",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/basen-veg-pancake.png",
+    "description": "Savoury gram flour pancakes mixed with onion, carrot and fresh coriander."
+  },
+  {
+    "id": 233,
+    "name": "Date Almond Snack Balls",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Date -Almond -Snack -Balls.jpg",
+    "description": "Naturally sweet snack balls made with dates and almonds."
+  },
+  {
+    "id": 234,
+    "name": "Tomato Cucumber Bruschetta",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/tomato-cucumber-bruschetta.png",
+    "description": "Toasted bread topped with fresh tomato, cucumber and herbs."
+  },
+  {
+    "id": 235,
+    "name": "Steamed Corn Peas Chaat",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Steamed -Corn -Peas -Chaat.jpg",
+    "description": "A colourful snack combining sweet corn and green peas with lemon seasoning."
+  },
+  {
+    "id": 236,
+    "name": "Egg Vegetable Muffins",
+    "category": "Snacks",
+    "dietary_type": "Eggetarian",
+    "image_url": "/images/recipes/snacks/egg-vegetable-muffins.jpg",
+    "description": "Small baked egg muffins containing spinach, carrot and mild seasoning."
+  },
+  {
+    "id": 237,
+    "name": "Steamed Vegetable Dhokla",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Steamed- Vegetable -Dhokla.jpg",
+    "description": "Soft and fluffy steamed gram flour snack seasoned with mild spices."
+  },
+  {
+    "id": 238,
+    "name": "Ragi Banana Mini Pancakes",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Ragi-Banana-Pancakes.jpg",
+    "description": "Small pancakes prepared with finger millet flour and ripe banana."
+  },
+  {
+    "id": 239,
+    "name": "Mint Yogurt Cucumber Dip",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/cucumber-mint-yoghurt-dip.jpg",
+    "description": "A cooling yogurt dip with cucumber and fresh mint served as a light snack."
+  },
+  {
+    "id": 240,
+    "name": "Baked Cinnamon Apple",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Baked -Cinnamon -Apple.jpg",
+    "description": "Warm baked apple pieces seasoned with cinnamon for a naturally sweet snack."
+  },
+  {
+    "id": 241,
+    "name": "Tofu Vegetable Lettuce Cups",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/tofu-vegetable-lettuce-cups.jpg",
+    "description": "Fresh lettuce cups filled with lightly seasoned tofu and chopped vegetables."
+  },
+  {
+    "id": 242,
+    "name": "Roasted Spiced Chickpeas",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Roasted -Spiced -Chickpeas.jpeg",
+    "description": "Crunchy oven-roasted chickpeas seasoned with turmeric and pepper."
+  },
+  {
+    "id": 243,
+    "name": "Watermelon Mint Bowl",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/watermelon-mint-bowl.jpg",
+    "description": "A refreshing fruit snack combining watermelon cubes and fresh mint."
+  },
+  {
+    "id": 244,
+    "name": "Spinach Corn Mini Pancakes",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Corn-Spinach-Pancakes.jpg",
+    "description": "Small savoury pancakes prepared with gram flour, spinach and sweet corn."
+  },
+  {
+    "id": 245,
+    "name": "Cottage Cheese Pineapple Bowl",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/cottage-cheese-pineapple-bowl.jpg",
+    "description": "A sweet and savoury snack combining cottage cheese and fresh pineapple."
+  },
+  {
+    "id": 246,
+    "name": "Baked Beetroot Chips",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Baked -Beetroot -Chips.png",
+    "description": "Thin beetroot slices baked until crisp for a colourful vegetable snack."
+  },
+  {
+    "id": 247,
+    "name": "Cucumber Hummus Bites",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/cucumber-hummus-bites.png",
+    "description": "Fresh cucumber rounds topped with homemade chickpea hummus."
+  },
+  {
+    "id": 248,
+    "name": "Baked Sweet Potato Wedges",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Baked -Sweet -Potato -Wedges.jpg",
+    "description": "Oven-baked sweet potato wedges seasoned with herbs and spices."
+  },
+  {
+    "id": 249,
+    "name": "Steamed Corn Chaat",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Steamed -Corn -Chaat.jpg",
+    "description": "A refreshing sweet corn snack mixed with vegetables, lemon, and spices."
+  },
+  {
+    "id": 250,
+    "name": "Green Moong Sprout Tikki",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Green -Moong -Sprout -Tikki.jpg",
+    "description": "Shallow-cooked patties prepared with green gram sprouts and mild spices."
+  },
+  {
+    "id": 251,
+    "name": "Apple Cinnamon Rice Cakes",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/apple-ricecake.png",
+    "description": "Light rice cakes topped with fresh apple slices and cinnamon."
+  },
+  {
+    "id": 252,
+    "name": "Carrot Cucumber Yogurt Dip",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/carrot-cucumber-yogurt-dip.jpg",
+    "description": "A cooling yogurt dip with grated carrot, cucumber, and herbs."
+  },
+  {
+    "id": 253,
+    "name": "Roasted Makhana Masala",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/spicy-masala-makhana.jpg",
+    "description": "Crunchy fox nuts roasted with mild spices for a light snack."
+  },
+  {
+    "id": 254,
+    "name": "Banana Oat Energy Bites",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/banana-oat-energy-bites.jpg",
+    "description": "No-bake snack bites made with banana, oats, and seeds."
+  },
+  {
+    "id": 255,
+    "name": "Tomato Avocado Toast Bites",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/tomato-avocado-toast.jpg",
+    "description": "Small whole-grain toast pieces topped with mashed avocado and fresh tomato."
+  },
+  {
+    "id": 256,
+    "name": "Steamed Vegetable Rice Balls",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Steamed -Vegetable -Rice -Balls.jpg",
+    "description": "Soft rice balls mixed with finely chopped vegetables and mild spices."
+  },
+  {
+    "id": 257,
+    "name": "Papaya Lime Fruit Cups",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/papaya-lime-fruit-cups.jpg",
+    "description": "Fresh papaya cubes served with lime juice and a hint of mint."
+  },
+  {
+    "id": 258,
+    "name": "Baked Chickpea Crunch",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Baked -Chickpea -Crunch.jpg",
+    "description": "Crispy oven-roasted chickpeas seasoned with cumin and paprika."
+  },
+  {
+    "id": 259,
+    "name": "Guava Chaat with Chia Seeds",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/guava-chaat-chia-seeds.jpg",
+    "description": "Fresh guava pieces tossed with lime, mild spices, and chia seeds."
+  },
+  {
+    "id": 260,
+    "name": "Paneer Cucumber Skewers",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Paneer -Cucumber -Skewers.jpg",
+    "description": "Fresh cucumber and lightly grilled paneer cubes served on small skewers."
+  },
+  {
+    "id": 261,
+    "name": "Savory Oats Vegetable Cups",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Savory-Oats -Vegetable -Cups.jpeg",
+    "description": "Baked individual cups prepared with oats and finely chopped vegetables."
+  },
+  {
+    "id": 262,
+    "name": "Roasted Pumpkin Seeds Trail Mix",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/pumpkin-seed-trail-mix.jpg",
+    "description": "A simple crunchy mix of pumpkin seeds, raisins, and roasted sunflower seeds."
+  },
+  {
+    "id": 263,
+    "name": "Lentil Cucumber Salad Cups",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Lentil -Cucumber -Salad -Cups.jpeg",
+    "description": "Cooked lentils mixed with cucumber, tomato, lemon, and herbs, served in lettuce cups."
+  },
+  {
+    "id": 264,
+    "name": "Mango Coconut Chia Cups",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/mango-coconut-chia-cups.jpg",
+    "description": "A chilled snack made with mango, chia seeds, and unsweetened coconut milk."
+  },
+  {
+    "id": 442,
+    "name": "Baked Paneer Tikka Skewers",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Baked Paneer Tikka Skewers.jpg",
+    "description": "Spiced paneer cubes, bell peppers, and red onions threaded on skewers and baked until delightfully charred."
+  },
+  {
+    "id": 443,
+    "name": "Masala Makhana Roasted Lotus Seeds",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Masala Makhana Roasted Lotus Seeds.jpg",
+    "description": "Crisp, airy foxnuts roasted in a touch of ghee and tossed with turmeric, black pepper, and Himalayan pink salt."
+  },
+  {
+    "id": 444,
+    "name": "Paneer and Corn Stuffed Bell Peppers",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Paneer and Corn Stuffed Bell Peppers.jpg",
+    "description": "Halved mini bell peppers stuffed with seasoned cottage cheese, sweet corn, herbs, and baked until bubbly."
+  },
+  {
+    "id": 445,
+    "name": "Dahi Ke Kebab with Mint Chutney",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Dahi Ke Kebab with Mint Chutney.jpg",
+    "description": "Crisp melt-in-mouth patties crafted from hung curd, grated paneer, finely minced green chilies, and roasted cumin."
+  },
+  {
+    "id": 446,
+    "name": "Baked Palak Paneer Cutlets",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Baked Palak Paneer Cutlets.jpg",
+    "description": "Golden oven-baked savory patties loaded with fresh spinach, grated paneer, boiled potato, and aromatic spices."
+  },
+  {
+    "id": 447,
+    "name": "Roasted Chickpea Sundal",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Roasted Chickpea Sundal.jpg",
+    "description": "South Indian festival style boiled white chickpeas tempered with mustard seeds, curry leaves, and fresh coconut."
+  },
+  {
+    "id": 448,
+    "name": "Paneer Chilly Dry Stir-Fry",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Paneer Chilly Dry Stir-Fry.jpg",
+    "description": "Indo-Chinese style wok-tossed paneer cubes with bell peppers, spring onions, green chilies, and light soy seasoning."
+  },
+  {
+    "id": 449,
+    "name": "Corn Cheese Whole Wheat Toast",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Corn Cheese Whole Wheat Toast.jpg",
+    "description": "Crisp whole wheat bread topped with sweet corn kernels, melted light cheese, green chilies, and oregano."
+  },
+  {
+    "id": 450,
+    "name": "Crispy Besan Methi Muthia",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Crispy Besan Methi Muthia.jpg",
+    "description": "Gujarati steamed and pan-crisped savory dumplings made with fresh fenugreek leaves, gram flour, and sesame tempering."
+  },
+  {
+    "id": 451,
+    "name": "Soya Paneer Seekh Kebab",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Soya Paneer Seekh Kebab.jpg",
+    "description": "Protein-packed spiced skewers made with minced soya granules, grated paneer, mint, and roasted gram flour."
+  },
+  {
+    "id": 452,
+    "name": "Oats and Paneer Patties",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Oats and Paneer Patties.jpg",
+    "description": "Wholesome skillet patties made with rolled oats, crumbled cottage cheese, grated carrots, and roasted cumin."
+  },
+  {
+    "id": 453,
+    "name": "Vegetable Cheese Quesadilla Triangles",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Vegetable Cheese Quesadilla Triangles.jpg",
+    "description": "Whole wheat tortilla filled with sweet corn, diced bell peppers, melted cheddar, and toasted crisp on a tawa."
+  },
+  {
+    "id": 454,
+    "name": "Herbed Hung Curd Dip with Carrot Sticks",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Herbed Hung Curd Dip with Carrot Sticks.jpg",
+    "description": "Thick creamy Greek-style strained yogurt whipped with garlic, fresh dill, and olive oil served with crisp vegetable batons."
+  },
+  {
+    "id": 455,
+    "name": "Paneer Stuffed Mushroom Caps",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Paneer Stuffed Mushroom Caps.jpg",
+    "description": "Plump white button mushroom caps filled with herbed paneer, sweet corn, and baked until tender and juicy."
+  },
+  {
+    "id": 456,
+    "name": "Baked Beetroot Paneer Tikki",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Baked Beetroot Paneer Tikki.jpg",
+    "description": "Ruby-red oven-baked cutlets combining sweet grated beetroot, protein-dense cottage cheese, and roasted peanuts."
+  },
+  {
+    "id": 457,
+    "name": "Moong Dal Dahi Chaat",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Moong Dal Dahi Chaat.jpg",
+    "description": "Sprouted green gram tossed with chilled whisked yogurt, sweet tamarind chutney, and roasted cumin powder."
+  },
+  {
+    "id": 458,
+    "name": "Spiced Cottage Cheese Bites",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Spiced Cottage Cheese Bites.jpg",
+    "description": "Tender paneer cubes lightly dusted with peri-peri spices, dry oregano, and pan-seared to a golden finish."
+  },
+  {
+    "id": 459,
+    "name": "Sweet Corn Chaat with Chaat Masala",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Sweet Corn Chaat with Chaat Masala.jpg",
+    "description": "Steamed golden corn kernels tossed with butter, amchur, green chilies, cilantro, and fresh lime juice."
+  },
+  {
+    "id": 460,
+    "name": "Grilled Zucchini Paneer Roll-Ups",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Grilled Zucchini Paneer Roll-Ups.jpg",
+    "description": "Thinly shaved zucchini ribbons rolled around spiced paneer filling and pan-grilled until golden and tender."
+  },
+  {
+    "id": 461,
+    "name": "Baked Samosa with Potato Mint Filling",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Baked Samosa with Potato Mint Filling.jpg",
+    "description": "Golden, crispy whole wheat pastry pockets stuffed with spiced potatoes, green peas, and fresh mint leaves."
+  },
+  {
+    "id": 462,
+    "name": "Roasted Cashew and Almond Trail Mix",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Roasted Cashew and Almond Trail Mix.jpg",
+    "description": "Crunchy oven-toasted almonds, cashews, and pumpkin seeds lightly seasoned with rosemary and sea salt."
+  },
+  {
+    "id": 463,
+    "name": "Spinach Corn Sandwich Triangles",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Spinach Corn Sandwich Triangles.jpg",
+    "description": "Toasted whole wheat sandwich with a savory, creamy filling of blanched spinach, sweet corn, and mild spices."
+  },
+  {
+    "id": 464,
+    "name": "Baked Cheese and Herb Crisps",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Baked Cheese and Herb Crisps.jpg",
+    "description": "Bite-sized whole wheat lavash triangles topped with light cheese, dried herbs, and baked until shatteringly crisp."
+  },
+  {
+    "id": 465,
+    "name": "Paneer Pudina Bruschetta",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Paneer Pudina Bruschetta.jpg",
+    "description": "Toasted whole wheat baguette slices topped with fresh mint-cilantro paste and marinated crumbled paneer."
+  },
+  {
+    "id": 466,
+    "name": "Mixed Sprout Dahi Vada",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/Mixed Sprout Dahi Vada.jpg",
+    "description": "Steamed savory lentil-sprout dumplings soaked in seasoned whisked yogurt, cumin, and tamarind chutney."
+  },
+  {
+    "id": 467,
+    "name": "Roasted Masala Chana Jor Garam",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Roasted Masala Chana Jor Garam.jpg",
+    "description": "Flattened roasted black chickpeas tossed with chopped onions, tomatoes, green chilies, and tangy amchur."
+  },
+  {
+    "id": 468,
+    "name": "Crispy Air-Fried Sweet Potato Wedges",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Crispy Air-Fried Sweet Potato Wedges.jpg",
+    "description": "Thick-cut sweet potato wedges tossed with smoked paprika, garlic powder, and air-fried until crisp on edges."
+  },
+  {
+    "id": 469,
+    "name": "Boiled Peanut Chaat with Raw Mango",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Boiled Peanut Chaat with Raw Mango.jpg",
+    "description": "Tender boiled peanuts tossed with tart raw mango cubes, tomatoes, fresh coriander, and chaat spices."
+  },
+  {
+    "id": 470,
+    "name": "Sesame Roasted Edamame Pods",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Sesame Roasted Edamame Pods.jpg",
+    "description": "Whole green edamame pods blistered in a skillet with toasted sesame oil, garlic, and coarse sea salt."
+  },
+  {
+    "id": 471,
+    "name": "Steamed Vegetable Momos with Spicy Dip",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Steamed Vegetable Momos with Spicy Dip.jpg",
+    "description": "Translucent steamed dumplings filled with finely shredded cabbage, carrots, ginger, and garlic served with fiery tomato dip."
+  },
+  {
+    "id": 472,
+    "name": "Poha Chivda Roasted Flattened Rice",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Poha Chivda Roasted Flattened Rice.jpg",
+    "description": "Light and crispy roasted flattened rice snack tossed with peanuts, roasted gram dal, curry leaves, and turmeric."
+  },
+  {
+    "id": 473,
+    "name": "Spicy Roasted Kala Chana",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Spicy Roasted Kala Chana.jpg",
+    "description": "Crunchy roasted black chickpeas tossed with black pepper, dry mango powder, and Himalayan pink salt."
+  },
+  {
+    "id": 474,
+    "name": "Guacamole Stuffed Mini Peppers",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Guacamole Stuffed Mini Peppers.jpg",
+    "description": "Sweet mini bell peppers sliced and stuffed with creamy fresh avocado guacamole, lime, and crushed chili flakes."
+  },
+  {
+    "id": 475,
+    "name": "Air-Fried Crispy Okra Fries",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Air-Fried Crispy Okra Fries.jpg",
+    "description": "Thinly sliced okra batons dusted with chickpea flour, amchur, and air-fried until light and shatteringly crisp."
+  },
+  {
+    "id": 476,
+    "name": "Baked Kale and Sesame Chips",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Baked Kale and Sesame Chips.jpg",
+    "description": "Crisp, paper-thin roasted curly kale leaves coated with olive oil, toasted sesame seeds, and sea salt."
+  },
+  {
+    "id": 477,
+    "name": "Millet and Vegetable Tikki",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Millet and Vegetable Tikki.jpg",
+    "description": "Golden pan-seared patties made with cooked foxtail millet, mashed green peas, grated carrot, and ginger."
+  },
+  {
+    "id": 478,
+    "name": "Roasted Pumpkin and Sunflower Seeds",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Roasted Pumpkin and Sunflower Seeds.jpg",
+    "description": "Crunchy oven-toasted pumpkin and sunflower seeds seasoned with turmeric, smoked paprika, and sea salt."
+  },
+  {
+    "id": 479,
+    "name": "Stuffed Rice Paper Spring Rolls",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Stuffed Rice Paper Spring Rolls.jpg",
+    "description": "Crisp fresh Vietnamese style rolls packed with shredded carrots, cucumber, cabbage, and tofu with peanut-lime dipping sauce."
+  },
+  {
+    "id": 480,
+    "name": "Crispy Baked Beetroot Chips",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Crispy Baked Beetroot Chips.jpg",
+    "description": "Thinly sliced ruby beetroot rounds seasoned with rosemary and pink salt, baked until delightfully crisp."
+  },
+  {
+    "id": 481,
+    "name": "Steamed Corn on the Cob with Lime",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Steamed Corn on the Cob with Lime.jpg",
+    "description": "Sweet, juicy tender corn on the cob steamed hot and rubbed with fresh lime, red chili, and chaat masala."
+  },
+  {
+    "id": 482,
+    "name": "Roasted Black Bean Salsa Cups",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Roasted Black Bean Salsa Cups.jpg",
+    "description": "Crisp baked whole wheat cups filled with seasoned black beans, diced tomatoes, sweet corn, and lime juice."
+  },
+  {
+    "id": 483,
+    "name": "Energy Date Nut Ladoo Bites",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Energy Date Nut Ladoo Bites.jpg",
+    "description": "Naturally sweet, no-bake energy bites made with Medjool dates, toasted almonds, walnuts, and chia seeds."
+  },
+  {
+    "id": 484,
+    "name": "Raw Banana Chips Baked with Turmeric",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/Raw Banana Chips Baked with Turmeric.jpg",
+    "description": "Thinly sliced raw plantains tossed with cold-pressed coconut oil, turmeric, and sea salt, baked to golden perfection."
+  },
+  {
+    "id": 485,
+    "name": "Deviled Eggs with Paprika and Mustard",
+    "category": "Snacks",
+    "dietary_type": "Eggetarian",
+    "image_url": "/images/recipes/snacks/Deviled Eggs with Paprika and Mustard.jpg",
+    "description": "Hard-boiled egg whites filled with a creamy yolk emulsion whipped with Dijon mustard, Greek yogurt, and smoked paprika."
+  },
+  {
+    "id": 486,
+    "name": "Baked Egg and Spinach Muffin Cups",
+    "category": "Snacks",
+    "dietary_type": "Eggetarian",
+    "image_url": "/images/recipes/snacks/Baked Egg and Spinach Muffin Cups.jpg",
+    "description": "Individual savory egg muffins baked with chopped baby spinach, sweet red peppers, and a touch of cheddar."
+  },
+  {
+    "id": 487,
+    "name": "Boiled Egg Chaat with Sev and Onions",
+    "category": "Snacks",
+    "dietary_type": "Eggetarian",
+    "image_url": "/images/recipes/snacks/Boiled Egg Chaat with Sev and Onions.jpg",
+    "description": "Sliced boiled eggs topped with diced onions, tomatoes, green chilies, tamarind chutney, and a sprinkle of sev."
+  },
+  {
+    "id": 488,
+    "name": "Spiced Egg Cutlets with Green Chutney",
+    "category": "Snacks",
+    "dietary_type": "Eggetarian",
+    "image_url": "/images/recipes/snacks/Spiced Egg Cutlets with Green Chutney.jpg",
+    "description": "Grated boiled eggs and mashed potatoes blended with herbs and spices, pan-crisped into savory cutlets."
+  },
+  {
+    "id": 489,
+    "name": "Hard-Boiled Egg Salad Lettuce Cups",
+    "category": "Snacks",
+    "dietary_type": "Eggetarian",
+    "image_url": "/images/recipes/snacks/Hard-Boiled Egg Salad Lettuce Cups.jpg",
+    "description": "Creamy chopped boiled egg salad with celery, mustard, and dill scooped into crisp, fresh romaine lettuce boats."
+  },
+  {
+    "id": 490,
+    "name": "Egg and Herb Toast Fingers",
+    "category": "Snacks",
+    "dietary_type": "Eggetarian",
+    "image_url": "/images/recipes/snacks/Egg and Herb Toast Fingers.jpg",
+    "description": "Whole wheat toast topped with mashed soft-boiled eggs, fresh chives, sea salt, and extra virgin olive oil."
+  },
+  {
+    "id": 491,
+    "name": "Egg Pepper Fry Skewers",
+    "category": "Snacks",
+    "dietary_type": "Eggetarian",
+    "image_url": "/images/recipes/snacks/Egg Pepper Fry Skewers.jpg",
+    "description": "Boiled egg halves seasoned with crushed black pepper, fennel, and curry leaves skewered with bell peppers."
+  },
+  {
+    "id": 492,
+    "name": "Mini Masala Omelette Bites",
+    "category": "Snacks",
+    "dietary_type": "Eggetarian",
+    "image_url": "/images/recipes/snacks/Mini Masala Omelette Bites.jpg",
+    "description": "Bite-sized baked mini omelettes studded with green chilies, onions, tomatoes, and fresh coriander leaves."
+  },
+  {
+    "id": 493,
+    "name": "Baked Lemon Herb Chicken Skewers",
+    "category": "Snacks",
+    "dietary_type": "Non-Vegetarian",
+    "image_url": "/images/recipes/snacks/Baked Lemon Herb Chicken Skewers.jpg",
+    "description": "Bite-sized chicken breast cubes marinated in lemon juice, oregano, garlic, and baked until tender and juicy."
+  },
+  {
+    "id": 494,
+    "name": "Crispy Baked Chicken Tenders",
+    "category": "Snacks",
+    "dietary_type": "Non-Vegetarian",
+    "image_url": "/images/recipes/snacks/Crispy Baked Chicken Tenders.jpg",
+    "description": "Lean chicken breast strips coated with seasoned whole wheat breadcrumbs and baked until crisp on the outside."
+  },
+  {
+    "id": 495,
+    "name": "Spiced Fish Cutlets with Mint Chutney",
+    "category": "Snacks",
+    "dietary_type": "Non-Vegetarian",
+    "image_url": "/images/recipes/snacks/Spiced Fish Cutlets with Mint Chutney.jpg",
+    "description": "Steamed white fish mashed with boiled potato, ginger, green chilies, and pan-crisped into patties."
+  },
+  {
+    "id": 496,
+    "name": "Shredded Chicken Lettuce Wrap Bites",
+    "category": "Snacks",
+    "dietary_type": "Non-Vegetarian",
+    "image_url": "/images/recipes/snacks/Shredded Chicken Lettuce Wrap Bites.jpg",
+    "description": "Savory seasoned shredded chicken tossed with spring onions, ginger, and hoisin scooped into chilled lettuce cups."
+  },
+  {
+    "id": 497,
+    "name": "Chicken Tikka Bites with Lemon Dip",
+    "category": "Snacks",
+    "dietary_type": "Non-Vegetarian",
+    "image_url": "/images/recipes/snacks/Chicken Tikka Bites with Lemon Dip.jpg",
+    "description": "Bite-sized chicken tikka pieces roasted with tandoori spices and served with a zesty lemon-yogurt dipping sauce."
+  },
+  {
+    "id": 498,
+    "name": "Garlic Pepper Prawn Skewers",
+    "category": "Snacks",
+    "dietary_type": "Non-Vegetarian",
+    "image_url": "/images/recipes/snacks/Garlic Pepper Prawn Skewers.jpg",
+    "description": "Succulent prawns marinated with crushed black pepper, minced garlic, lemon juice, and pan-grilled on skewers."
+  },
+  {
+    "id": 499,
+    "name": "Baked Chicken Meatball Bites",
+    "category": "Snacks",
+    "dietary_type": "Non-Vegetarian",
+    "image_url": "/images/recipes/snacks/Baked Chicken Meatball Bites.jpg",
+    "description": "Tender minced chicken meatballs seasoned with Italian herbs, garlic, parmesan, and baked to golden perfection."
+  },
+  {
+    "id": 500,
+    "name": "Pan-Seared Salmon Cucumber Bites",
+    "category": "Snacks",
+    "dietary_type": "Non-Vegetarian",
+    "image_url": "/images/recipes/snacks/Pan-Seared Salmon Cucumber Bites.jpg",
+    "description": "Crisp cucumber rounds topped with flaky pan-seared salmon, fresh dill sprigs, and lemon zest."
+  }
+]

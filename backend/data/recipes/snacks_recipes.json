@@ -1,0 +1,3159 @@
+[
+  {
+    "name": "Apple Peanut Butter Bites",
+    "description": "Fresh apple slices topped with peanut butter for a quick and filling snack.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/apple-peanut-butter-bites.jpg",
+    "preparation_time": 5,
+    "cooking_time": 0,
+    "servings": 2,
+    "calories": 190,
+    "protein": 5,
+    "carbohydrates": 25,
+    "fiber": 5,
+    "fat": 10,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Peanuts"
+    ],
+    "instructions": [
+      "Wash and core the apples.",
+      "Cut the apples into thin round slices.",
+      "Spread a small amount of peanut butter over each slice.",
+      "Arrange on a serving plate and enjoy."
+    ],
+    "cooking_tips": [
+      "Choose crisp apples for better texture.",
+      "Use unsweetened peanut butter when possible."
+    ],
+    "ingredients": [
+      {
+        "name": "Apple",
+        "quantity": "2",
+        "unit": "medium",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Peanut Butter",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [
+          "Peanuts"
+        ],
+        "restriction_tags": [
+          "Peanuts"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cucumber Hummus Sticks",
+    "description": "Crunchy cucumber sticks served with creamy chickpea hummus.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/cucumber-hummus-sticks.jpg",
+    "preparation_time": 10,
+    "cooking_time": 0,
+    "servings": 2,
+    "calories": 145,
+    "protein": 6,
+    "carbohydrates": 18,
+    "fiber": 5,
+    "fat": 6,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Sesame"
+    ],
+    "instructions": [
+      "Wash the cucumber and cut it into long sticks.",
+      "Place cooked chickpeas in a blender.",
+      "Add tahini, lemon juice and a little water.",
+      "Blend until smooth and creamy.",
+      "Serve the hummus with cucumber sticks."
+    ],
+    "cooking_tips": [
+      "Add water gradually to adjust hummus consistency.",
+      "Refrigerate leftover hummus in a covered container."
+    ],
+    "ingredients": [
+      {
+        "name": "Cucumber",
+        "quantity": "200",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Chickpeas",
+        "quantity": "80",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tahini",
+        "quantity": "15",
+        "unit": "g",
+        "allergen_tags": [
+          "Sesame"
+        ],
+        "restriction_tags": [
+          "Sesame"
+        ]
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "20",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Banana Oat Energy Balls",
+    "description": "No-bake snack balls made with banana, oats and peanut butter.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/banana-oat-energy-balls.jpg",
+    "preparation_time": 15,
+    "cooking_time": 0,
+    "servings": 2,
+    "calories": 210,
+    "protein": 6,
+    "carbohydrates": 32,
+    "fiber": 5,
+    "fat": 8,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Peanuts",
+      "Gluten-containing foods"
+    ],
+    "instructions": [
+      "Mash the ripe banana in a mixing bowl.",
+      "Add rolled oats and peanut butter.",
+      "Mix until a thick dough forms.",
+      "Shape the mixture into small balls.",
+      "Refrigerate for 20 minutes before serving."
+    ],
+    "cooking_tips": [
+      "Use ripe bananas for natural sweetness.",
+      "Use certified gluten-free oats if required."
+    ],
+    "ingredients": [
+      {
+        "name": "Banana",
+        "quantity": "1",
+        "unit": "medium",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Rolled Oats",
+        "quantity": "60",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Peanut Butter",
+        "quantity": "20",
+        "unit": "g",
+        "allergen_tags": [
+          "Peanuts"
+        ],
+        "restriction_tags": [
+          "Peanuts"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Masala Sweet Corn",
+    "description": "Boiled sweet corn tossed with lemon juice and mild Indian spices.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/masala-sweet-corn.jpg",
+    "preparation_time": 5,
+    "cooking_time": 10,
+    "servings": 2,
+    "calories": 135,
+    "protein": 4,
+    "carbohydrates": 27,
+    "fiber": 3,
+    "fat": 2,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Remove the corn kernels from the cob.",
+      "Boil the kernels until tender.",
+      "Drain the excess water.",
+      "Add lemon juice, cumin powder and salt.",
+      "Mix well and serve warm."
+    ],
+    "cooking_tips": [
+      "Avoid overboiling the corn.",
+      "Add lemon juice just before serving."
+    ],
+    "ingredients": [
+      {
+        "name": "Sweet Corn",
+        "quantity": "200",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Carrot Cucumber Salad",
+    "description": "A refreshing raw vegetable salad with lemon dressing.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/carrot-cucumber-salad.jpg",
+    "preparation_time": 10,
+    "cooking_time": 0,
+    "servings": 2,
+    "calories": 85,
+    "protein": 2,
+    "carbohydrates": 17,
+    "fiber": 5,
+    "fat": 2,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Wash and peel the carrots.",
+      "Wash the cucumber thoroughly.",
+      "Grate the carrots and chop the cucumber.",
+      "Combine the vegetables in a bowl.",
+      "Add lemon juice and salt.",
+      "Toss and serve fresh."
+    ],
+    "cooking_tips": [
+      "Prepare the salad shortly before serving.",
+      "Add chopped coriander for extra flavour."
+    ],
+    "ingredients": [
+      {
+        "name": "Carrot",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cucumber",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Roasted Pumpkin Seeds",
+    "description": "Crunchy pumpkin seeds roasted with a light seasoning.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/roasted-pumpkin-seeds.jpg",
+    "preparation_time": 5,
+    "cooking_time": 10,
+    "servings": 2,
+    "calories": 180,
+    "protein": 9,
+    "carbohydrates": 5,
+    "fiber": 2,
+    "fat": 15,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Clean and dry the pumpkin seeds.",
+      "Place the seeds in a bowl.",
+      "Add a small amount of oil and salt.",
+      "Spread the seeds on a baking tray.",
+      "Roast until lightly crisp.",
+      "Cool before serving."
+    ],
+    "cooking_tips": [
+      "Stir the seeds halfway through roasting.",
+      "Allow them to cool before storing."
+    ],
+    "ingredients": [
+      {
+        "name": "Pumpkin Seeds",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "3",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Greek Yogurt Berry Bowl",
+    "description": "A creamy yogurt snack topped with fresh berries.",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/greek-yogurt-berry-bowl.jpg",
+    "preparation_time": 5,
+    "cooking_time": 0,
+    "servings": 2,
+    "calories": 165,
+    "protein": 12,
+    "carbohydrates": 20,
+    "fiber": 3,
+    "fat": 4,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Dairy products"
+    ],
+    "instructions": [
+      "Place Greek yogurt in two serving bowls.",
+      "Wash and slice the berries.",
+      "Add berries over the yogurt.",
+      "Serve chilled."
+    ],
+    "cooking_tips": [
+      "Choose plain unsweetened yogurt.",
+      "Use seasonal fruit when berries are unavailable."
+    ],
+    "ingredients": [
+      {
+        "name": "Greek Yogurt",
+        "quantity": "200",
+        "unit": "g",
+        "allergen_tags": [
+          "Milk"
+        ],
+        "restriction_tags": [
+          "Dairy products"
+        ]
+      },
+      {
+        "name": "Mixed Berries",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Spiced Roasted Makhana",
+    "description": "Light and crunchy fox nuts roasted with turmeric and black pepper.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/spiced-roasted-makhana.jpg",
+    "preparation_time": 3,
+    "cooking_time": 8,
+    "servings": 2,
+    "calories": 125,
+    "protein": 4,
+    "carbohydrates": 24,
+    "fiber": 3,
+    "fat": 2,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Heat a pan on low heat.",
+      "Add makhana and dry roast until crisp.",
+      "Add a small amount of oil.",
+      "Sprinkle turmeric, black pepper and salt.",
+      "Mix thoroughly and allow to cool.",
+      "Serve as a crunchy snack."
+    ],
+    "cooking_tips": [
+      "Roast on low heat to prevent burning.",
+      "Cool completely before storing in an airtight container."
+    ],
+    "ingredients": [
+      {
+        "name": "Makhana (Fox Nuts)",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "3",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Turmeric Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Boiled Chana Chaat",
+    "description": "A tangy chickpea snack mixed with onion, tomato and lemon.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/boiled-chana-chaat.jpg",
+    "preparation_time": 10,
+    "cooking_time": 20,
+    "servings": 2,
+    "calories": 190,
+    "protein": 9,
+    "carbohydrates": 31,
+    "fiber": 8,
+    "fat": 4,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Soak chickpeas overnight and drain.",
+      "Pressure cook chickpeas until soft.",
+      "Chop onion and tomatoes.",
+      "Combine chickpeas, onion and tomatoes in a bowl.",
+      "Add lemon juice, cumin powder and salt.",
+      "Mix well and serve."
+    ],
+    "cooking_tips": [
+      "Soaking chickpeas reduces cooking time.",
+      "Add lemon juice just before serving."
+    ],
+    "ingredients": [
+      {
+        "name": "Chickpeas",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Avocado Whole Wheat Toast",
+    "description": "Whole wheat toast topped with mashed avocado and lemon seasoning.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/avocado-whole-wheat-toast.jpg",
+    "preparation_time": 5,
+    "cooking_time": 3,
+    "servings": 2,
+    "calories": 220,
+    "protein": 6,
+    "carbohydrates": 29,
+    "fiber": 8,
+    "fat": 10,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ],
+    "instructions": [
+      "Toast the whole wheat bread slices.",
+      "Cut the avocado and remove the seed.",
+      "Mash the avocado with lemon juice.",
+      "Add black pepper and salt.",
+      "Spread the mixture over the toast.",
+      "Serve immediately."
+    ],
+    "cooking_tips": [
+      "Use a ripe avocado that yields gently when pressed.",
+      "Prepare just before serving to reduce browning."
+    ],
+    "ingredients": [
+      {
+        "name": "Whole Wheat Brown Bread",
+        "quantity": "4",
+        "unit": "slices",
+        "allergen_tags": [
+          "Wheat"
+        ],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Avocado",
+        "quantity": "1",
+        "unit": "medium",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Sprouted Moong Salad",
+    "description": "A refreshing salad made with sprouted green gram, cucumber, tomato and lemon.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/sprouted-moong-salad.jpg",
+    "preparation_time": 15,
+    "cooking_time": 5,
+    "servings": 2,
+    "calories": 145,
+    "protein": 9,
+    "carbohydrates": 25,
+    "fiber": 7,
+    "fat": 1.5,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Wash green gram sprouts thoroughly.",
+      "Steam the sprouts briefly until tender.",
+      "Chop cucumber, tomato and onion.",
+      "Combine the sprouts and chopped vegetables in a bowl.",
+      "Add lemon juice, cumin powder and salt.",
+      "Mix well and serve."
+    ],
+    "cooking_tips": [
+      "Refrigerate sprouts safely before preparing the salad.",
+      "Steam sprouts thoroughly when food safety is a concern."
+    ],
+    "ingredients": [
+      {
+        "name": "Green Gram Sprouts",
+        "quantity": "150",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cucumber",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Sweet Potato Chaat",
+    "description": "Boiled sweet potato cubes tossed with lemon juice and mild Indian spices.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/sweet-potato-chaat.jpg",
+    "preparation_time": 8,
+    "cooking_time": 15,
+    "servings": 2,
+    "calories": 165,
+    "protein": 3,
+    "carbohydrates": 38,
+    "fiber": 5,
+    "fat": 1,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Wash and peel the sweet potatoes.",
+      "Cut them into small cubes.",
+      "Boil until tender and drain.",
+      "Place the cubes in a mixing bowl.",
+      "Add lemon juice, cumin powder and salt.",
+      "Toss gently and serve."
+    ],
+    "cooking_tips": [
+      "Do not overboil the sweet potatoes.",
+      "Add lemon juice just before serving."
+    ],
+    "ingredients": [
+      {
+        "name": "Sweet Potato",
+        "quantity": "250",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Paneer Cucumber Bites",
+    "description": "Fresh cucumber rounds topped with lightly seasoned paneer cubes.",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/paneer-cucumber-bites.jpg",
+    "preparation_time": 10,
+    "cooking_time": 3,
+    "servings": 2,
+    "calories": 175,
+    "protein": 12,
+    "carbohydrates": 8,
+    "fiber": 1,
+    "fat": 11,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Dairy products"
+    ],
+    "instructions": [
+      "Wash the cucumber and cut it into thick rounds.",
+      "Cut paneer into small cubes.",
+      "Heat a pan and lightly warm the paneer.",
+      "Season with black pepper and salt.",
+      "Place paneer cubes on cucumber rounds.",
+      "Serve immediately."
+    ],
+    "cooking_tips": [
+      "Use firm cucumber rounds as a base.",
+      "Avoid frying paneer for too long."
+    ],
+    "ingredients": [
+      {
+        "name": "Cucumber",
+        "quantity": "150",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Paneer",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [
+          "Milk"
+        ],
+        "restriction_tags": [
+          "Dairy products"
+        ]
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Baked Vegetable Cutlets",
+    "description": "Oven-baked cutlets prepared with potato, carrot, peas and mild spices.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/baked-vegetable-cutlets.jpg",
+    "preparation_time": 20,
+    "cooking_time": 25,
+    "servings": 2,
+    "calories": 205,
+    "protein": 5,
+    "carbohydrates": 36,
+    "fiber": 6,
+    "fat": 5,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Boil potatoes, carrot and green peas until tender.",
+      "Mash the potatoes and vegetables together.",
+      "Add cumin powder, turmeric and salt.",
+      "Shape the mixture into small flat cutlets.",
+      "Arrange them on a lightly greased baking tray.",
+      "Bake until the outside becomes lightly crisp.",
+      "Cool slightly and serve."
+    ],
+    "cooking_tips": [
+      "Avoid adding excess water to the vegetable mixture.",
+      "Turn the cutlets halfway through baking."
+    ],
+    "ingredients": [
+      {
+        "name": "Potatoes",
+        "quantity": "150",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Green Peas",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Turmeric Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Papaya Lime Fruit Bowl",
+    "description": "A simple fruit snack made with ripe papaya and fresh lime juice.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/papaya-lime-fruit-bowl.jpg",
+    "preparation_time": 8,
+    "cooking_time": 0,
+    "servings": 2,
+    "calories": 95,
+    "protein": 1,
+    "carbohydrates": 24,
+    "fiber": 3,
+    "fat": 0.5,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Wash the papaya before cutting.",
+      "Remove the seeds and peel.",
+      "Cut the papaya into bite-sized cubes.",
+      "Place the fruit in a serving bowl.",
+      "Add lime juice and mix gently.",
+      "Serve fresh."
+    ],
+    "cooking_tips": [
+      "Choose ripe but firm papaya.",
+      "Keep cut fruit refrigerated until serving."
+    ],
+    "ingredients": [
+      {
+        "name": "Papaya",
+        "quantity": "250",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lime Juice",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Besan Vegetable Pancakes",
+    "description": "Savoury gram flour pancakes mixed with onion, carrot and fresh coriander.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/besan-vegetable-pancakes.jpg",
+    "preparation_time": 10,
+    "cooking_time": 12,
+    "servings": 2,
+    "calories": 220,
+    "protein": 10,
+    "carbohydrates": 30,
+    "fiber": 6,
+    "fat": 7,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Add besan to a mixing bowl.",
+      "Add chopped onion, grated carrot and coriander.",
+      "Add water gradually to make a smooth batter.",
+      "Season with turmeric, cumin powder and salt.",
+      "Heat a non-stick pan and lightly grease it.",
+      "Pour a portion of batter and spread into a pancake.",
+      "Cook both sides until fully cooked and lightly golden.",
+      "Serve warm."
+    ],
+    "cooking_tips": [
+      "Avoid making the batter too thin.",
+      "Cook over medium heat for even cooking."
+    ],
+    "ingredients": [
+      {
+        "name": "Besan (Gram Flour)",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Coriander Leaves",
+        "quantity": "10",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Turmeric Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "8",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "100",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Date Almond Snack Balls",
+    "description": "Naturally sweet snack balls made with dates and almonds.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/date-almond-snack-balls.jpg",
+    "preparation_time": 15,
+    "cooking_time": 0,
+    "servings": 2,
+    "calories": 210,
+    "protein": 5,
+    "carbohydrates": 29,
+    "fiber": 5,
+    "fat": 10,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Tree Nuts"
+    ],
+    "instructions": [
+      "Remove the seeds from the dates.",
+      "Chop the almonds into small pieces.",
+      "Blend the dates into a sticky mixture.",
+      "Add chopped almonds and mix.",
+      "Shape into small balls.",
+      "Refrigerate briefly before serving."
+    ],
+    "cooking_tips": [
+      "Use soft dates for easier blending.",
+      "Store the snack balls in a covered container in the refrigerator."
+    ],
+    "ingredients": [
+      {
+        "name": "Dates",
+        "quantity": "80",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Almonds",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [
+          "Tree Nuts"
+        ],
+        "restriction_tags": [
+          "Tree Nuts"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Tomato Cucumber Bruschetta",
+    "description": "Toasted bread topped with fresh tomato, cucumber and herbs.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/tomato-cucumber-bruschetta.jpg",
+    "preparation_time": 10,
+    "cooking_time": 5,
+    "servings": 2,
+    "calories": 185,
+    "protein": 6,
+    "carbohydrates": 31,
+    "fiber": 4,
+    "fat": 4,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ],
+    "instructions": [
+      "Toast the bread slices until lightly crisp.",
+      "Chop tomatoes and cucumber into small pieces.",
+      "Mix the vegetables with lemon juice and black pepper.",
+      "Spoon the vegetable mixture over the toast.",
+      "Garnish with chopped coriander.",
+      "Serve immediately."
+    ],
+    "cooking_tips": [
+      "Add the topping just before serving to keep the toast crisp.",
+      "Use whole grain bread for additional fiber."
+    ],
+    "ingredients": [
+      {
+        "name": "Whole Wheat Brown Bread",
+        "quantity": "4",
+        "unit": "slices",
+        "allergen_tags": [
+          "Wheat"
+        ],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "80",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cucumber",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Coriander Leaves",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Steamed Corn Peas Chaat",
+    "description": "A colourful snack combining sweet corn and green peas with lemon seasoning.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/steamed-corn-peas-chaat.jpg",
+    "preparation_time": 5,
+    "cooking_time": 10,
+    "servings": 2,
+    "calories": 155,
+    "protein": 6,
+    "carbohydrates": 30,
+    "fiber": 5,
+    "fat": 2,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Steam sweet corn and green peas until tender.",
+      "Transfer them to a mixing bowl.",
+      "Add chopped onion.",
+      "Add lemon juice, cumin powder and salt.",
+      "Mix gently and serve warm."
+    ],
+    "cooking_tips": [
+      "Do not overcook the peas.",
+      "Adjust lemon juice according to taste."
+    ],
+    "ingredients": [
+      {
+        "name": "Sweet Corn",
+        "quantity": "120",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Green Peas",
+        "quantity": "80",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Egg Vegetable Muffins",
+    "description": "Small baked egg muffins containing spinach, carrot and mild seasoning.",
+    "category": "Snacks",
+    "dietary_type": "Eggetarian",
+    "image_url": "/images/recipes/snacks/egg-vegetable-muffins.jpg",
+    "preparation_time": 10,
+    "cooking_time": 18,
+    "servings": 2,
+    "calories": 175,
+    "protein": 13,
+    "carbohydrates": 6,
+    "fiber": 2,
+    "fat": 11,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Preheat the oven to 180 degrees Celsius.",
+      "Beat eggs in a bowl.",
+      "Chop spinach and grate carrot.",
+      "Mix the vegetables with the beaten eggs.",
+      "Add black pepper and salt.",
+      "Pour the mixture into lightly greased muffin moulds.",
+      "Bake until the eggs are completely set.",
+      "Cool slightly and serve."
+    ],
+    "cooking_tips": [
+      "Grease the muffin moulds to prevent sticking.",
+      "Ensure the egg mixture is fully cooked before serving."
+    ],
+    "ingredients": [
+      {
+        "name": "Eggs",
+        "quantity": "3",
+        "unit": "large",
+        "allergen_tags": [
+          "Eggs"
+        ],
+        "restriction_tags": []
+      },
+      {
+        "name": "Spinach",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "3",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Steamed Vegetable Dhokla",
+    "description": "Soft and fluffy steamed gram flour snack seasoned with mild spices.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/steamed-vegetable-dhokla.jpg",
+    "preparation_time": 15,
+    "cooking_time": 20,
+    "servings": 2,
+    "calories": 180,
+    "protein": 8,
+    "carbohydrates": 29,
+    "fiber": 4,
+    "fat": 4,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Place gram flour in a mixing bowl.",
+      "Add water, lemon juice, turmeric and salt to make a smooth batter.",
+      "Mix in grated carrot.",
+      "Add fruit salt just before steaming and mix gently.",
+      "Pour the batter into a greased steaming tray.",
+      "Steam until a toothpick inserted in the centre comes out clean.",
+      "Cool slightly, cut into pieces and serve."
+    ],
+    "cooking_tips": [
+      "Do not overmix after adding fruit salt.",
+      "Steam immediately after preparing the batter."
+    ],
+    "ingredients": [
+      {
+        "name": "Besan (Gram Flour)",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Turmeric Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Fruit Salt",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "100",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Ragi Banana Mini Pancakes",
+    "description": "Small pancakes prepared with finger millet flour and ripe banana.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/ragi-banana-mini-pancakes.jpg",
+    "preparation_time": 10,
+    "cooking_time": 12,
+    "servings": 2,
+    "calories": 210,
+    "protein": 5,
+    "carbohydrates": 39,
+    "fiber": 5,
+    "fat": 5,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Mash the ripe banana in a bowl.",
+      "Add ragi flour and water.",
+      "Mix until a smooth pancake batter forms.",
+      "Heat a non-stick pan and lightly grease it.",
+      "Pour small portions of batter onto the pan.",
+      "Cook both sides until fully cooked.",
+      "Serve warm."
+    ],
+    "cooking_tips": [
+      "Use a ripe banana for natural sweetness.",
+      "Keep the pancakes small so they cook evenly."
+    ],
+    "ingredients": [
+      {
+        "name": "Ragi Flour",
+        "quantity": "80",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Banana",
+        "quantity": "1",
+        "unit": "medium",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "100",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Mint Yogurt Cucumber Dip",
+    "description": "A cooling yogurt dip with cucumber and fresh mint served as a light snack.",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/mint-yogurt-cucumber-dip.jpg",
+    "preparation_time": 10,
+    "cooking_time": 0,
+    "servings": 2,
+    "calories": 105,
+    "protein": 6,
+    "carbohydrates": 10,
+    "fiber": 1,
+    "fat": 4,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Dairy products"
+    ],
+    "instructions": [
+      "Wash and grate the cucumber.",
+      "Squeeze out excess cucumber water.",
+      "Place yogurt in a bowl.",
+      "Add grated cucumber and chopped mint leaves.",
+      "Season with cumin powder and salt.",
+      "Mix well and serve chilled."
+    ],
+    "cooking_tips": [
+      "Use plain unsweetened yogurt.",
+      "Refrigerate briefly before serving."
+    ],
+    "ingredients": [
+      {
+        "name": "Yogurt",
+        "quantity": "150",
+        "unit": "g",
+        "allergen_tags": [
+          "Milk"
+        ],
+        "restriction_tags": [
+          "Dairy products"
+        ]
+      },
+      {
+        "name": "Cucumber",
+        "quantity": "80",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Mint Leaves",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Baked Cinnamon Apple",
+    "description": "Warm baked apple pieces seasoned with cinnamon for a naturally sweet snack.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/baked-cinnamon-apple.jpg",
+    "preparation_time": 5,
+    "cooking_time": 15,
+    "servings": 2,
+    "calories": 110,
+    "protein": 1,
+    "carbohydrates": 29,
+    "fiber": 4,
+    "fat": 0.5,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Preheat the oven to 180 degrees Celsius.",
+      "Wash, core and slice the apples.",
+      "Place the slices in a baking dish.",
+      "Sprinkle cinnamon powder over the apples.",
+      "Bake until the apple pieces become tender.",
+      "Cool slightly and serve."
+    ],
+    "cooking_tips": [
+      "Choose naturally sweet apples.",
+      "Check the apples regularly to prevent overbaking."
+    ],
+    "ingredients": [
+      {
+        "name": "Apple",
+        "quantity": "2",
+        "unit": "medium",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cinnamon Powder",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Tofu Vegetable Lettuce Cups",
+    "description": "Fresh lettuce cups filled with lightly seasoned tofu and chopped vegetables.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/tofu-vegetable-lettuce-cups.jpg",
+    "preparation_time": 12,
+    "cooking_time": 8,
+    "servings": 2,
+    "calories": 165,
+    "protein": 12,
+    "carbohydrates": 12,
+    "fiber": 3,
+    "fat": 8,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Soy"
+    ],
+    "instructions": [
+      "Wash and separate the lettuce leaves.",
+      "Crumble tofu into small pieces.",
+      "Chop carrot and bell pepper.",
+      "Heat sunflower oil in a pan.",
+      "Add tofu and vegetables and saute briefly.",
+      "Season with black pepper and salt.",
+      "Spoon the mixture into lettuce leaves and serve."
+    ],
+    "cooking_tips": [
+      "Use firm tofu for a better filling texture.",
+      "Keep lettuce leaves dry before filling."
+    ],
+    "ingredients": [
+      {
+        "name": "Tofu",
+        "quantity": "120",
+        "unit": "g",
+        "allergen_tags": [
+          "Soy"
+        ],
+        "restriction_tags": [
+          "Soy"
+        ]
+      },
+      {
+        "name": "Lettuce",
+        "quantity": "6",
+        "unit": "leaves",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Roasted Spiced Chickpeas",
+    "description": "Crunchy oven-roasted chickpeas seasoned with turmeric and pepper.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/roasted-spiced-chickpeas.jpg",
+    "preparation_time": 10,
+    "cooking_time": 25,
+    "servings": 2,
+    "calories": 190,
+    "protein": 10,
+    "carbohydrates": 30,
+    "fiber": 8,
+    "fat": 4,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Soak chickpeas overnight and cook until tender.",
+      "Drain thoroughly and pat dry.",
+      "Place chickpeas in a bowl.",
+      "Add sunflower oil, turmeric, black pepper and salt.",
+      "Spread on a baking tray in a single layer.",
+      "Roast until crisp, stirring once during cooking.",
+      "Cool before serving."
+    ],
+    "cooking_tips": [
+      "Dry chickpeas well before roasting.",
+      "Allow them to cool to develop a crisp texture."
+    ],
+    "ingredients": [
+      {
+        "name": "Chickpeas",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Turmeric Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Watermelon Mint Bowl",
+    "description": "A refreshing fruit snack combining watermelon cubes and fresh mint.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/watermelon-mint-bowl.jpg",
+    "preparation_time": 8,
+    "cooking_time": 0,
+    "servings": 2,
+    "calories": 75,
+    "protein": 1,
+    "carbohydrates": 19,
+    "fiber": 1,
+    "fat": 0.3,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Wash the watermelon rind before cutting.",
+      "Remove the rind and seeds.",
+      "Cut the watermelon into bite-sized cubes.",
+      "Wash and finely chop mint leaves.",
+      "Combine watermelon and mint in a bowl.",
+      "Chill briefly and serve."
+    ],
+    "cooking_tips": [
+      "Use chilled watermelon for a refreshing snack.",
+      "Keep cut watermelon refrigerated."
+    ],
+    "ingredients": [
+      {
+        "name": "Watermelon",
+        "quantity": "300",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Mint Leaves",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Spinach Corn Mini Pancakes",
+    "description": "Small savoury pancakes prepared with gram flour, spinach and sweet corn.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/spinach-corn-mini-pancakes.jpg",
+    "preparation_time": 12,
+    "cooking_time": 12,
+    "servings": 2,
+    "calories": 205,
+    "protein": 9,
+    "carbohydrates": 30,
+    "fiber": 6,
+    "fat": 6,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Place gram flour in a bowl.",
+      "Add chopped spinach and sweet corn.",
+      "Add cumin powder, salt and water.",
+      "Mix to make a thick batter.",
+      "Heat a lightly greased pan.",
+      "Pour small portions of batter onto the pan.",
+      "Cook both sides until fully cooked.",
+      "Serve warm."
+    ],
+    "cooking_tips": [
+      "Chop spinach finely for even cooking.",
+      "Keep the pancakes small so the centre cooks properly."
+    ],
+    "ingredients": [
+      {
+        "name": "Besan (Gram Flour)",
+        "quantity": "80",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Spinach",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sweet Corn",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "100",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Cottage Cheese Pineapple Bowl",
+    "description": "A sweet and savoury snack combining cottage cheese and fresh pineapple.",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/snacks/cottage-cheese-pineapple-bowl.jpg",
+    "preparation_time": 8,
+    "cooking_time": 0,
+    "servings": 2,
+    "calories": 170,
+    "protein": 13,
+    "carbohydrates": 20,
+    "fiber": 2,
+    "fat": 5,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Dairy products"
+    ],
+    "instructions": [
+      "Cut fresh pineapple into small cubes.",
+      "Place cottage cheese in a serving bowl.",
+      "Add pineapple cubes.",
+      "Mix gently and serve chilled."
+    ],
+    "cooking_tips": [
+      "Use fresh pineapple for better flavour.",
+      "Keep the bowl refrigerated until serving."
+    ],
+    "ingredients": [
+      {
+        "name": "Cottage Cheese",
+        "quantity": "150",
+        "unit": "g",
+        "allergen_tags": [
+          "Milk"
+        ],
+        "restriction_tags": [
+          "Dairy products"
+        ]
+      },
+      {
+        "name": "Pineapple",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Baked Beetroot Chips",
+    "description": "Thin beetroot slices baked until crisp for a colourful vegetable snack.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/snacks/baked-beetroot-chips.jpg",
+    "preparation_time": 10,
+    "cooking_time": 25,
+    "servings": 2,
+    "calories": 105,
+    "protein": 3,
+    "carbohydrates": 20,
+    "fiber": 4,
+    "fat": 3,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Preheat the oven to 160 degrees Celsius.",
+      "Wash and peel the beetroot.",
+      "Slice beetroot into very thin rounds.",
+      "Pat the slices dry.",
+      "Toss with a small amount of sunflower oil and salt.",
+      "Arrange in a single layer on a baking tray.",
+      "Bake until the slices become crisp, checking regularly.",
+      "Cool before serving."
+    ],
+    "cooking_tips": [
+      "Slice beetroot evenly for consistent cooking.",
+      "Watch carefully near the end because thin slices can burn quickly."
+    ],
+    "ingredients": [
+      {
+        "name": "Beetroot",
+        "quantity": "200",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Cucumber Hummus Bites",
+    "description": "Fresh cucumber rounds topped with homemade chickpea hummus.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/cucumber-hummus-bites.jpg",
+    "preparation_time": 10,
+    "cooking_time": 5,
+    "servings": 1,
+    "calories": 145,
+    "protein": 6.5,
+    "carbohydrates": 18,
+    "fiber": 5.2,
+    "fat": 5.5,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Wash the cucumber and cut it into thick round slices.",
+      "Mash cooked chickpeas with lemon juice, garlic, and a little olive oil.",
+      "Add a small amount of water and mix until smooth.",
+      "Spread hummus over each cucumber slice.",
+      "Sprinkle roasted cumin powder and serve fresh."
+    ],
+    "cooking_tips": [
+      "Keep cucumber slices thick enough to hold the topping.",
+      "Prepare hummus in advance and refrigerate it."
+    ],
+    "ingredients": [
+      {
+        "name": "Cucumber",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cooked Chickpeas",
+        "quantity": "60",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": "1",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Garlic",
+        "quantity": "1",
+        "unit": "clove",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": "1",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "0.25",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Baked Sweet Potato Wedges",
+    "description": "Oven-baked sweet potato wedges seasoned with herbs and spices.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/baked-sweet-potato-wedges.jpg",
+    "preparation_time": 10,
+    "cooking_time": 25,
+    "servings": 1,
+    "calories": 180,
+    "protein": 3,
+    "carbohydrates": 36,
+    "fiber": 5,
+    "fat": 3,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Wash and peel the sweet potato.",
+      "Cut it into evenly sized wedges.",
+      "Mix the wedges with olive oil, paprika, and black pepper.",
+      "Arrange them on a baking tray in a single layer.",
+      "Bake at 200 degrees Celsius for approximately 20 to 25 minutes, turning halfway.",
+      "Allow to cool slightly and serve."
+    ],
+    "cooking_tips": [
+      "Cut wedges evenly for consistent cooking.",
+      "Avoid overcrowding the baking tray."
+    ],
+    "ingredients": [
+      {
+        "name": "Sweet Potato",
+        "quantity": "180",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": "1",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Paprika",
+        "quantity": "0.5",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "0.25",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Dried Oregano",
+        "quantity": "0.25",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Steamed Corn Chaat",
+    "description": "A refreshing sweet corn snack mixed with vegetables, lemon, and spices.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/steamed-corn-chaat.jpg",
+    "preparation_time": 10,
+    "cooking_time": 10,
+    "servings": 1,
+    "calories": 155,
+    "protein": 5,
+    "carbohydrates": 30,
+    "fiber": 4,
+    "fat": 2,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Steam the sweet corn until tender.",
+      "Finely chop tomato, cucumber, and onion.",
+      "Add the vegetables to a mixing bowl with the corn.",
+      "Add lemon juice, roasted cumin powder, and black pepper.",
+      "Mix well and garnish with fresh coriander.",
+      "Serve immediately."
+    ],
+    "cooking_tips": [
+      "Use fresh or unsalted frozen corn.",
+      "Add lemon juice just before serving."
+    ],
+    "ingredients": [
+      {
+        "name": "Sweet Corn",
+        "quantity": "120",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cucumber",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "20",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": "1",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "0.25",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Fresh Coriander",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Green Moong Sprout Tikki",
+    "description": "Shallow-cooked patties prepared with green gram sprouts and mild spices.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/green-moong-sprout-tikki.jpg",
+    "preparation_time": 15,
+    "cooking_time": 15,
+    "servings": 1,
+    "calories": 165,
+    "protein": 9,
+    "carbohydrates": 25,
+    "fiber": 6,
+    "fat": 3,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Steam the green moong sprouts until soft.",
+      "Mash the sprouts lightly in a bowl.",
+      "Add grated carrot, chopped coriander, cumin powder, and salt.",
+      "Mix until the ingredients combine.",
+      "Shape the mixture into small flat patties.",
+      "Cook on a lightly oiled pan until both sides are golden and cooked through."
+    ],
+    "cooking_tips": [
+      "Drain excess water from the sprouts before mashing.",
+      "Use a non-stick pan to reduce oil."
+    ],
+    "ingredients": [
+      {
+        "name": "Green Moong Sprouts",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Fresh Coriander",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "0.5",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Rice Flour",
+        "quantity": "1",
+        "unit": "tbsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "1",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Apple Cinnamon Rice Cakes",
+    "description": "Light rice cakes topped with fresh apple slices and cinnamon.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/apple-cinnamon-rice-cakes.jpg",
+    "preparation_time": 8,
+    "cooking_time": 0,
+    "servings": 1,
+    "calories": 135,
+    "protein": 2,
+    "carbohydrates": 30,
+    "fiber": 3,
+    "fat": 1,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Wash and thinly slice the apple.",
+      "Place the plain rice cakes on a serving plate.",
+      "Arrange apple slices over the rice cakes.",
+      "Sprinkle cinnamon powder evenly.",
+      "Drizzle a little lemon juice over the apples if desired.",
+      "Serve immediately."
+    ],
+    "cooking_tips": [
+      "Choose unsweetened plain rice cakes.",
+      "Use a crisp apple variety for better texture."
+    ],
+    "ingredients": [
+      {
+        "name": "Plain Rice Cakes",
+        "quantity": "2",
+        "unit": "pieces",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Apple",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cinnamon Powder",
+        "quantity": "0.25",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": "0.5",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Carrot Cucumber Yogurt Dip",
+    "description": "A cooling yogurt dip with grated carrot, cucumber, and herbs.",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/carrot-cucumber-yogurt-dip.jpg",
+    "preparation_time": 10,
+    "cooking_time": 0,
+    "servings": 1,
+    "calories": 105,
+    "protein": 6,
+    "carbohydrates": 12,
+    "fiber": 2,
+    "fat": 4,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Dairy products"
+    ],
+    "instructions": [
+      "Wash and grate the carrot.",
+      "Finely chop or grate the cucumber.",
+      "Whisk plain yogurt until smooth.",
+      "Add carrot, cucumber, chopped mint, and roasted cumin powder.",
+      "Mix well and refrigerate briefly.",
+      "Serve chilled with vegetable sticks."
+    ],
+    "cooking_tips": [
+      "Remove excess water from cucumber before mixing.",
+      "Use plain unsweetened yogurt."
+    ],
+    "ingredients": [
+      {
+        "name": "Plain Yogurt",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [
+          "Milk"
+        ],
+        "restriction_tags": [
+          "Dairy products"
+        ]
+      },
+      {
+        "name": "Carrot",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cucumber",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Fresh Mint",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "0.25",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Roasted Makhana Masala",
+    "description": "Crunchy fox nuts roasted with mild spices for a light snack.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/roasted-makhana-masala.jpg",
+    "preparation_time": 5,
+    "cooking_time": 10,
+    "servings": 1,
+    "calories": 125,
+    "protein": 3,
+    "carbohydrates": 22,
+    "fiber": 2,
+    "fat": 3,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Heat a pan on low to medium heat.",
+      "Add the makhana and dry roast until crisp.",
+      "Add a small amount of sunflower oil.",
+      "Sprinkle turmeric, black pepper, and cumin powder.",
+      "Toss gently until the spices coat the makhana.",
+      "Cool slightly and serve."
+    ],
+    "cooking_tips": [
+      "Roast on low heat to prevent burning.",
+      "Store cooled makhana in an airtight container."
+    ],
+    "ingredients": [
+      {
+        "name": "Makhana (Fox Nuts)",
+        "quantity": "25",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "0.5",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Turmeric Powder",
+        "quantity": "0.125",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "0.25",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "0.25",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Banana Oat Energy Bites",
+    "description": "No-bake snack bites made with banana, oats, and seeds.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/banana-oat-energy-bites.jpg",
+    "preparation_time": 15,
+    "cooking_time": 0,
+    "servings": 1,
+    "calories": 190,
+    "protein": 5,
+    "carbohydrates": 34,
+    "fiber": 5,
+    "fat": 5,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Mash the ripe banana in a mixing bowl.",
+      "Add rolled oats, chia seeds, and cinnamon powder.",
+      "Mix until a thick mixture forms.",
+      "Shape into small bite-sized balls.",
+      "Refrigerate for at least 20 minutes to firm up.",
+      "Serve chilled."
+    ],
+    "cooking_tips": [
+      "Use a ripe banana for natural sweetness.",
+      "If the mixture is too soft, add a little more oats."
+    ],
+    "ingredients": [
+      {
+        "name": "Banana",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Rolled Oats",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Chia Seeds",
+        "quantity": "1",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cinnamon Powder",
+        "quantity": "0.25",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Tomato Avocado Toast Bites",
+    "description": "Small whole-grain toast pieces topped with mashed avocado and fresh tomato.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/tomato-avocado-toast-bites.jpg",
+    "preparation_time": 10,
+    "cooking_time": 3,
+    "servings": 1,
+    "calories": 175,
+    "protein": 5,
+    "carbohydrates": 24,
+    "fiber": 6,
+    "fat": 7,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ],
+    "instructions": [
+      "Toast the whole wheat bread until lightly crisp.",
+      "Mash the ripe avocado with lemon juice.",
+      "Chop the tomato into small pieces.",
+      "Spread the mashed avocado over the toast.",
+      "Add chopped tomato and black pepper.",
+      "Cut into bite-sized pieces and serve."
+    ],
+    "cooking_tips": [
+      "Use ripe but firm avocado.",
+      "For a gluten-free option, use certified gluten-free bread."
+    ],
+    "ingredients": [
+      {
+        "name": "Whole Wheat Brown Bread",
+        "quantity": "2",
+        "unit": "slices",
+        "allergen_tags": [
+          "Wheat"
+        ],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Avocado",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": "1",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "0.25",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Steamed Vegetable Rice Balls",
+    "description": "Soft rice balls mixed with finely chopped vegetables and mild spices.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/steamed-vegetable-rice-balls.jpg",
+    "preparation_time": 15,
+    "cooking_time": 15,
+    "servings": 1,
+    "calories": 170,
+    "protein": 4,
+    "carbohydrates": 34,
+    "fiber": 3,
+    "fat": 2,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Cook the rice until soft and allow it to cool slightly.",
+      "Mash the rice lightly in a bowl.",
+      "Add finely chopped carrot, beans, coriander, and cumin powder.",
+      "Mix until the ingredients combine.",
+      "Shape the mixture into small balls.",
+      "Steam the balls for approximately 8 to 10 minutes.",
+      "Allow them to cool slightly before serving."
+    ],
+    "cooking_tips": [
+      "Use slightly sticky cooked rice so the balls hold their shape.",
+      "Chop vegetables finely for even cooking."
+    ],
+    "ingredients": [
+      {
+        "name": "Cooked Rice",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "25",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Green Beans",
+        "quantity": "20",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Fresh Coriander",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "0.25",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "0.25",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Papaya Lime Fruit Cups",
+    "description": "Fresh papaya cubes served with lime juice and a hint of mint.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/papaya-lime-fruit-cups.jpg",
+    "preparation_time": 10,
+    "cooking_time": 0,
+    "servings": 1,
+    "calories": 95,
+    "protein": 1,
+    "carbohydrates": 24,
+    "fiber": 3,
+    "fat": 0.5,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Wash and peel the papaya.",
+      "Remove the seeds and cut the flesh into small cubes.",
+      "Place the papaya pieces in a serving bowl.",
+      "Add fresh lime juice.",
+      "Garnish with chopped mint leaves.",
+      "Serve fresh or slightly chilled."
+    ],
+    "cooking_tips": [
+      "Choose ripe papaya that is firm enough to cut into cubes.",
+      "Avoid adding extra sugar."
+    ],
+    "ingredients": [
+      {
+        "name": "Papaya",
+        "quantity": "180",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lime Juice",
+        "quantity": "1",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Fresh Mint",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Baked Chickpea Crunch",
+    "description": "Crispy oven-roasted chickpeas seasoned with cumin and paprika.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/baked-chickpea-crunch.jpg",
+    "preparation_time": 10,
+    "cooking_time": 30,
+    "servings": 1,
+    "calories": 190,
+    "protein": 10,
+    "carbohydrates": 30,
+    "fiber": 8,
+    "fat": 4,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Drain and rinse the cooked chickpeas.",
+      "Pat the chickpeas dry using a clean towel.",
+      "Mix with olive oil, cumin powder, paprika, and black pepper.",
+      "Spread them in a single layer on a baking tray.",
+      "Bake at 190 degrees Celsius for approximately 25 to 30 minutes, shaking the tray occasionally.",
+      "Cool before serving so they become crisp."
+    ],
+    "cooking_tips": [
+      "Dry chickpeas thoroughly before baking.",
+      "Allow them to cool completely before storing."
+    ],
+    "ingredients": [
+      {
+        "name": "Cooked Chickpeas",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": "1",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "0.5",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Paprika",
+        "quantity": "0.25",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "0.25",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Guava Chaat with Chia Seeds",
+    "description": "Fresh guava pieces tossed with lime, mild spices, and chia seeds.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/guava-chaat-chia-seeds.jpg",
+    "preparation_time": 8,
+    "cooking_time": 0,
+    "servings": 1,
+    "calories": 115,
+    "protein": 3,
+    "carbohydrates": 24,
+    "fiber": 8,
+    "fat": 2,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Wash the guava thoroughly.",
+      "Cut it into small bite-sized pieces and remove hard seeds if preferred.",
+      "Place the pieces in a bowl.",
+      "Add lime juice and roasted cumin powder.",
+      "Sprinkle chia seeds and mix gently.",
+      "Serve immediately."
+    ],
+    "cooking_tips": [
+      "Choose ripe but firm guava.",
+      "Add chia seeds shortly before serving."
+    ],
+    "ingredients": [
+      {
+        "name": "Guava",
+        "quantity": "150",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lime Juice",
+        "quantity": "1",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Chia Seeds",
+        "quantity": "1",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "0.25",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Paneer Cucumber Skewers",
+    "description": "Fresh cucumber and lightly grilled paneer cubes served on small skewers.",
+    "category": "Snacks",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/paneer-cucumber-skewers.jpg",
+    "preparation_time": 10,
+    "cooking_time": 8,
+    "servings": 1,
+    "calories": 185,
+    "protein": 12,
+    "carbohydrates": 8,
+    "fiber": 1,
+    "fat": 12,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Dairy products"
+    ],
+    "instructions": [
+      "Cut paneer into medium-sized cubes.",
+      "Cut cucumber into thick pieces.",
+      "Mix paneer with black pepper, cumin powder, and lemon juice.",
+      "Place paneer and cucumber pieces on small skewers.",
+      "Lightly grill the paneer on a non-stick pan until the sides are golden.",
+      "Serve warm with the cucumber pieces."
+    ],
+    "cooking_tips": [
+      "Use firm paneer so it does not break during grilling.",
+      "Do not overcook paneer, as it can become rubbery."
+    ],
+    "ingredients": [
+      {
+        "name": "Paneer",
+        "quantity": "60",
+        "unit": "g",
+        "allergen_tags": [
+          "Milk"
+        ],
+        "restriction_tags": [
+          "Dairy products"
+        ]
+      },
+      {
+        "name": "Cucumber",
+        "quantity": "60",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": "1",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "0.25",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "0.25",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Savory Oats Vegetable Cups",
+    "description": "Baked individual cups prepared with oats and finely chopped vegetables.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/savory-oats-vegetable-cups.jpg",
+    "preparation_time": 15,
+    "cooking_time": 20,
+    "servings": 1,
+    "calories": 175,
+    "protein": 6,
+    "carbohydrates": 29,
+    "fiber": 5,
+    "fat": 4,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Grind the rolled oats into a coarse flour.",
+      "Finely chop carrot, onion, and spinach.",
+      "Mix the oat flour with the vegetables, cumin powder, and salt.",
+      "Add water gradually to form a thick mixture.",
+      "Spoon the mixture into lightly greased muffin cups.",
+      "Bake at 180 degrees Celsius for approximately 18 to 20 minutes.",
+      "Cool slightly before removing and serving."
+    ],
+    "cooking_tips": [
+      "Do not make the mixture too watery.",
+      "Check that the centers are cooked before removing the cups."
+    ],
+    "ingredients": [
+      {
+        "name": "Rolled Oats",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "25",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "15",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Spinach",
+        "quantity": "20",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "0.25",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "1",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Roasted Pumpkin Seeds Trail Mix",
+    "description": "A simple crunchy mix of pumpkin seeds, raisins, and roasted sunflower seeds.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/roasted-pumpkin-seeds-trail-mix.jpg",
+    "preparation_time": 5,
+    "cooking_time": 5,
+    "servings": 1,
+    "calories": 170,
+    "protein": 7,
+    "carbohydrates": 17,
+    "fiber": 3,
+    "fat": 10,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Heat a dry pan over low heat.",
+      "Add pumpkin seeds and sunflower seeds.",
+      "Roast gently until they become lightly crisp.",
+      "Allow the seeds to cool.",
+      "Add raisins and mix everything together.",
+      "Serve as a small portion snack."
+    ],
+    "cooking_tips": [
+      "Avoid roasting seeds on high heat.",
+      "Use unsalted seeds and control the portion size."
+    ],
+    "ingredients": [
+      {
+        "name": "Pumpkin Seeds",
+        "quantity": "15",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Seeds",
+        "quantity": "10",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Raisins",
+        "quantity": "15",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Lentil Cucumber Salad Cups",
+    "description": "Cooked lentils mixed with cucumber, tomato, lemon, and herbs, served in lettuce cups.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/lentil-cucumber-salad-cups.jpg",
+    "preparation_time": 12,
+    "cooking_time": 15,
+    "servings": 1,
+    "calories": 160,
+    "protein": 10,
+    "carbohydrates": 27,
+    "fiber": 7,
+    "fat": 2,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Cook the lentils until tender but not mushy.",
+      "Drain excess water and allow the lentils to cool.",
+      "Finely chop cucumber, tomato, and fresh coriander.",
+      "Combine the lentils and chopped vegetables in a bowl.",
+      "Add lemon juice, cumin powder, and black pepper.",
+      "Spoon the mixture into clean lettuce leaves.",
+      "Serve immediately."
+    ],
+    "cooking_tips": [
+      "Cool lentils before mixing to keep the vegetables crisp.",
+      "Use firm lettuce leaves as serving cups."
+    ],
+    "ingredients": [
+      {
+        "name": "Cooked Lentils",
+        "quantity": "80",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cucumber",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lettuce",
+        "quantity": "3",
+        "unit": "leaves",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Fresh Coriander",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": "1",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "0.25",
+        "unit": "tsp",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Mango Coconut Chia Cups",
+    "description": "A chilled snack made with mango, chia seeds, and unsweetened coconut milk.",
+    "category": "Snacks",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/mango-coconut-chia-cups.jpg",
+    "preparation_time": 10,
+    "cooking_time": 0,
+    "servings": 1,
+    "calories": 185,
+    "protein": 4,
+    "carbohydrates": 27,
+    "fiber": 7,
+    "fat": 8,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Peel and cut the mango into small pieces.",
+      "Blend half of the mango into a smooth puree.",
+      "Mix chia seeds with unsweetened coconut milk.",
+      "Stir well and refrigerate until the chia seeds absorb the liquid and form a pudding-like texture.",
+      "Add the mango puree and remaining mango pieces.",
+      "Serve chilled."
+    ],
+    "cooking_tips": [
+      "Refrigerate for at least 2 hours for a thicker texture.",
+      "Use unsweetened coconut milk and ripe mango for natural sweetness."
+    ],
+    "ingredients": [
+      {
+        "name": "Mango",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Chia Seeds",
+        "quantity": "15",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Coconut Milk",
+        "quantity": "100",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  }
+]

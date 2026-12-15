@@ -1,0 +1,263 @@
+{
+  "info": {
+    "_postman_id": "mealmate-day7-collection",
+    "name": "MealMate - Day 7: Smart Food Budget Management",
+    "description": "Complete Postman collection for Day 7: Smart Food Budget Management. Covers daily/weekly/monthly budget configuration, Day 6 grocery list cost estimation, actual receipt expense recording, threshold utilization monitoring (<75%, 75-89%, 90-99%, 100%+), spending trends, department expense breakdown, contextual budget alerts, and meal plan cost estimation.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "0. Auth - Login (Acquire Session Cookie)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"day4test@mealmate.app\",\n  \"password\": \"TestPass2026!\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/auth/login",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "auth", "login"]
+        }
+      }
+    },
+    {
+      "name": "1. Module A: Set Monthly Food Budget",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"budget_period\": \"monthly\",\n  \"budget_amount\": 10000,\n  \"start_date\": \"2026-11-01\",\n  \"end_date\": \"2026-11-30\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/budget",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "budget"]
+        }
+      }
+    },
+    {
+      "name": "2. Module A: Set Weekly Food Budget",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"budget_period\": \"weekly\",\n  \"budget_amount\": 2500\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/budget",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "budget"]
+        }
+      }
+    },
+    {
+      "name": "3. Module A: Get User Food Budgets",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/budget",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "budget"]
+        }
+      }
+    },
+    {
+      "name": "4. Module A: Update Budget Amount",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"budget_amount\": 12000\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/budget/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "budget", "1"]
+        }
+      }
+    },
+    {
+      "name": "5. Module B: Update Estimated Unit Price on Grocery Item",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"estimated_unit_price\": 65.50\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/budget/grocery-items/1/price",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "budget", "grocery-items", "1", "price"]
+        }
+      }
+    },
+    {
+      "name": "6. Module B: Get Grocery List Cost Estimation",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/budget/grocery-cost/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "budget", "grocery-cost", "1"]
+        }
+      }
+    },
+    {
+      "name": "7. Module C: Record Actual Grocery Purchase Expense",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"expense_date\": \"2026-11-07\",\n  \"notes\": \"Weekend Supermarket Shopping\",\n  \"items\": [\n    {\n      \"item_name\": \"Basmati Rice\",\n      \"category\": \"Grains and Cereals\",\n      \"quantity\": \"2\",\n      \"unit\": \"kg\",\n      \"unit_price\": 65,\n      \"total_price\": 130\n    },\n    {\n      \"item_name\": \"Fresh Spinach\",\n      \"category\": \"Vegetables\",\n      \"quantity\": \"500\",\n      \"unit\": \"g\",\n      \"unit_price\": 30,\n      \"total_price\": 30\n    },\n    {\n      \"item_name\": \"Olive Oil\",\n      \"category\": \"Oils and Condiments\",\n      \"quantity\": \"1\",\n      \"unit\": \"bottle\",\n      \"unit_price\": 450,\n      \"total_price\": 450\n    }\n  ]\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/expenses",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "expenses"]
+        }
+      }
+    },
+    {
+      "name": "8. Module C: Get User Expense History",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/expenses",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "expenses"]
+        }
+      }
+    },
+    {
+      "name": "9. Module C: Get Expense Receipt by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/expenses/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "expenses", "1"]
+        }
+      }
+    },
+    {
+      "name": "10. Module D: Get Budget Monitoring Summary",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/budget/summary?period=monthly",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "budget", "summary"],
+          "query": [
+            { "key": "period", "value": "monthly" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "11. Module E: Get Spending Trends (Weekly & Monthly)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/budget/trends",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "budget", "trends"]
+        }
+      }
+    },
+    {
+      "name": "12. Module F: Get Category-wise Spending Breakdown",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/budget/category-summary",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "budget", "category-summary"]
+        }
+      }
+    },
+    {
+      "name": "13. Module G: Get Budget Alerts & Healthy Suggestions",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/budget/alerts?period=monthly",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "budget", "alerts"],
+          "query": [
+            { "key": "period", "value": "monthly" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "14. Module H: Get Meal Plan Cost Estimation",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/budget/meal-cost/12",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "budget", "meal-cost", "12"]
+        }
+      }
+    },
+    {
+      "name": "15. Module C: Delete Expense Receipt",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/expenses/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "expenses", "1"]
+        }
+      }
+    },
+    {
+      "name": "16. Module A: Delete Food Budget",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/budget/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "budget", "1"]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000",
+      "type": "string"
+    }
+  ]
+}

@@ -1,0 +1,609 @@
+{
+  "matched": [
+    {
+      "id": 229,
+      "name": "Paneer Cucumber Bites",
+      "dietary": "Vegetarian",
+      "file": "Carrot Paneer Sesame Balls.jpg",
+      "fileDietary": "Vegetarian",
+      "confidence": "Strong match",
+      "score": 15
+    },
+    {
+      "id": 245,
+      "name": "Cottage Cheese Pineapple Bowl",
+      "dietary": "Vegetarian",
+      "file": "Mushroom Cottage Cheese Toast Bites.jpg",
+      "fileDietary": "Vegetarian",
+      "confidence": "Good match",
+      "score": 12
+    },
+    {
+      "id": 254,
+      "name": "Banana Oat Energy Bites",
+      "dietary": "Vegan",
+      "file": "coconut date energy bites.jpg",
+      "fileDietary": "Vegan",
+      "confidence": "Strong match",
+      "score": 18
+    },
+    {
+      "id": 442,
+      "name": "Baked Paneer Tikka Skewers",
+      "dietary": "Vegetarian",
+      "file": "Baked Corn Paneer Fritters.jpg",
+      "fileDietary": "Vegetarian",
+      "confidence": "Strong match",
+      "score": 18
+    },
+    {
+      "id": 446,
+      "name": "Baked Palak Paneer Cutlets",
+      "dietary": "Vegetarian",
+      "file": "Baked Paneer Millet Nuggets.jpg",
+      "fileDietary": "Vegetarian",
+      "confidence": "Strong match",
+      "score": 18
+    },
+    {
+      "id": 447,
+      "name": "Roasted Chickpea Sundal",
+      "dietary": "Vegetarian",
+      "file": "Roasted Chickpea Yogurt Chaat.jpg",
+      "fileDietary": "Vegetarian",
+      "confidence": "Good match",
+      "score": 10
+    },
+    {
+      "id": 449,
+      "name": "Corn Cheese Whole Wheat Toast",
+      "dietary": "Vegetarian",
+      "file": "Masala Cheese Whole Wheat Crackers.jpg",
+      "fileDietary": "Vegetarian",
+      "confidence": "Strong match",
+      "score": 15
+    },
+    {
+      "id": 456,
+      "name": "Baked Beetroot Paneer Tikki",
+      "dietary": "Vegetarian",
+      "file": "Baked Eggplant Egg Bites.jpg",
+      "fileDietary": "Vegan",
+      "confidence": "Good match",
+      "score": 11
+    },
+    {
+      "id": 458,
+      "name": "Spiced Cottage Cheese Bites",
+      "dietary": "Vegetarian",
+      "file": "Baked Sweet Potato Hummus Bites.jpg",
+      "fileDietary": "Vegan",
+      "confidence": "Good match",
+      "score": 13
+    },
+    {
+      "id": 461,
+      "name": "Baked Samosa with Potato Mint Filling",
+      "dietary": "Vegetarian",
+      "file": "baked okra chips.png",
+      "fileDietary": "Vegan",
+      "confidence": "Good match",
+      "score": 11
+    },
+    {
+      "id": 462,
+      "name": "Roasted Cashew and Almond Trail Mix",
+      "dietary": "Vegetarian",
+      "file": "Roasted Pumpkin Seed Trail Mix.png",
+      "fileDietary": "Vegan",
+      "confidence": "Strong match",
+      "score": 15
+    },
+    {
+      "id": 464,
+      "name": "Baked Cheese and Herb Crisps",
+      "dietary": "Vegetarian",
+      "file": "Baked Tofu Sesame Bites.png",
+      "fileDietary": "Vegan",
+      "confidence": "Good match",
+      "score": 11
+    },
+    {
+      "id": 476,
+      "name": "Baked Kale and Sesame Chips",
+      "dietary": "Vegan",
+      "file": "lentil crackers.png",
+      "fileDietary": "Vegan",
+      "confidence": "Good match",
+      "score": 8
+    },
+    {
+      "id": 483,
+      "name": "Energy Date Nut Ladoo Bites",
+      "dietary": "Vegan",
+      "file": "quinoa veg balls.png",
+      "fileDietary": "Vegan",
+      "confidence": "Good match",
+      "score": 8
+    },
+    {
+      "id": 486,
+      "name": "Baked Egg and Spinach Muffin Cups",
+      "dietary": "Eggetarian",
+      "file": "Egg White Spinach Snack Rolls.jpg",
+      "fileDietary": "Eggetarian",
+      "confidence": "Good match",
+      "score": 14
+    },
+    {
+      "id": 488,
+      "name": "Spiced Egg Cutlets with Green Chutney",
+      "dietary": "Eggetarian",
+      "file": "Sweet Potato Egg Snack Cups.jpg",
+      "fileDietary": "Eggetarian",
+      "confidence": "Good match",
+      "score": 9
+    },
+    {
+      "id": 492,
+      "name": "Mini Masala Omelette Bites",
+      "dietary": "Eggetarian",
+      "file": "Egg Avocado Cucumber Bites.jpg",
+      "fileDietary": "Eggetarian",
+      "confidence": "Strong match",
+      "score": 15
+    },
+    {
+      "id": 493,
+      "name": "Baked Lemon Herb Chicken Skewers",
+      "dietary": "Non-Vegetarian",
+      "file": "Baked Chicken Oat Nuggets.jpg",
+      "fileDietary": "Non-Vegetarian",
+      "confidence": "Strong match",
+      "score": 16
+    },
+    {
+      "id": 494,
+      "name": "Crispy Baked Chicken Tenders",
+      "dietary": "Non-Vegetarian",
+      "file": "Baked Fish Millet Fingers.jpg",
+      "fileDietary": "Non-Vegetarian",
+      "confidence": "Good match",
+      "score": 11
+    },
+    {
+      "id": 495,
+      "name": "Spiced Fish Cutlets with Mint Chutney",
+      "dietary": "Non-Vegetarian",
+      "file": "Baked Prawn Oat Cutlets.jpg",
+      "fileDietary": "Non-Vegetarian",
+      "confidence": "Good match",
+      "score": 13
+    },
+    {
+      "id": 496,
+      "name": "Shredded Chicken Lettuce Wrap Bites",
+      "dietary": "Non-Vegetarian",
+      "file": "Chicken Cucumber Lettuce Bites.jpg",
+      "fileDietary": "Non-Vegetarian",
+      "confidence": "Strong match",
+      "score": 23
+    },
+    {
+      "id": 497,
+      "name": "Chicken Tikka Bites with Lemon Dip",
+      "dietary": "Non-Vegetarian",
+      "file": "Chicken Broccoli Cheese Bites.webp",
+      "fileDietary": "Non-Vegetarian",
+      "confidence": "Strong match",
+      "score": 18
+    },
+    {
+      "id": 499,
+      "name": "Baked Chicken Meatball Bites",
+      "dietary": "Non-Vegetarian",
+      "file": "Chicken Quinoa Energy Bites.jpg",
+      "fileDietary": "Non-Vegetarian",
+      "confidence": "Strong match",
+      "score": 18
+    },
+    {
+      "id": 500,
+      "name": "Pan-Seared Salmon Cucumber Bites",
+      "dietary": "Non-Vegetarian",
+      "file": "Salmon Cucumber Yogurt Bites.jpg",
+      "fileDietary": "Non-Vegetarian",
+      "confidence": "Strong match",
+      "score": 25
+    }
+  ],
+  "unmatched": [
+    {
+      "id": 231,
+      "name": "Papaya Lime Fruit Bowl",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 243,
+      "name": "Watermelon Mint Bowl",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 257,
+      "name": "Papaya Lime Fruit Cups",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 259,
+      "name": "Guava Chaat with Chia Seeds",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 264,
+      "name": "Mango Coconut Chia Cups",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 443,
+      "name": "Masala Makhana Roasted Lotus Seeds",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 444,
+      "name": "Paneer and Corn Stuffed Bell Peppers",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 445,
+      "name": "Dahi Ke Kebab with Mint Chutney",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 448,
+      "name": "Paneer Chilly Dry Stir-Fry",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 450,
+      "name": "Crispy Besan Methi Muthia",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 451,
+      "name": "Soya Paneer Seekh Kebab",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 452,
+      "name": "Oats and Paneer Patties",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 453,
+      "name": "Vegetable Cheese Quesadilla Triangles",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 454,
+      "name": "Herbed Hung Curd Dip with Carrot Sticks",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 455,
+      "name": "Paneer Stuffed Mushroom Caps",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 457,
+      "name": "Moong Dal Dahi Chaat",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 459,
+      "name": "Sweet Corn Chaat with Chaat Masala",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 460,
+      "name": "Grilled Zucchini Paneer Roll-Ups",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 463,
+      "name": "Spinach Corn Sandwich Triangles",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 465,
+      "name": "Paneer Pudina Bruschetta",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 466,
+      "name": "Mixed Sprout Dahi Vada",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 467,
+      "name": "Roasted Masala Chana Jor Garam",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 468,
+      "name": "Crispy Air-Fried Sweet Potato Wedges",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 469,
+      "name": "Boiled Peanut Chaat with Raw Mango",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 470,
+      "name": "Sesame Roasted Edamame Pods",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 471,
+      "name": "Steamed Vegetable Momos with Spicy Dip",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 472,
+      "name": "Poha Chivda Roasted Flattened Rice",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 473,
+      "name": "Spicy Roasted Kala Chana",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 474,
+      "name": "Guacamole Stuffed Mini Peppers",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 475,
+      "name": "Air-Fried Crispy Okra Fries",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 477,
+      "name": "Millet and Vegetable Tikki",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 478,
+      "name": "Roasted Pumpkin and Sunflower Seeds",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 479,
+      "name": "Stuffed Rice Paper Spring Rolls",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 480,
+      "name": "Crispy Baked Beetroot Chips",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 481,
+      "name": "Steamed Corn on the Cob with Lime",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 482,
+      "name": "Roasted Black Bean Salsa Cups",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 484,
+      "name": "Raw Banana Chips Baked with Turmeric",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 485,
+      "name": "Deviled Eggs with Paprika and Mustard",
+      "dietary": "Eggetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 487,
+      "name": "Boiled Egg Chaat with Sev and Onions",
+      "dietary": "Eggetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 489,
+      "name": "Hard-Boiled Egg Salad Lettuce Cups",
+      "dietary": "Eggetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 490,
+      "name": "Egg and Herb Toast Fingers",
+      "dietary": "Eggetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 491,
+      "name": "Egg Pepper Fry Skewers",
+      "dietary": "Eggetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 498,
+      "name": "Garlic Pepper Prawn Skewers",
+      "dietary": "Non-Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    }
+  ],
+  "unusedFiles": [
+    "Apple Almond Oat Snack Bars.jpg.png",
+    "Apple Yogurt Cinnamon Parfait.jpg",
+    "Broccoli-Cheese-Balls-3.jpg",
+    "Chicken Chickpea Snack Salad.jpg",
+    "Chicken Spinach Mini Meatballs.jpg",
+    "Chicken Sweet Potato Snack Patties.png",
+    "greek yogurt cucumber dip.png",
+    "Mini Mushroom Cheese Tartlets.png",
+    "Paneer Sesame Snack Cubes.png",
+    "Prawn Avocado Lettuce Cups.jpg",
+    "Spiced Chickpea Lettuce Cups.jpg",
+    "Tuna Cucumber Snack Boats.jpg",
+    "Turkey Spinach Whole Wheat Meatballs.jpg",
+    "Vegetable Ricotta Pinwheels.jpg",
+    "Yogurt Berry Chia Cups.jpg"
+  ],
+  "usedFiles": [
+    "Carrot Paneer Sesame Balls.jpg",
+    "Mushroom Cottage Cheese Toast Bites.jpg",
+    "coconut date energy bites.jpg",
+    "Baked Corn Paneer Fritters.jpg",
+    "Baked Paneer Millet Nuggets.jpg",
+    "Roasted Chickpea Yogurt Chaat.jpg",
+    "Masala Cheese Whole Wheat Crackers.jpg",
+    "Baked Eggplant Egg Bites.jpg",
+    "Baked Sweet Potato Hummus Bites.jpg",
+    "baked okra chips.png",
+    "Roasted Pumpkin Seed Trail Mix.png",
+    "Baked Tofu Sesame Bites.png",
+    "lentil crackers.png",
+    "quinoa veg balls.png",
+    "Egg White Spinach Snack Rolls.jpg",
+    "Sweet Potato Egg Snack Cups.jpg",
+    "Egg Avocado Cucumber Bites.jpg",
+    "Baked Chicken Oat Nuggets.jpg",
+    "Baked Fish Millet Fingers.jpg",
+    "Baked Prawn Oat Cutlets.jpg",
+    "Chicken Cucumber Lettuce Bites.jpg",
+    "Chicken Broccoli Cheese Bites.webp",
+    "Chicken Quinoa Energy Bites.jpg",
+    "Salmon Cucumber Yogurt Bites.jpg"
+  ]
+}

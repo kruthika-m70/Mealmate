@@ -1,0 +1,567 @@
+{
+  "totalTargeted": 62,
+  "newlyCopied": 3,
+  "alreadyExistedAndPreserved": 59,
+  "verifiedReadable": 62,
+  "sourceFilesCountBeforeAndAfter": 235,
+  "results": [
+    {
+      "id": 324,
+      "name": "Paneer Tikka Masala Rice Bowl",
+      "sourceFile": "Broccoli Paneer Baked Rice.jpg",
+      "destFile": "recipe_324.jpg",
+      "fileSize": "36.1 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 325,
+      "name": "Palak Corn Brown Rice Pulao",
+      "sourceFile": "Palak Corn Cheese Rice Bowl.jpg",
+      "destFile": "recipe_325.jpg",
+      "fileSize": "49.4 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 326,
+      "name": "Methi Matar Malai with Phulka",
+      "sourceFile": "Mushroom Peas Whole Wheat Casserole.jpg",
+      "destFile": "recipe_326.jpg",
+      "fileSize": "42.9 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 327,
+      "name": "Punjabi Kadhi Pakora with Steamed Rice",
+      "sourceFile": "Vegetable Cheese Millet Patties with Curry.jpg",
+      "destFile": "recipe_327.jpg",
+      "fileSize": "54.3 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 328,
+      "name": "Dal Makhani with Jeera Rice",
+      "sourceFile": "Paneer Lentil Whole Wheat Bowl.jpg",
+      "destFile": "recipe_328.jpg",
+      "fileSize": "31.8 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 329,
+      "name": "Kashmiri Dum Aloo with Roti",
+      "sourceFile": "Lentil Sweet Potato Rice Bowl.jpg",
+      "destFile": "recipe_329.jpg",
+      "fileSize": "99.0 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 330,
+      "name": "Bhindi Do Pyaza with Multigrain Roti",
+      "sourceFile": "Crispy Baked Okra Chips.jpg",
+      "destFile": "recipe_330.jpg",
+      "fileSize": "100.7 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 331,
+      "name": "Aloo Gobi Matar with Whole Wheat Roti",
+      "sourceFile": "mushroom n pea risotto.jpg",
+      "destFile": "recipe_331.jpg",
+      "fileSize": "59.5 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 332,
+      "name": "Baingan Bharta with Bajra Roti",
+      "sourceFile": "Stuffed Eggplant with Lentil Filling.jpg",
+      "destFile": "recipe_332.jpg",
+      "fileSize": "70.7 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 333,
+      "name": "Lauki Chana Dal with Steamed Rice",
+      "sourceFile": "Chickpea Sweet Potato Coconut Stew.jpg",
+      "destFile": "recipe_333.jpg",
+      "fileSize": "140.8 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 334,
+      "name": "Vegetable Kolhapuri with Chapati",
+      "sourceFile": "Vegetable Paneer Coconut Stew.jpg",
+      "destFile": "recipe_334.jpg",
+      "fileSize": "50.6 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 335,
+      "name": "Kadhai Paneer with Tandoori Roti",
+      "sourceFile": "mushroom paneer pulao.jpg",
+      "destFile": "recipe_335.jpg",
+      "fileSize": "104.8 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 336,
+      "name": "Rajma Masala Bowl with Cucumber Salad",
+      "sourceFile": "Black Bean Quinoa Stuffed Zucchini.jpg",
+      "destFile": "recipe_336.jpg",
+      "fileSize": "44.5 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 337,
+      "name": "Gujarati Kadhi with Khichdi",
+      "sourceFile": "veg millet curd rice.jpg",
+      "destFile": "recipe_337.jpg",
+      "fileSize": "28.7 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 338,
+      "name": "Rajasthani Gatta Curry with Rice",
+      "sourceFile": "Vegetable Red Lentil Curry with Quinoa.jpg",
+      "destFile": "recipe_338.jpg",
+      "fileSize": "1156.5 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 339,
+      "name": "Sarson Ka Saag with Makki Roti",
+      "sourceFile": "Baked Spinach Cheese Croquettes.png",
+      "destFile": "recipe_339.png",
+      "fileSize": "179.0 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 340,
+      "name": "Sindhi Sai Bhaji with Steamed Rice",
+      "sourceFile": "Paneer Spinach Millet Casserole.jpg",
+      "destFile": "recipe_340.jpg",
+      "fileSize": "14.7 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 341,
+      "name": "Chana Saag Curry with Brown Rice",
+      "sourceFile": "Chickpea Spinach Millet Pilaf.jpg",
+      "destFile": "recipe_341.jpg",
+      "fileSize": "91.6 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 342,
+      "name": "Vegetable Biryani with Mint Raita",
+      "sourceFile": "Vegetable Halloumi Grain Bowl.jpg",
+      "destFile": "recipe_342.jpg",
+      "fileSize": "121.8 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 343,
+      "name": "Mor Kuzhambu with Red Rice",
+      "sourceFile": "Mushroom Peas Yogurt Curry.jpg",
+      "destFile": "recipe_343.jpg",
+      "fileSize": "57.1 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 344,
+      "name": "Avial with Brown Rice",
+      "sourceFile": "Vegetable Cottage Cheese Stuffed Zucchini.jpg",
+      "destFile": "recipe_344.jpg",
+      "fileSize": "59.3 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 345,
+      "name": "Kootu Curry with Steamed Rice",
+      "sourceFile": "Vegan Lentil Stuffed Bell Peppers.jpg",
+      "destFile": "recipe_345.jpg",
+      "fileSize": "35.2 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 346,
+      "name": "Paneer Bhurji Wrap with Salad",
+      "sourceFile": "veg  cheese wrap.jpg",
+      "destFile": "recipe_346.jpg",
+      "fileSize": "52.1 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 347,
+      "name": "Vegetable Jalfrezi with Quinoa",
+      "sourceFile": "Vegetable Buckwheat Noodle Stir Fry.jpg",
+      "destFile": "recipe_347.jpg",
+      "fileSize": "119.3 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 348,
+      "name": "Beetroot Paneer Curry with Roti",
+      "sourceFile": "Vegan Beetroot Lentil Patties.jpg",
+      "destFile": "recipe_348.jpg",
+      "fileSize": "67.8 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 349,
+      "name": "Spiced Chickpea Quinoa Salad Bowl",
+      "sourceFile": "Roasted Pumpkin Chickpea Salad.jpg",
+      "destFile": "recipe_349.jpg",
+      "fileSize": "54.8 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 350,
+      "name": "Tofu Broccoli Brown Rice Stir-Fry",
+      "sourceFile": "Tofu Broccoli Brown Rice Bowl.jpg",
+      "destFile": "recipe_350.jpg",
+      "fileSize": "43.7 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 351,
+      "name": "Yellow Pumpkin Sambar with Red Rice",
+      "sourceFile": "Vegan Pumpkin Chickpea Curry.jpg",
+      "destFile": "recipe_351.jpg",
+      "fileSize": "71.3 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 352,
+      "name": "Black Bean Burrito Bowl with Guacamole",
+      "sourceFile": "Quinoa Black Bean Vegetable Bowl.jpg",
+      "destFile": "recipe_352.jpg",
+      "fileSize": "156.0 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 353,
+      "name": "Thai Green Vegetable Curry with Jasmine Rice",
+      "sourceFile": "Tofu Coconut Vegetable Stew.jpg",
+      "destFile": "recipe_353.jpg",
+      "fileSize": "13.9 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 354,
+      "name": "Lemon Coriander Quinoa Bowl",
+      "sourceFile": "Edamame Vegetable Quinoa Salad.jpg",
+      "destFile": "recipe_354.jpg",
+      "fileSize": "172.6 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 355,
+      "name": "Vegetable Dalia Pulao",
+      "sourceFile": "Vegan Cauliflower Peas Pulao.jpg",
+      "destFile": "recipe_355.jpg",
+      "fileSize": "66.5 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 356,
+      "name": "Red Kidney Bean Lentil Bowl",
+      "sourceFile": "Red Kidney Bean Millet Casserole.jpg",
+      "destFile": "recipe_356.jpg",
+      "fileSize": "79.2 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 357,
+      "name": "Lentil Vegetable Shepherd's Pie",
+      "sourceFile": "Lentil Mushroom Shepherd's Pie.jpg",
+      "destFile": "recipe_357.jpg",
+      "fileSize": "68.1 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 358,
+      "name": "Sweet Potato Black Bean Skillet",
+      "sourceFile": "Black Bean Sweet Potato Wrap.jpg",
+      "destFile": "recipe_358.jpg",
+      "fileSize": "41.4 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 359,
+      "name": "Chickpea Spinach Coconut Curry",
+      "sourceFile": "Coconut Chickpea Millet Curry.jpg",
+      "destFile": "recipe_359.jpg",
+      "fileSize": "51.4 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 360,
+      "name": "Soya Chunk Peas Curry with Brown Rice",
+      "sourceFile": "Tempeh Brown Rice Vegetable Bowl.jpg",
+      "destFile": "recipe_360.jpg",
+      "fileSize": "59.3 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 361,
+      "name": "Roasted Cauliflower Tahini Bowl",
+      "sourceFile": "Roasted Cauliflower Tahini Bowl.jpg",
+      "destFile": "recipe_361.jpg",
+      "fileSize": "54.1 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 362,
+      "name": "Mediterranean Falafel Grain Bowl",
+      "sourceFile": "Mediterranean Lentil Rice Bowl.jpg",
+      "destFile": "recipe_362.jpg",
+      "fileSize": "53.8 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 363,
+      "name": "Zucchini Mushroom Whole Wheat Pasta",
+      "sourceFile": "Tofu Vegetable Buckwheat Noodles.jpg",
+      "destFile": "recipe_363.jpg",
+      "fileSize": "181.0 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 364,
+      "name": "Egg Curry with Steamed Basmati Rice",
+      "sourceFile": "Masala Egg Curry with Brown Rice.jpg",
+      "destFile": "recipe_364.jpg",
+      "fileSize": "41.9 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 365,
+      "name": "Egg Pepper Fry with Paratha",
+      "sourceFile": "Egg Shakshuka with Whole Wheat Pita.jpg",
+      "destFile": "recipe_365.jpg",
+      "fileSize": "64.7 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 366,
+      "name": "Boiled Egg Biryani with Onion Raita",
+      "sourceFile": "Masala Egg Millet Pulao.jpg",
+      "destFile": "recipe_366.jpg",
+      "fileSize": "88.3 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 367,
+      "name": "Egg Spinach Fried Rice",
+      "sourceFile": "Egg Fried Brown Rice with Vegetables.jpg",
+      "destFile": "recipe_367.jpg",
+      "fileSize": "35.2 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 368,
+      "name": "Scrambled Egg Quinoa Bowl",
+      "sourceFile": "Broccoli Egg Brown Rice Bowl.jpg",
+      "destFile": "recipe_368.jpg",
+      "fileSize": "57.2 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 369,
+      "name": "Chettinad Egg Masala with Chapati",
+      "sourceFile": "Tomato Egg Curry with Millet.jpg",
+      "destFile": "recipe_369.jpg",
+      "fileSize": "38.9 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 370,
+      "name": "Spanish Potato Egg Frittata",
+      "sourceFile": "Vegetable Eggplant Frittata.jpg",
+      "destFile": "recipe_370.jpg",
+      "fileSize": "71.7 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 371,
+      "name": "Chicken Keema Matar with Phulka",
+      "sourceFile": "chicken  lentil stew.jpg",
+      "destFile": "recipe_371.jpg",
+      "fileSize": "139.2 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 372,
+      "name": "Grilled Chicken Salad Bowl",
+      "sourceFile": "Grilled Chicken Quinoa Lunch Bowl.jpg",
+      "destFile": "recipe_372.jpg",
+      "fileSize": "365.6 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 373,
+      "name": "Lemon Herb Grilled Chicken with Brown Rice",
+      "sourceFile": "Chicken Mushroom Brown Rice Casserole.webp",
+      "destFile": "recipe_373.webp",
+      "fileSize": "615.8 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 374,
+      "name": "Chicken Tikka Rice Bowl with Mint Yogurt",
+      "sourceFile": "chicken sweet corn brown rice bowl.jpg",
+      "destFile": "recipe_374.jpg",
+      "fileSize": "39.3 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 375,
+      "name": "Fish Curry with Brown Rice",
+      "sourceFile": "Fish Brown Rice Vegetable Plate.jpg",
+      "destFile": "recipe_375.jpg",
+      "fileSize": "50.2 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 376,
+      "name": "Bengali Macher Jhol with Steamed Rice",
+      "sourceFile": "Fish Tomato Vegetable Stew.jpg",
+      "destFile": "recipe_376.jpg",
+      "fileSize": "98.4 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 377,
+      "name": "Malabar Fish Curry with Red Rice",
+      "sourceFile": "Fish Coconut Curry with Red Rice.jpg",
+      "destFile": "recipe_377.jpg",
+      "fileSize": "67.6 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 378,
+      "name": "Chicken Korma with Whole Wheat Naan",
+      "sourceFile": "Chicken and Vegetable Millet Casserole.jpg",
+      "destFile": "recipe_378.jpg",
+      "fileSize": "53.7 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 379,
+      "name": "Chicken Stir-Fry with Broccoli and Bell Peppers",
+      "sourceFile": "Chicken Broccoli Millet Bowl.jpg",
+      "destFile": "recipe_379.jpg",
+      "fileSize": "50.4 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 380,
+      "name": "Tawa Fish Fry with Cucumber Koshimbir",
+      "sourceFile": "Baked Fish with Sweet Potato Mash.jpg",
+      "destFile": "recipe_380.jpg",
+      "fileSize": "31.4 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 381,
+      "name": "Chicken Pepper Sukka with Chapati",
+      "sourceFile": "Baked Chicken Sesame Strips.jpg",
+      "destFile": "recipe_381.jpg",
+      "fileSize": "51.8 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 382,
+      "name": "Prawn Moilee with Steamed Rice",
+      "sourceFile": "Prawn Coconut Vegetable Curry.jpg",
+      "destFile": "recipe_382.jpg",
+      "fileSize": "64.1 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Existing File Matched (Identical Content Verified, Preserved)"
+    },
+    {
+      "id": 116,
+      "name": "Fish Vegetable Brown Rice Plate",
+      "sourceFile": "Fish Brown Rice Vegetable Plate.jpg",
+      "destFile": "recipe_116.jpg",
+      "fileSize": "50.2 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Successfully Copied"
+    },
+    {
+      "id": 122,
+      "name": "Paneer Stuffed Bell Pepper Rice",
+      "sourceFile": "Paneer Stuffed Bell Pepper with Rice.jpg",
+      "destFile": "recipe_122.jpg",
+      "fileSize": "22.7 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Successfully Copied"
+    },
+    {
+      "id": 131,
+      "name": "Chicken Vegetable Whole Wheat Pasta",
+      "sourceFile": "Baked Chicken Vegetable Whole Wheat Pasta.webp",
+      "destFile": "recipe_131.webp",
+      "fileSize": "172.1 KB",
+      "isValidImage": "Valid Image Header",
+      "status": "Successfully Copied"
+    }
+  ]
+}

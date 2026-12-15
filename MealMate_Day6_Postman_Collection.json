@@ -1,0 +1,173 @@
+{
+  "info": {
+    "_postman_id": "mealmate-day6-collection",
+    "name": "MealMate - Day 6: Smart Grocery List & Shopping App Integration",
+    "description": "API collection for Day 6: Smart Grocery List Management System. Covers automatic ingredient extraction & aggregation across recipes in daily/weekly meal plans, 9-department automated categorization, interactive shopping checklist progress, quantity/unit editing, custom grocery items, and shopping app integration (Blinkit, Zepto, Swiggy Instamart, BigBasket).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "0. Auth - Login (Acquire Cookie)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"day4test@mealmate.app\",\n  \"password\": \"TestPass2026!\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/auth/login",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "auth", "login"]
+        }
+      }
+    },
+    {
+      "name": "1. Module A: Generate Grocery List from Meal Plan",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"meal_plan_id\": 12\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/grocery/generate",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "grocery", "generate"]
+        }
+      }
+    },
+    {
+      "name": "2. Module G: Save Grocery List to MySQL",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"meal_plan_id\": 12,\n  \"list_name\": \"Weekly Meal Prep Shopping\",\n  \"items\": [\n    {\n      \"ingredient_name\": \"Basmati Rice\",\n      \"quantity\": \"450\",\n      \"unit\": \"g\",\n      \"category\": \"Grains and Cereals\"\n    },\n    {\n      \"ingredient_name\": \"Fresh Spinach\",\n      \"quantity\": \"250\",\n      \"unit\": \"g\",\n      \"category\": \"Vegetables\"\n    },\n    {\n      \"ingredient_name\": \"Olive Oil\",\n      \"quantity\": \"2\",\n      \"unit\": \"tbsp\",\n      \"category\": \"Oils and Condiments\"\n    }\n  ]\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/grocery",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "grocery"]
+        }
+      }
+    },
+    {
+      "name": "3. Module G: Get All User Grocery Lists",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/grocery",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "grocery"]
+        }
+      }
+    },
+    {
+      "name": "4. Module G: Get Grocery List Details by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/grocery/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "grocery", "1"]
+        }
+      }
+    },
+    {
+      "name": "5. Module C: Mark Item as Purchased (Toggle Checkbox)",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"is_purchased\": true\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/grocery/1/items/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "grocery", "1", "items", "1"]
+        }
+      }
+    },
+    {
+      "name": "6. Module D: Edit Item Quantity and Unit",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"quantity\": \"500\",\n  \"unit\": \"g\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/grocery/1/items/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "grocery", "1", "items", "1"]
+        }
+      }
+    },
+    {
+      "name": "7. Module D: Add Custom Grocery Item",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"ingredient_name\": \"Almond Milk\",\n  \"quantity\": \"1\",\n  \"unit\": \"litre\",\n  \"category\": \"Dairy Products\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/grocery/1/items",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "grocery", "1", "items"]
+        }
+      }
+    },
+    {
+      "name": "8. Module D: Delete Item from Grocery List",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/grocery/1/items/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "grocery", "1", "items", "1"]
+        }
+      }
+    },
+    {
+      "name": "9. Module G: Delete Entire Grocery List",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/grocery/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "grocery", "1"]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000",
+      "type": "string"
+    }
+  ]
+}

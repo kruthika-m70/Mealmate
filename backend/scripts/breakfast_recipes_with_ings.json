@@ -1,0 +1,769 @@
+[
+  {
+    "id": 265,
+    "name": "Moong Dal Palak Cheela",
+    "dietary_type": "Vegan",
+    "description": "Savory crepes made with soaked yellow moong dal, finely chopped spinach, ginger, and green chilies.",
+    "ingredients": [
+      "Cumin Seeds",
+      "Yellow Moong Dal",
+      "Green Chilli",
+      "Ginger",
+      "Spinach",
+      "Vegetable Oil"
+    ]
+  },
+  {
+    "id": 266,
+    "name": "Barnyard Millet Upma",
+    "dietary_type": "Vegan",
+    "description": "Fluffy, wholesome barnyard millet upma infused with mustard seeds, curry leaves, ginger, and diced vegetables.",
+    "ingredients": [
+      "Mustard Seeds",
+      "Curry Leaves",
+      "Green Peas",
+      "Carrot",
+      "Vegetable Oil",
+      "Barnyard Millet"
+    ]
+  },
+  {
+    "id": 267,
+    "name": "Foxtail Millet Khichdi",
+    "dietary_type": "Vegan",
+    "description": "Comforting, nutrient-rich one-pot khichdi prepared with foxtail millet, yellow lentils, and mild turmeric tempering.",
+    "ingredients": [
+      "Turmeric Powder",
+      "Cumin Seeds",
+      "Yellow Moong Dal",
+      "Foxtail Millet",
+      "Vegetable Oil",
+      "Tomato"
+    ]
+  },
+  {
+    "id": 268,
+    "name": "Quinoa Vegetable Upma",
+    "dietary_type": "Vegan",
+    "description": "Protein-dense South Indian style upma substituting semolina with organic quinoa and fresh garden vegetables.",
+    "ingredients": [
+      "Mustard Seeds",
+      "Lemon Juice",
+      "Onion",
+      "Carrot",
+      "Quinoa",
+      "Vegetable Oil"
+    ]
+  },
+  {
+    "id": 269,
+    "name": "Ragi Vermicelli Upma",
+    "dietary_type": "Vegan",
+    "description": "Steamed finger millet vermicelli lightly tossed with crunchy mustard tempering, green chilies, and roasted peanuts.",
+    "ingredients": [
+      "Mustard Seeds",
+      "Curry Leaves",
+      "Peanuts",
+      "Onion",
+      "Vegetable Oil",
+      "Ragi Vermicelli"
+    ]
+  },
+  {
+    "id": 270,
+    "name": "Oats Moong Dal Idli",
+    "dietary_type": "Vegan",
+    "description": "Soft steamed savory cakes prepared with powdered rolled oats and ground yellow lentils, naturally fermented.",
+    "ingredients": [
+      "Rolled Oats",
+      "Yellow Moong Dal",
+      "Carrot",
+      "Salt",
+      "Ginger"
+    ]
+  },
+  {
+    "id": 271,
+    "name": "Bajra Methi Khakhra with Curd",
+    "dietary_type": "Vegetarian",
+    "description": "Crispy roasted pearl millet flatbreads spiced with dried fenugreek leaves, served alongside plain probiotic curd.",
+    "ingredients": [
+      "Salt",
+      "Fenugreek Leaves",
+      "Bajra Flour",
+      "Carom Seeds",
+      "Curd"
+    ]
+  },
+  {
+    "id": 272,
+    "name": "Jowar Vegetable Roti",
+    "dietary_type": "Vegan",
+    "description": "Gluten-free sorghum flatbread infused with finely shredded bottle gourd, coriander, and roasted cumin.",
+    "ingredients": [
+      "Cumin Seeds",
+      "Green Chilli",
+      "Coriander Leaves",
+      "Bottle Gourd",
+      "Jowar Flour"
+    ]
+  },
+  {
+    "id": 273,
+    "name": "Methi Thepla with Green Chutney",
+    "dietary_type": "Vegetarian",
+    "description": "Classic Gujarati flatbreads infused with fresh fenugreek leaves, yogurt, and whole spices, paired with spicy mint chutney.",
+    "ingredients": [
+      "Vegetable Oil",
+      "Carom Seeds",
+      "Curd",
+      "Whole Wheat Flour",
+      "Fresh Methi Leaves"
+    ]
+  },
+  {
+    "id": 274,
+    "name": "Vegetable Poha Cutlet",
+    "dietary_type": "Vegan",
+    "description": "Pan-roasted savory patties made with flattened rice, mashed green peas, grated carrots, and roasted cumin.",
+    "ingredients": [
+      "Green Peas",
+      "Carrot",
+      "Ginger",
+      "Vegetable Oil",
+      "Poha"
+    ]
+  },
+  {
+    "id": 275,
+    "name": "Amaranth Almond Porridge",
+    "dietary_type": "Vegan",
+    "description": "Warm, comforting amaranth grain porridge simmered with almond milk, a touch of cinnamon, and sliced figs.",
+    "ingredients": [
+      "Almonds",
+      "Cinnamon Powder",
+      "Amaranth Grain",
+      "Almond Milk",
+      "Dried Fig"
+    ]
+  },
+  {
+    "id": 276,
+    "name": "Sweet Corn Dalia",
+    "dietary_type": "Vegan",
+    "description": "Cracked wheat porridge cooked with sweet corn kernels, ginger, and fresh green chili tempering.",
+    "ingredients": [
+      "Cumin Seeds",
+      "Sweet Corn",
+      "Ginger",
+      "Broken Wheat",
+      "Vegetable Oil"
+    ]
+  },
+  {
+    "id": 277,
+    "name": "Sprouted Horsegram Sundal",
+    "dietary_type": "Vegan",
+    "description": "High-protein South Indian morning sundal prepared with sprouted horsegram, mustard seeds, curry leaves, and grated coconut.",
+    "ingredients": [
+      "Mustard Seeds",
+      "Curry Leaves",
+      "Vegetable Oil",
+      "Sprouted Horsegram",
+      "Grated Coconut"
+    ]
+  },
+  {
+    "id": 278,
+    "name": "Green Pea Poha",
+    "dietary_type": "Vegan",
+    "description": "Light flattened rice breakfast tossed with tender sweet green peas, turmeric, mustard seeds, and lemon juice.",
+    "ingredients": [
+      "Green Peas",
+      "Lemon Juice",
+      "Turmeric Powder",
+      "Onion",
+      "Vegetable Oil",
+      "Poha"
+    ]
+  },
+  {
+    "id": 279,
+    "name": "Mixed Sprouts Thepla",
+    "dietary_type": "Vegetarian",
+    "description": "Nutrient-dense flatbread made by kneading coarsely ground mixed sprouts into whole wheat dough with carom seeds.",
+    "ingredients": [
+      "Vegetable Oil",
+      "Carom Seeds",
+      "Curd",
+      "Whole Wheat Flour",
+      "Mixed Sprouts"
+    ]
+  },
+  {
+    "id": 280,
+    "name": "Kodo Millet Pongal",
+    "dietary_type": "Vegan",
+    "description": "Wholesome South Indian breakfast dish cooked with kodo millet, yellow moong dal, crushed black pepper, and ginger.",
+    "ingredients": [
+      "Cumin Seeds",
+      "Yellow Moong Dal",
+      "Black Pepper",
+      "Ginger",
+      "Vegetable Oil",
+      "Kodo Millet"
+    ]
+  },
+  {
+    "id": 281,
+    "name": "Brown Rice Idli with Sambar",
+    "dietary_type": "Vegan",
+    "description": "Steamed fiber-rich brown rice and urad dal cakes paired with a vegetable-packed lentil sambar.",
+    "ingredients": [
+      "Brown Rice",
+      "Drumstick",
+      "Sambar Powder",
+      "Tomato",
+      "Whole Urad Dal"
+    ]
+  },
+  {
+    "id": 282,
+    "name": "Beetroot Ragi Dosa",
+    "dietary_type": "Vegan",
+    "description": "Vibrant crimson fermented crepes made from finger millet flour, grated beetroot, and rice batter.",
+    "ingredients": [
+      "Ragi Flour",
+      "Green Chilli",
+      "Rice Flour",
+      "Beetroot",
+      "Vegetable Oil"
+    ]
+  },
+  {
+    "id": 283,
+    "name": "Carrot Moong Dal Idli",
+    "dietary_type": "Vegan",
+    "description": "Light and fluffy steamed lentil cakes enriched with finely grated juicy carrots and fresh cilantro.",
+    "ingredients": [
+      "Yellow Moong Dal",
+      "Carrot",
+      "Salt",
+      "Ginger",
+      "Coriander Leaves"
+    ]
+  },
+  {
+    "id": 284,
+    "name": "Zucchini Tomato Toast",
+    "dietary_type": "Vegan",
+    "description": "Toasted artisan sourdough bread topped with thinly sliced zucchini, juicy cherry tomatoes, and fresh basil.",
+    "ingredients": [
+      "Olive Oil",
+      "Black Pepper",
+      "Zucchini",
+      "Tomato",
+      "Whole Grain Bread"
+    ]
+  },
+  {
+    "id": 285,
+    "name": "Chia Coconut Pudding with Mango",
+    "dietary_type": "Vegan",
+    "description": "Overnight chia pudding soaked in creamy coconut milk and topped with fresh sweet Alphonso mango cubes.",
+    "ingredients": [
+      "Chia Seeds",
+      "Mango",
+      "Coconut Milk",
+      "Cardamom Powder"
+    ]
+  },
+  {
+    "id": 286,
+    "name": "Avocado Flaxseed Toast",
+    "dietary_type": "Vegan",
+    "description": "Crushed ripe avocado with lime and roasted ground flaxseeds spread over toasted whole wheat multigrain loaf.",
+    "ingredients": [
+      "Lemon Juice",
+      "Black Pepper",
+      "Avocado",
+      "Whole Wheat Bread",
+      "Flaxseeds"
+    ]
+  },
+  {
+    "id": 287,
+    "name": "Buckwheat Vegetable Pancakes",
+    "dietary_type": "Vegan",
+    "description": "Nutty gluten-free buckwheat flour pancakes packed with grated carrots, bell peppers, and fresh coriander.",
+    "ingredients": [
+      "Carrot",
+      "Coriander Leaves",
+      "Capsicum",
+      "Vegetable Oil",
+      "Buckwheat Flour"
+    ]
+  },
+  {
+    "id": 288,
+    "name": "Little Millet Lemon Rice",
+    "dietary_type": "Vegan",
+    "description": "Fragrant South Indian breakfast rice prepared with fluffy little millet, mustard, roasted peanuts, and fresh lemon juice.",
+    "ingredients": [
+      "Mustard Seeds",
+      "Lemon Juice",
+      "Peanuts",
+      "Turmeric Powder",
+      "Vegetable Oil",
+      "Little Millet"
+    ]
+  },
+  {
+    "id": 289,
+    "name": "Spinach Oats Waffles",
+    "dietary_type": "Vegetarian",
+    "description": "Crisp golden waffles prepared with blended whole rolled oats, puréed baby spinach, and a hint of garlic.",
+    "ingredients": [
+      "Rolled Oats",
+      "Spinach",
+      "Vegetable Oil",
+      "Curd",
+      "Baking Powder"
+    ]
+  },
+  {
+    "id": 290,
+    "name": "Spiced Tofu Paratha",
+    "dietary_type": "Vegan",
+    "description": "Wholesome whole wheat flatbread stuffed with crumbled firm tofu spiced with roasted cumin, amchur, and green chilies.",
+    "ingredients": [
+      "Green Chilli",
+      "Tofu",
+      "Vegetable Oil",
+      "Whole Wheat Flour",
+      "Amchur Powder"
+    ]
+  },
+  {
+    "id": 291,
+    "name": "Chickpea Flour Scramble",
+    "dietary_type": "Vegan",
+    "description": "Eggless high-protein scramble prepared with seasoned chickpea flour, onions, tomatoes, and fresh herbs.",
+    "ingredients": [
+      "Turmeric Powder",
+      "Onion",
+      "Vegetable Oil",
+      "Tomato",
+      "Besan"
+    ]
+  },
+  {
+    "id": 292,
+    "name": "Steamed Corn Methi Dumplings",
+    "dietary_type": "Vegan",
+    "description": "Nutritious Gujarati-style muthia prepared with fresh fenugreek leaves, yellow cornmeal, and ginger tempering.",
+    "ingredients": [
+      "Mustard Seeds",
+      "Ginger",
+      "Vegetable Oil",
+      "Fresh Methi Leaves",
+      "Cornmeal"
+    ]
+  },
+  {
+    "id": 293,
+    "name": "Tomato Basil Bruschetta Toast",
+    "dietary_type": "Vegan",
+    "description": "Toasted whole grain baguette slices rubbed with garlic and piled with diced ripe tomatoes and fresh sweet basil.",
+    "ingredients": [
+      "Olive Oil",
+      "Garlic",
+      "Fresh Basil",
+      "Tomato",
+      "Whole Grain Bread"
+    ]
+  },
+  {
+    "id": 294,
+    "name": "Coconut Rice Porridge with Nuts",
+    "dietary_type": "Vegan",
+    "description": "Fragrant rice porridge slow-cooked in coconut milk, seasoned with green cardamom and garnished with toasted pistachios.",
+    "ingredients": [
+      "Pistachios",
+      "Brown Rice",
+      "Coconut Milk",
+      "Cardamom Powder",
+      "Jaggery"
+    ]
+  },
+  {
+    "id": 295,
+    "name": "Apple Walnut Steel Cut Oats",
+    "dietary_type": "Vegan",
+    "description": "Nutritious steel cut oats simmered until tender, topped with sautéed cinnamon apple slices and crunchy chopped walnuts.",
+    "ingredients": [
+      "Walnuts",
+      "Apple",
+      "Cinnamon Powder",
+      "Steel Cut Oats"
+    ]
+  },
+  {
+    "id": 296,
+    "name": "Banana Chia Overnight Oats",
+    "dietary_type": "Vegan",
+    "description": "Rolled oats soaked overnight with mashed ripe banana, chia seeds, and plant milk for an effortless nutritious breakfast.",
+    "ingredients": [
+      "Rolled Oats",
+      "Chia Seeds",
+      "Banana",
+      "Almond Milk"
+    ]
+  },
+  {
+    "id": 297,
+    "name": "Blueberry Almond Porridge",
+    "dietary_type": "Vegan",
+    "description": "Whole oat porridge simmered to a creamy finish, swirled with crushed wild blueberries and slivered raw almonds.",
+    "ingredients": [
+      "Rolled Oats",
+      "Almonds",
+      "Blueberries",
+      "Almond Milk"
+    ]
+  },
+  {
+    "id": 298,
+    "name": "Mixed Seed Fruit Bowl",
+    "dietary_type": "Vegan",
+    "description": "Refreshing bowl of diced seasonal fruits sprinkled with roasted pumpkin seeds, sunflower seeds, and chia seeds.",
+    "ingredients": [
+      "Chia Seeds",
+      "Pomegranate Seeds",
+      "Pumpkin Seeds",
+      "Apple",
+      "Papaya"
+    ]
+  },
+  {
+    "id": 299,
+    "name": "Vegetable Rava Idli with Sambar",
+    "dietary_type": "Vegetarian",
+    "description": "Steamed semolina savory cakes dotted with mustard seeds, grated carrots, and green chilies, served with lentil vegetable sambar.",
+    "ingredients": [
+      "Mustard Seeds",
+      "Carrot",
+      "Semolina",
+      "Vegetable Oil",
+      "Curd"
+    ]
+  },
+  {
+    "id": 300,
+    "name": "Peanut Butter Banana Toast",
+    "dietary_type": "Vegan",
+    "description": "Toasted whole wheat bread slices slathered with pure peanut butter and layered with ripe banana coins and cinnamon.",
+    "ingredients": [
+      "Banana",
+      "Peanut Butter",
+      "Cinnamon Powder",
+      "Whole Wheat Bread"
+    ]
+  },
+  {
+    "id": 301,
+    "name": "Spinach Moong Dal Pancakes",
+    "dietary_type": "Vegan",
+    "description": "Wholesome savory pancakes crafted with blended green moong sprouts, spinach purée, and cumin seasoning.",
+    "ingredients": [
+      "Cumin Seeds",
+      "Ginger",
+      "Spinach",
+      "Vegetable Oil",
+      "Sprouted Moong"
+    ]
+  },
+  {
+    "id": 302,
+    "name": "Roasted Vegetable Breakfast Wrap",
+    "dietary_type": "Vegan",
+    "description": "Whole wheat tortilla rolled with roasted bell peppers, zucchini, baby spinach, and seasoned hummus.",
+    "ingredients": [
+      "Capsicum",
+      "Spinach",
+      "Zucchini",
+      "Whole Wheat Tortilla",
+      "Hummus"
+    ]
+  },
+  {
+    "id": 303,
+    "name": "Mushroom Bell Pepper Sauté on Toast",
+    "dietary_type": "Vegan",
+    "description": "Sautéed button mushrooms and sweet tri-color bell peppers seasoned with oregano and piled high on garlic toast.",
+    "ingredients": [
+      "Olive Oil",
+      "Capsicum",
+      "Garlic",
+      "Whole Wheat Bread",
+      "Mushroom"
+    ]
+  },
+  {
+    "id": 304,
+    "name": "Spiced Oatmeal with Dates and Flax",
+    "dietary_type": "Vegan",
+    "description": "Rolled oats simmered with cinnamon and cardamom, naturally sweetened with chopped Medjool dates and topped with flaxseeds.",
+    "ingredients": [
+      "Rolled Oats",
+      "Cinnamon Powder",
+      "Dates",
+      "Flaxseeds"
+    ]
+  },
+  {
+    "id": 305,
+    "name": "Sweet Potato Roti with Mint Dip",
+    "dietary_type": "Vegan",
+    "description": "Soft unleavened flatbread prepared with mashed boiled sweet potatoes, whole wheat flour, and roasted cumin.",
+    "ingredients": [
+      "Cumin Seeds",
+      "Green Chilli",
+      "Sweet Potato",
+      "Whole Wheat Flour"
+    ]
+  },
+  {
+    "id": 306,
+    "name": "Warm Millet Milk Porridge",
+    "dietary_type": "Vegetarian",
+    "description": "Creamy millet porridge gently simmered in low-fat dairy milk, scented with crushed cardamom and topped with toasted almonds.",
+    "ingredients": [
+      "Foxtail Millet",
+      "Almonds",
+      "Cardamom Powder",
+      "Low Fat Milk"
+    ]
+  },
+  {
+    "id": 307,
+    "name": "Boiled Egg Avocado Toast",
+    "dietary_type": "Eggetarian",
+    "description": "Toasted whole grain bread layered with seasoned mashed avocado and topped with sliced hard-boiled eggs and chili flakes.",
+    "ingredients": [
+      "Lemon Juice",
+      "Avocado",
+      "Whole Grain Bread",
+      "Egg",
+      "Chilli Flakes"
+    ]
+  },
+  {
+    "id": 308,
+    "name": "Egg White Vegetable Frittata",
+    "dietary_type": "Eggetarian",
+    "description": "Fluffy baked egg white skillet packed with bell peppers, baby spinach, onions, and fresh parsley.",
+    "ingredients": [
+      "Olive Oil",
+      "Onion",
+      "Capsicum",
+      "Spinach",
+      "Egg"
+    ]
+  },
+  {
+    "id": 309,
+    "name": "Poached Egg over Sautéed Spinach",
+    "dietary_type": "Eggetarian",
+    "description": "Perfect soft-poached farm eggs resting on a bed of garlic-sautéed spinach with whole grain toast.",
+    "ingredients": [
+      "Olive Oil",
+      "Spinach",
+      "Garlic",
+      "Whole Grain Bread",
+      "Egg"
+    ]
+  },
+  {
+    "id": 310,
+    "name": "Scrambled Egg Wrap with Capsicum",
+    "dietary_type": "Eggetarian",
+    "description": "Soft scrambled eggs cooked with diced tri-color bell peppers, rolled in a warm whole wheat flatbread.",
+    "ingredients": [
+      "Olive Oil",
+      "Onion",
+      "Capsicum",
+      "Whole Wheat Tortilla",
+      "Egg"
+    ]
+  },
+  {
+    "id": 311,
+    "name": "Tomato Bell Pepper Shakshuka",
+    "dietary_type": "Eggetarian",
+    "description": "Traditional Mediterranean breakfast of eggs gently poached in a simmering spiced tomato, garlic, and bell pepper sauce.",
+    "ingredients": [
+      "Capsicum",
+      "Cumin Powder",
+      "Garlic",
+      "Tomato",
+      "Egg"
+    ]
+  },
+  {
+    "id": 312,
+    "name": "Sunny Side Up Egg on Rye Toast",
+    "dietary_type": "Eggetarian",
+    "description": "Crispy toasted artisan rye bread topped with a gently pan-fried sunny side up egg and cracked black peppercorns.",
+    "ingredients": [
+      "Olive Oil",
+      "Black Pepper",
+      "Salt",
+      "Egg",
+      "Rye Bread"
+    ]
+  },
+  {
+    "id": 313,
+    "name": "Egg Onion Uttapam",
+    "dietary_type": "Eggetarian",
+    "description": "Thick fermented rice and lentil pancake topped with spiced beaten egg, chopped red onions, and green chilies.",
+    "ingredients": [
+      "Dosa Batter",
+      "Onion",
+      "Green Chilli",
+      "Vegetable Oil",
+      "Egg"
+    ]
+  },
+  {
+    "id": 314,
+    "name": "Egg Methi Paratha",
+    "dietary_type": "Eggetarian",
+    "description": "Whole wheat flatbread dough layered with fresh fenugreek leaves and stuffed with seasoned scrambled eggs.",
+    "ingredients": [
+      "Onion",
+      "Vegetable Oil",
+      "Whole Wheat Flour",
+      "Fresh Methi Leaves",
+      "Egg"
+    ]
+  },
+  {
+    "id": 315,
+    "name": "Baked Egg in Avocado Cup",
+    "dietary_type": "Eggetarian",
+    "description": "Ripe avocado halved and pitted, filled with a fresh egg and baked until whites are set and yolk is warm and runny.",
+    "ingredients": [
+      "Black Pepper",
+      "Avocado",
+      "Egg",
+      "Chilli Flakes"
+    ]
+  },
+  {
+    "id": 316,
+    "name": "Grilled Chicken Breakfast Sausage with Eggs",
+    "dietary_type": "Non-Vegetarian",
+    "description": "Lean grilled chicken sausages served alongside sunny side eggs and grilled cherry tomatoes.",
+    "ingredients": [
+      "Olive Oil",
+      "Tomato",
+      "Egg",
+      "Chicken Sausage"
+    ]
+  },
+  {
+    "id": 317,
+    "name": "Smoked Salmon Whole Wheat Bagel",
+    "dietary_type": "Non-Vegetarian",
+    "description": "Toasted whole wheat bagel layered with light cream cheese, delicate smoked salmon slices, capers, and cucumber.",
+    "ingredients": [
+      "Cucumber",
+      "Whole Wheat Bagel",
+      "Smoked Salmon",
+      "Cream Cheese",
+      "Dill Leaves"
+    ]
+  },
+  {
+    "id": 318,
+    "name": "Shredded Chicken Toast with Herbs",
+    "dietary_type": "Non-Vegetarian",
+    "description": "Poached and shredded lean chicken breast tossed with Greek yogurt, dijon mustard, and celery on toasted rye.",
+    "ingredients": [
+      "Chicken Breast",
+      "Greek Yogurt",
+      "Black Pepper",
+      "Whole Grain Bread",
+      "Celery"
+    ]
+  },
+  {
+    "id": 319,
+    "name": "Chicken Ham and Cheese Roll",
+    "dietary_type": "Non-Vegetarian",
+    "description": "Lean smoked chicken ham wrapped with low-fat cheddar and fresh lettuce leaves in a warm whole wheat tortilla.",
+    "ingredients": [
+      "Lettuce",
+      "Cheddar Cheese",
+      "Tomato",
+      "Whole Wheat Tortilla",
+      "Chicken Ham"
+    ]
+  },
+  {
+    "id": 320,
+    "name": "Chicken Keema Toast",
+    "dietary_type": "Non-Vegetarian",
+    "description": "Spiced minced chicken cooked with onions, tomatoes, and aromatic garam masala, served over toasted multi-seed bread.",
+    "ingredients": [
+      "Garam Masala",
+      "Onion",
+      "Vegetable Oil",
+      "Tomato",
+      "Whole Grain Bread",
+      "Minced Chicken"
+    ]
+  },
+  {
+    "id": 321,
+    "name": "Turkey Breast Spinach Wrap",
+    "dietary_type": "Non-Vegetarian",
+    "description": "Thinly sliced roasted turkey breast rolled with baby spinach, sliced red onions, and honey mustard in a whole wheat wrap.",
+    "ingredients": [
+      "Onion",
+      "Spinach",
+      "Whole Wheat Tortilla",
+      "Turkey Breast",
+      "Mustard Sauce"
+    ]
+  },
+  {
+    "id": 322,
+    "name": "Scrambled Egg with Smoked Salmon",
+    "dietary_type": "Non-Vegetarian",
+    "description": "Creamy soft scrambled eggs folded with smoked salmon ribbons and fresh chopped chives, served with rye toast.",
+    "ingredients": [
+      "Olive Oil",
+      "Egg",
+      "Rye Bread",
+      "Smoked Salmon",
+      "Fresh Chives"
+    ]
+  },
+  {
+    "id": 323,
+    "name": "Masala Chicken Omelette",
+    "dietary_type": "Non-Vegetarian",
+    "description": "Two-egg omelette filled with seasoned shredded chicken breast, green chilies, onions, and fresh coriander leaves.",
+    "ingredients": [
+      "Chicken Breast",
+      "Onion",
+      "Green Chilli",
+      "Coriander Leaves",
+      "Vegetable Oil",
+      "Egg"
+    ]
+  }
+]

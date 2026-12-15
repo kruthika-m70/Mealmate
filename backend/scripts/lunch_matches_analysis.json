@@ -1,0 +1,354 @@
+[
+  {
+    "file": "Roasted Cauliflower Tahini Bowl.jpg",
+    "score": 1,
+    "type": "exact",
+    "recipeId": 361,
+    "recipeName": "Roasted Cauliflower Tahini Bowl",
+    "currentImg": "/images/recipes/lunch/Roasted Cauliflower Tahini Bowl.jpg"
+  },
+  {
+    "file": "Fish Brown Rice Vegetable Plate.jpg",
+    "score": 0.95,
+    "type": "words_exact_reordered",
+    "recipeId": 116,
+    "recipeName": "Fish Vegetable Brown Rice Plate",
+    "currentImg": "/images/recipes/lunch/Fish Vegetable Brown Rice Plate.jpeg"
+  },
+  {
+    "file": "Paneer Stuffed Bell Pepper with Rice.jpg",
+    "score": 0.95,
+    "type": "words_exact_reordered",
+    "recipeId": 122,
+    "recipeName": "Paneer Stuffed Bell Pepper Rice",
+    "currentImg": "/images/recipes/lunch/Paneer Stuffed Bell Pepper Rice.jpeg"
+  },
+  {
+    "file": "Baked Chicken Vegetable Whole Wheat Pasta.webp",
+    "score": 0.83,
+    "type": "high_similarity",
+    "recipeId": 131,
+    "recipeName": "Chicken Vegetable Whole Wheat Pasta",
+    "currentImg": "/images/recipes/lunch/Chicken Vegetable Whole Wheat Pasta.jpeg"
+  },
+  {
+    "file": "Prawn Broccoli Brown Rice Stir Fry.jpg",
+    "score": 0.71,
+    "type": "high_similarity",
+    "recipeId": 350,
+    "recipeName": "Tofu Broccoli Brown Rice Stir-Fry",
+    "currentImg": "/images/recipes/lunch/Tofu Broccoli Brown Rice Stir-Fry.jpg"
+  },
+  {
+    "file": "Black Bean Sweet Potato Wrap.jpg",
+    "score": 0.67,
+    "type": "high_similarity",
+    "recipeId": 358,
+    "recipeName": "Sweet Potato Black Bean Skillet",
+    "currentImg": "/images/recipes/lunch/Sweet Potato Black Bean Skillet.jpg"
+  },
+  {
+    "file": "Broccoli Egg Brown Rice Bowl.jpg",
+    "score": 0.67,
+    "type": "high_similarity",
+    "recipeId": 144,
+    "recipeName": "Egg Vegetable Brown Rice Bowl",
+    "currentImg": "/images/recipes/lunch/Egg Vegetable Brown Rice Bowl.jpeg"
+  },
+  {
+    "file": "Chicken Spinach Whole Wheat Pasta.jpg",
+    "score": 0.67,
+    "type": "high_similarity",
+    "recipeId": 131,
+    "recipeName": "Chicken Vegetable Whole Wheat Pasta",
+    "currentImg": "/images/recipes/lunch/Chicken Vegetable Whole Wheat Pasta.jpeg"
+  },
+  {
+    "file": "Fish Coconut Curry with Red Rice.jpg",
+    "score": 0.67,
+    "type": "high_similarity",
+    "recipeId": 377,
+    "recipeName": "Malabar Fish Curry with Red Rice",
+    "currentImg": "/images/recipes/lunch/Malabar Fish Curry with Red Rice.jpg"
+  },
+  {
+    "file": "Lentil Sweet Potato Rice Bowl.jpg",
+    "score": 0.67,
+    "type": "high_similarity",
+    "recipeId": 101,
+    "recipeName": "Sweet Potato Lentil Lunch Bowl",
+    "currentImg": "/images/recipes/lunch/Sweet Potato Lentil Lunch Bowl.jpeg"
+  },
+  {
+    "file": "Mushroom Egg Whole Wheat Pasta.jpg",
+    "score": 0.67,
+    "type": "high_similarity",
+    "recipeId": 363,
+    "recipeName": "Zucchini Mushroom Whole Wheat Pasta",
+    "currentImg": "/images/recipes/lunch/Zucchini Mushroom Whole Wheat Pasta.jpg"
+  },
+  {
+    "file": "Paneer Lentil Whole Wheat Bowl.jpg",
+    "score": 0.67,
+    "type": "high_similarity",
+    "recipeId": 119,
+    "recipeName": "Broccoli Lentil Whole Wheat Bowl",
+    "currentImg": "/images/recipes/lunch/Broccoli Lentil Whole Wheat Bowl.jpeg"
+  },
+  {
+    "file": "Prawn Vegetable Rice Paper Rolls.jpg",
+    "score": 0.67,
+    "type": "high_similarity",
+    "recipeId": 147,
+    "recipeName": "Vegetable Lentil Rice Paper Rolls",
+    "currentImg": "/images/recipes/lunch/Vegetable Lentil Rice Paper Rolls.jpeg"
+  },
+  {
+    "file": "Tempeh Brown Rice Vegetable Bowl.jpg",
+    "score": 0.67,
+    "type": "high_similarity",
+    "recipeId": 128,
+    "recipeName": "Vegetable Peanut Brown Rice Bowl",
+    "currentImg": "/images/recipes/lunch/Vegetable Peanut Brown Rice Bowl.jpeg"
+  },
+  {
+    "file": "Tempeh Brown Rice Vegetable Bowl.jpg",
+    "score": 0.67,
+    "type": "high_similarity",
+    "recipeId": 139,
+    "recipeName": "Turkey Vegetable Brown Rice Bowl",
+    "currentImg": "/images/recipes/lunch/Turkey Vegetable Brown Rice Bowl.jpeg"
+  },
+  {
+    "file": "Tempeh Brown Rice Vegetable Bowl.jpg",
+    "score": 0.67,
+    "type": "high_similarity",
+    "recipeId": 144,
+    "recipeName": "Egg Vegetable Brown Rice Bowl",
+    "currentImg": "/images/recipes/lunch/Egg Vegetable Brown Rice Bowl.jpeg"
+  },
+  {
+    "file": "tuna sweet potato lunch bowl.jpg",
+    "score": 0.67,
+    "type": "high_similarity",
+    "recipeId": 101,
+    "recipeName": "Sweet Potato Lentil Lunch Bowl",
+    "currentImg": "/images/recipes/lunch/Sweet Potato Lentil Lunch Bowl.jpeg"
+  },
+  {
+    "file": "Vegetable Egg Stuffed Whole Wheat Wrap.webp",
+    "score": 0.67,
+    "type": "high_similarity",
+    "recipeId": 93,
+    "recipeName": "Vegetable Whole Wheat Wrap",
+    "currentImg": "/images/recipes/lunch/Vegetable Whole Wheat Wrap.jpeg"
+  },
+  {
+    "file": "Chicken and Vegetable Millet Casserole.jpg",
+    "score": 0.6,
+    "type": "high_similarity",
+    "recipeId": 136,
+    "recipeName": "Chicken Vegetable Millet Khichdi",
+    "currentImg": "/images/recipes/lunch/Chicken Vegetable Millet Khichdi.jpeg"
+  },
+  {
+    "file": "Chicken Broccoli Millet Bowl.jpg",
+    "score": 0.6,
+    "type": "high_similarity",
+    "recipeId": 114,
+    "recipeName": "Grilled Chicken Millet Bowl",
+    "currentImg": "/images/recipes/lunch/Grilled Chicken Millet Bowl.jpeg"
+  },
+  {
+    "file": "Chicken Millet Breakfast Bowl.jpeg",
+    "score": 0.6,
+    "type": "high_similarity",
+    "recipeId": 114,
+    "recipeName": "Grilled Chicken Millet Bowl",
+    "currentImg": "/images/recipes/lunch/Grilled Chicken Millet Bowl.jpeg"
+  },
+  {
+    "file": "Coconut Chickpea Millet Curry.jpg",
+    "score": 0.6,
+    "type": "high_similarity",
+    "recipeId": 359,
+    "recipeName": "Chickpea Spinach Coconut Curry",
+    "currentImg": "/images/recipes/lunch/Chickpea Spinach Coconut Curry.jpg"
+  },
+  {
+    "file": "Egg Curry with Vegetable Millet.jpg",
+    "score": 0.6,
+    "type": "high_similarity",
+    "recipeId": 126,
+    "recipeName": "Egg Vegetable Millet Pilaf",
+    "currentImg": "/images/recipes/lunch/Egg Vegetable Millet Pilaf.jpeg"
+  },
+  {
+    "file": "Egg Vegetable Couscous Bowl.jpg",
+    "score": 0.6,
+    "type": "high_similarity",
+    "recipeId": 94,
+    "recipeName": "Egg Vegetable Rice Bowl",
+    "currentImg": "/images/recipes/lunch/Egg Vegetable Rice Bowl.jpeg"
+  },
+  {
+    "file": "Egg Vegetable Couscous Bowl.jpg",
+    "score": 0.6,
+    "type": "high_similarity",
+    "recipeId": 99,
+    "recipeName": "Vegetable Couscous Lunch Bowl",
+    "currentImg": "/images/recipes/lunch/Vegetable Couscous Lunch Bowl.jpeg"
+  },
+  {
+    "file": "Grilled Salmon Millet Bowl.jpg",
+    "score": 0.6,
+    "type": "high_similarity",
+    "recipeId": 114,
+    "recipeName": "Grilled Chicken Millet Bowl",
+    "currentImg": "/images/recipes/lunch/Grilled Chicken Millet Bowl.jpeg"
+  },
+  {
+    "file": "Lentil Mushroom Shepherd's Pie.jpg",
+    "score": 0.6,
+    "type": "high_similarity",
+    "recipeId": 357,
+    "recipeName": "Lentil Vegetable Shepherd's Pie",
+    "currentImg": "/images/recipes/lunch/Lentil Vegetable Shepherd's Pie.jpg"
+  },
+  {
+    "file": "Paneer Mushroom Barley Bowl.jpg",
+    "score": 0.6,
+    "type": "high_similarity",
+    "recipeId": 133,
+    "recipeName": "Paneer Vegetable Barley Bowl",
+    "currentImg": "/images/recipes/lunch/Paneer Vegetable Barley Bowl.jpeg"
+  },
+  {
+    "file": "paneer quinoa veg bowl.jpg",
+    "score": 0.6,
+    "type": "high_similarity",
+    "recipeId": 105,
+    "recipeName": "Paneer Peas Quinoa Bowl",
+    "currentImg": "/images/recipes/lunch/Paneer Peas Quinoa Bowl.jpeg"
+  },
+  {
+    "file": "Prawn Quinoa Vegetable Bowl.webp",
+    "score": 0.6,
+    "type": "high_similarity",
+    "recipeId": 95,
+    "recipeName": "Lemon Vegetable Quinoa Bowl",
+    "currentImg": "/images/recipes/lunch/Lemon Vegetable Quinoa Bowl.jpeg"
+  },
+  {
+    "file": "Prawn Quinoa Vegetable Bowl.webp",
+    "score": 0.6,
+    "type": "high_similarity",
+    "recipeId": 145,
+    "recipeName": "Fish Vegetable Quinoa Bowl",
+    "currentImg": "/images/recipes/lunch/Fish Vegetable Quinoa Bowl.jpeg"
+  },
+  {
+    "file": "prwan spinach rice bowl.jpg",
+    "score": 0.6,
+    "type": "high_similarity",
+    "recipeId": 96,
+    "recipeName": "Spinach Chickpea Rice Bowl",
+    "currentImg": "/images/recipes/lunch/Spinach Chickpea Rice Bowl.jpeg"
+  },
+  {
+    "file": "Spinach Egg Quinoa Salad.jpg",
+    "score": 0.6,
+    "type": "high_similarity",
+    "recipeId": 143,
+    "recipeName": "Chicken Spinach Quinoa Salad",
+    "currentImg": "/images/recipes/lunch/Chicken Spinach Quinoa Salad.jpeg"
+  },
+  {
+    "file": "Vegetable Egg Barley Pilaf.jpg",
+    "score": 0.6,
+    "type": "high_similarity",
+    "recipeId": 104,
+    "recipeName": "Vegetable Barley Chickpea Pilaf",
+    "currentImg": "/images/recipes/lunch/Vegetable Barley Chickpea Pilaf.jpeg"
+  },
+  {
+    "file": "Vegetable Egg Barley Pilaf.jpg",
+    "score": 0.6,
+    "type": "high_similarity",
+    "recipeId": 126,
+    "recipeName": "Egg Vegetable Millet Pilaf",
+    "currentImg": "/images/recipes/lunch/Egg Vegetable Millet Pilaf.jpeg"
+  },
+  {
+    "file": "Vegetable Egg Millet Casserole.jpg",
+    "score": 0.6,
+    "type": "high_similarity",
+    "recipeId": 126,
+    "recipeName": "Egg Vegetable Millet Pilaf",
+    "currentImg": "/images/recipes/lunch/Egg Vegetable Millet Pilaf.jpeg"
+  },
+  {
+    "file": "Vegetable Egg Rice Pancakes.jpeg",
+    "score": 0.6,
+    "type": "high_similarity",
+    "recipeId": 94,
+    "recipeName": "Egg Vegetable Rice Bowl",
+    "currentImg": "/images/recipes/lunch/Egg Vegetable Rice Bowl.jpeg"
+  },
+  {
+    "file": "Vegetable Quinoa Breakfast Bowl.jpeg",
+    "score": 0.6,
+    "type": "high_similarity",
+    "recipeId": 95,
+    "recipeName": "Lemon Vegetable Quinoa Bowl",
+    "currentImg": "/images/recipes/lunch/Lemon Vegetable Quinoa Bowl.jpeg"
+  },
+  {
+    "file": "Vegetable Quinoa Breakfast Bowl.jpeg",
+    "score": 0.6,
+    "type": "high_similarity",
+    "recipeId": 145,
+    "recipeName": "Fish Vegetable Quinoa Bowl",
+    "currentImg": "/images/recipes/lunch/Fish Vegetable Quinoa Bowl.jpeg"
+  },
+  {
+    "file": "Chicken Spinach Whole Wheat Pasta.jpg",
+    "score": 0.57,
+    "type": "high_similarity",
+    "recipeId": 123,
+    "recipeName": "Sweet Corn Spinach Whole Wheat Pasta",
+    "currentImg": "/images/recipes/lunch/Sweet Corn Spinach Whole Wheat Pasta.jpeg"
+  },
+  {
+    "file": "chicken sweet corn brown rice bowl.jpg",
+    "score": 0.57,
+    "type": "high_similarity",
+    "recipeId": 125,
+    "recipeName": "Chicken Chickpea Brown Rice Bowl",
+    "currentImg": "/images/recipes/lunch/Chicken Chickpea Brown Rice Bowl.jpeg"
+  },
+  {
+    "file": "Prawn Broccoli Brown Rice Stir Fry.jpg",
+    "score": 0.57,
+    "type": "high_similarity",
+    "recipeId": 134,
+    "recipeName": "Prawn Vegetable Rice Stir Fry",
+    "currentImg": "/images/recipes/lunch/Prawn Vegetable Rice Stir Fry.jpeg"
+  },
+  {
+    "file": "Tofu Broccoli Brown Rice Bowl.jpg",
+    "score": 0.57,
+    "type": "high_similarity",
+    "recipeId": 350,
+    "recipeName": "Tofu Broccoli Brown Rice Stir-Fry",
+    "currentImg": "/images/recipes/lunch/Tofu Broccoli Brown Rice Stir-Fry.jpg"
+  },
+  {
+    "file": "Vegetable Egg Stuffed Whole Wheat Wrap.webp",
+    "score": 0.57,
+    "type": "high_similarity",
+    "recipeId": 108,
+    "recipeName": "Vegetable Hummus Whole Wheat Wrap",
+    "currentImg": "/images/recipes/lunch/Vegetable Hummus Whole Wheat Wrap.jpeg"
+  }
+]

@@ -1,0 +1,2234 @@
+[
+  {
+    "recipeId": 68,
+    "recipeName": "Masala Scrambled Egg Toast",
+    "dietary": "Eggetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Masala Scrambled Egg Toast.jpeg",
+    "file": "Mushroom Scrambled Egg Toast.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 12,
+    "overlap": [
+      "scrambled",
+      "egg",
+      "toast"
+    ],
+    "dishEquiv": 6
+  },
+  {
+    "recipeId": 51,
+    "recipeName": "Quinoa Vegetable Breakfast Bowl",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Quinoa Vegetable Breakfast Bowl.jpeg",
+    "file": "Vegetable Quinoa Breakfast Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 10,
+    "overlap": [
+      "quinoa",
+      "vegetable",
+      "breakfast",
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 6,
+    "recipeName": "Masala Egg Omelette with Brown Bread",
+    "dietary": "Eggetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Masala Egg Omelette with Brown Bread.jpeg",
+    "file": "Masala Egg White Omelette.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 9,
+    "overlap": [
+      "masala",
+      "egg",
+      "omelette"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 55,
+    "recipeName": "Paneer Stuffed Multigrain Paratha",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Paneer Stuffed Multigrain Paratha.jpeg",
+    "file": "Paneer Stuffed Millet Paratha.jpeg",
+    "fileDietary": "Vegetarian",
+    "score": 9,
+    "overlap": [
+      "paneer",
+      "stuffed",
+      "paratha"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 71,
+    "recipeName": "Corn Paneer Breakfast Wrap",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Corn Paneer Breakfast Wrap.jpeg",
+    "file": "Sweet Corn Tofu Breakfast Wrap.jpeg",
+    "fileDietary": "Vegan",
+    "score": 9,
+    "overlap": [
+      "corn",
+      "breakfast",
+      "wrap"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 285,
+    "recipeName": "Chia Coconut Pudding with Mango",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/recipe_285.jpeg",
+    "file": "Coconut Mango Millet Pudding.jpeg",
+    "fileDietary": "Vegan",
+    "score": 9,
+    "overlap": [
+      "coconut",
+      "pudding",
+      "mango"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 316,
+    "recipeName": "Grilled Chicken Breakfast Sausage with Eggs",
+    "dietary": "Non-Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/recipe_316.jpeg",
+    "file": "Egg and Chicken Sausage Breakfast Bowl.jpeg",
+    "fileDietary": "Non-Vegetarian",
+    "score": 9,
+    "overlap": [
+      "chicken",
+      "breakfast",
+      "sausage"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 43,
+    "recipeName": "Greek Yogurt Fruit Oat Bowl",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Greek Yogurt Fruit Oat Bowl.jpeg",
+    "file": "Greek Yogurt Berry Breakfast Bowl.jpeg",
+    "fileDietary": "Vegetarian",
+    "score": 8,
+    "overlap": [
+      "greek",
+      "yogurt",
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 46,
+    "recipeName": "Sweet Potato Breakfast Hash",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Sweet Potato Breakfast Hash.jpeg",
+    "file": "Sweet Potato Chickpea Breakfast Hash.jpeg",
+    "fileDietary": "Vegan",
+    "score": 8,
+    "overlap": [
+      "sweet",
+      "potato",
+      "breakfast",
+      "hash"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 83,
+    "recipeName": "Mango Yogurt Breakfast Bowl",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Mango Yogurt Breakfast Bowl.jpeg",
+    "file": "Greek Yogurt Berry Breakfast Bowl.jpeg",
+    "fileDietary": "Vegetarian",
+    "score": 8,
+    "overlap": [
+      "yogurt",
+      "breakfast",
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 83,
+    "recipeName": "Mango Yogurt Breakfast Bowl",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Mango Yogurt Breakfast Bowl.jpeg",
+    "file": "Ragi Yogurt Breakfast Bowl.jpeg",
+    "fileDietary": "Vegetarian",
+    "score": 8,
+    "overlap": [
+      "yogurt",
+      "breakfast",
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 83,
+    "recipeName": "Mango Yogurt Breakfast Bowl",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Mango Yogurt Breakfast Bowl.jpeg",
+    "file": "Sweet Potato Yogurt Breakfast Bowl.jpeg",
+    "fileDietary": "Vegetarian",
+    "score": 8,
+    "overlap": [
+      "yogurt",
+      "breakfast",
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 38,
+    "recipeName": "Tofu Vegetable Scramble",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Tofu Vegetable Scramble.jpeg",
+    "file": "Tofu Scramble Breakfast Sandwich.jpeg",
+    "fileDietary": "Vegan",
+    "score": 7,
+    "overlap": [
+      "tofu",
+      "scramble"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 41,
+    "recipeName": "Masala Egg Bhurji Toast",
+    "dietary": "Eggetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Masala Egg Bhurji Toast.jpeg",
+    "file": "Mushroom Scrambled Egg Toast.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 7,
+    "overlap": [
+      "egg",
+      "toast"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 41,
+    "recipeName": "Masala Egg Bhurji Toast",
+    "dietary": "Eggetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Masala Egg Bhurji Toast.jpeg",
+    "file": "Tomato Basil Egg Toast.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 7,
+    "overlap": [
+      "egg",
+      "toast"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 59,
+    "recipeName": "Vegetable Tofu Scramble",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Vegetable Tofu Scramble.jpeg",
+    "file": "Tofu Scramble Breakfast Sandwich.jpeg",
+    "fileDietary": "Vegan",
+    "score": 7,
+    "overlap": [
+      "tofu",
+      "scramble"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 68,
+    "recipeName": "Masala Scrambled Egg Toast",
+    "dietary": "Eggetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Masala Scrambled Egg Toast.jpeg",
+    "file": "Tomato Basil Egg Toast.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 7,
+    "overlap": [
+      "egg",
+      "toast"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 75,
+    "recipeName": "Avocado Egg Breakfast Toast",
+    "dietary": "Eggetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Avocado Egg Breakfast Toast.jpeg",
+    "file": "Mushroom Scrambled Egg Toast.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 7,
+    "overlap": [
+      "egg",
+      "toast"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 75,
+    "recipeName": "Avocado Egg Breakfast Toast",
+    "dietary": "Eggetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Avocado Egg Breakfast Toast.jpeg",
+    "file": "Tomato Basil Egg Toast.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 7,
+    "overlap": [
+      "egg",
+      "toast"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 78,
+    "recipeName": "Apple Walnut Breakfast Porridge",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Apple Walnut Breakfast Porridge.jpeg",
+    "file": "Millet Almond Breakfast Porridge.jpeg",
+    "fileDietary": "Vegan",
+    "score": 7,
+    "overlap": [
+      "breakfast",
+      "porridge"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 79,
+    "recipeName": "Vegetable Egg Muffins",
+    "dietary": "Eggetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Vegetable Egg Muffins.jpeg",
+    "file": "Spinach Egg Breakfast Muffins.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 7,
+    "overlap": [
+      "egg",
+      "muffins"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 275,
+    "recipeName": "Amaranth Almond Porridge",
+    "dietary": "Vegan",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Amaranth Almond Porridge.jpg",
+    "file": "Millet Almond Breakfast Porridge.jpeg",
+    "fileDietary": "Vegan",
+    "score": 7,
+    "overlap": [
+      "almond",
+      "porridge"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 287,
+    "recipeName": "Buckwheat Vegetable Pancakes",
+    "dietary": "Vegan",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Buckwheat Vegetable Pancakes.jpg",
+    "file": "Peanut Butter Buckwheat Pancakes.jpeg",
+    "fileDietary": "Vegan",
+    "score": 7,
+    "overlap": [
+      "buckwheat",
+      "pancakes"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 297,
+    "recipeName": "Blueberry Almond Porridge",
+    "dietary": "Vegan",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Blueberry Almond Porridge.jpg",
+    "file": "Millet Almond Breakfast Porridge.jpeg",
+    "fileDietary": "Vegan",
+    "score": 7,
+    "overlap": [
+      "almond",
+      "porridge"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 302,
+    "recipeName": "Roasted Vegetable Breakfast Wrap",
+    "dietary": "Vegan",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Roasted Vegetable Breakfast Wrap.jpg",
+    "file": "Sweet Corn Tofu Breakfast Wrap.jpeg",
+    "fileDietary": "Vegan",
+    "score": 7,
+    "overlap": [
+      "breakfast",
+      "wrap"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 306,
+    "recipeName": "Warm Millet Milk Porridge",
+    "dietary": "Vegetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Warm Millet Milk Porridge.jpg",
+    "file": "Millet Almond Breakfast Porridge.jpeg",
+    "fileDietary": "Vegan",
+    "score": 7,
+    "overlap": [
+      "millet",
+      "porridge"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 307,
+    "recipeName": "Boiled Egg Avocado Toast",
+    "dietary": "Eggetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Boiled Egg Avocado Toast.jpg",
+    "file": "Mushroom Scrambled Egg Toast.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 7,
+    "overlap": [
+      "egg",
+      "toast"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 307,
+    "recipeName": "Boiled Egg Avocado Toast",
+    "dietary": "Eggetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Boiled Egg Avocado Toast.jpg",
+    "file": "Tomato Basil Egg Toast.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 7,
+    "overlap": [
+      "egg",
+      "toast"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 308,
+    "recipeName": "Egg White Vegetable Frittata",
+    "dietary": "Eggetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Egg White Vegetable Frittata.jpg",
+    "file": "Broccoli Egg Cheese Frittata.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 7,
+    "overlap": [
+      "egg",
+      "frittata"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 310,
+    "recipeName": "Scrambled Egg Wrap with Capsicum",
+    "dietary": "Eggetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Scrambled Egg Wrap with Capsicum.jpg",
+    "file": "Mushroom Scrambled Egg Toast.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 7,
+    "overlap": [
+      "scrambled",
+      "egg"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 312,
+    "recipeName": "Sunny Side Up Egg on Rye Toast",
+    "dietary": "Eggetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Sunny Side Up Egg on Rye Toast.jpg",
+    "file": "Mushroom Scrambled Egg Toast.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 7,
+    "overlap": [
+      "egg",
+      "toast"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 312,
+    "recipeName": "Sunny Side Up Egg on Rye Toast",
+    "dietary": "Eggetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Sunny Side Up Egg on Rye Toast.jpg",
+    "file": "Tomato Basil Egg Toast.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 7,
+    "overlap": [
+      "egg",
+      "toast"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 323,
+    "recipeName": "Masala Chicken Omelette",
+    "dietary": "Non-Vegetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Masala Chicken Omelette.jpg",
+    "file": "Chicken Spinach Breakfast Omelette.jpeg",
+    "fileDietary": "Non-Vegetarian",
+    "score": 7,
+    "overlap": [
+      "chicken",
+      "omelette"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 43,
+    "recipeName": "Greek Yogurt Fruit Oat Bowl",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Greek Yogurt Fruit Oat Bowl.jpeg",
+    "file": "Ragi Yogurt Breakfast Bowl.jpeg",
+    "fileDietary": "Vegetarian",
+    "score": 6,
+    "overlap": [
+      "yogurt",
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 43,
+    "recipeName": "Greek Yogurt Fruit Oat Bowl",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Greek Yogurt Fruit Oat Bowl.jpeg",
+    "file": "Sweet Potato Yogurt Breakfast Bowl.jpeg",
+    "fileDietary": "Vegetarian",
+    "score": 6,
+    "overlap": [
+      "yogurt",
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 51,
+    "recipeName": "Quinoa Vegetable Breakfast Bowl",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Quinoa Vegetable Breakfast Bowl.jpeg",
+    "file": "Apple Flaxseed Breakfast Smoothie Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 6,
+    "overlap": [
+      "breakfast",
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 51,
+    "recipeName": "Quinoa Vegetable Breakfast Bowl",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Quinoa Vegetable Breakfast Bowl.jpeg",
+    "file": "Quinoa Vegetable Breakfast Patties.jpeg",
+    "fileDietary": "Vegan",
+    "score": 6,
+    "overlap": [
+      "quinoa",
+      "vegetable",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 51,
+    "recipeName": "Quinoa Vegetable Breakfast Bowl",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Quinoa Vegetable Breakfast Bowl.jpeg",
+    "file": "Savory Chickpea Breakfast Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 6,
+    "overlap": [
+      "breakfast",
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 64,
+    "recipeName": "Tomato Paneer Breakfast Sandwich",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Tomato Paneer Breakfast Sandwich.jpeg",
+    "file": "Masala Paneer Breakfast Sandwich.jpeg",
+    "fileDietary": "Vegetarian",
+    "score": 6,
+    "overlap": [
+      "paneer",
+      "breakfast",
+      "sandwich"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 73,
+    "recipeName": "Cucumber Mint Savory Yogurt Bowl",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Cucumber Mint Savory Yogurt Bowl.jpeg",
+    "file": "Greek Yogurt Berry Breakfast Bowl.jpeg",
+    "fileDietary": "Vegetarian",
+    "score": 6,
+    "overlap": [
+      "yogurt",
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 73,
+    "recipeName": "Cucumber Mint Savory Yogurt Bowl",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Cucumber Mint Savory Yogurt Bowl.jpeg",
+    "file": "Ragi Yogurt Breakfast Bowl.jpeg",
+    "fileDietary": "Vegetarian",
+    "score": 6,
+    "overlap": [
+      "yogurt",
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 73,
+    "recipeName": "Cucumber Mint Savory Yogurt Bowl",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Cucumber Mint Savory Yogurt Bowl.jpeg",
+    "file": "Savory Chickpea Breakfast Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 6,
+    "overlap": [
+      "savory",
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 73,
+    "recipeName": "Cucumber Mint Savory Yogurt Bowl",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Cucumber Mint Savory Yogurt Bowl.jpeg",
+    "file": "Sweet Potato Yogurt Breakfast Bowl.jpeg",
+    "fileDietary": "Vegetarian",
+    "score": 6,
+    "overlap": [
+      "yogurt",
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 74,
+    "recipeName": "Lentil Vegetable Breakfast Soup",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Lentil Vegetable Breakfast Soup.jpeg",
+    "file": "Vegetable Lentil Breakfast Crepes.jpeg",
+    "fileDietary": "Vegan",
+    "score": 6,
+    "overlap": [
+      "lentil",
+      "vegetable",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 75,
+    "recipeName": "Avocado Egg Breakfast Toast",
+    "dietary": "Eggetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Avocado Egg Breakfast Toast.jpeg",
+    "file": "Egg and Avocado Breakfast Pita.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 6,
+    "overlap": [
+      "avocado",
+      "egg",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 76,
+    "recipeName": "Pumpkin Seed Banana Smoothie Bowl",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Pumpkin Seed Banana Smoothie Bowl.jpeg",
+    "file": "Apple Flaxseed Breakfast Smoothie Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 6,
+    "overlap": [
+      "smoothie",
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 80,
+    "recipeName": "Ragi Idli with Coconut Chutney",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Ragi Idli with Coconut Chutney.jpeg",
+    "file": "Ragi Coconut Idli.jpeg",
+    "fileDietary": "Vegan",
+    "score": 6,
+    "overlap": [
+      "ragi",
+      "idli",
+      "coconut"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 83,
+    "recipeName": "Mango Yogurt Breakfast Bowl",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Mango Yogurt Breakfast Bowl.jpeg",
+    "file": "Apple Flaxseed Breakfast Smoothie Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 6,
+    "overlap": [
+      "breakfast",
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 83,
+    "recipeName": "Mango Yogurt Breakfast Bowl",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Mango Yogurt Breakfast Bowl.jpeg",
+    "file": "Savory Chickpea Breakfast Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 6,
+    "overlap": [
+      "breakfast",
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 83,
+    "recipeName": "Mango Yogurt Breakfast Bowl",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Mango Yogurt Breakfast Bowl.jpeg",
+    "file": "Vegetable Quinoa Breakfast Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 6,
+    "overlap": [
+      "breakfast",
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 84,
+    "recipeName": "Vegetable Quinoa Breakfast Pancakes",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Vegetable Quinoa Breakfast Pancakes.jpeg",
+    "file": "Quinoa Vegetable Breakfast Patties.jpeg",
+    "fileDietary": "Vegan",
+    "score": 6,
+    "overlap": [
+      "vegetable",
+      "quinoa",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 84,
+    "recipeName": "Vegetable Quinoa Breakfast Pancakes",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Vegetable Quinoa Breakfast Pancakes.jpeg",
+    "file": "Vegetable Quinoa Breakfast Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 6,
+    "overlap": [
+      "vegetable",
+      "quinoa",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 316,
+    "recipeName": "Grilled Chicken Breakfast Sausage with Eggs",
+    "dietary": "Non-Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/recipe_316.jpeg",
+    "file": "Grilled Chicken Egg Breakfast Sandwich.jpeg",
+    "fileDietary": "Non-Vegetarian",
+    "score": 6,
+    "overlap": [
+      "grilled",
+      "chicken",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 4,
+    "recipeName": "Oats Porridge",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Oats Porridge.jpeg",
+    "file": "Millet Almond Breakfast Porridge.jpeg",
+    "fileDietary": "Vegan",
+    "score": 5,
+    "overlap": [
+      "porridge"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 42,
+    "recipeName": "Spinach Corn Omelette",
+    "dietary": "Eggetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Spinach Corn Omelette.jpeg",
+    "file": "Masala Egg White Omelette.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 5,
+    "overlap": [
+      "omelette"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 47,
+    "recipeName": "Moong Dal Vegetable Cheela",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Moong Dal Vegetable Cheela.jpeg",
+    "file": "Vegetable Lentil Breakfast Crepes.jpeg",
+    "fileDietary": "Vegan",
+    "score": 5,
+    "overlap": [
+      "vegetable"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 50,
+    "recipeName": "Mushroom Spinach Omelette",
+    "dietary": "Eggetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Mushroom Spinach Omelette.jpeg",
+    "file": "Masala Egg White Omelette.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 5,
+    "overlap": [
+      "omelette"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 53,
+    "recipeName": "Ragi Vegetable Porridge",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Ragi Vegetable Porridge.jpeg",
+    "file": "Millet Almond Breakfast Porridge.jpeg",
+    "fileDietary": "Vegan",
+    "score": 5,
+    "overlap": [
+      "porridge"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 54,
+    "recipeName": "Spinach Corn Oats Pancakes",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Spinach Corn Oats Pancakes.jpeg",
+    "file": "Peanut Butter Buckwheat Pancakes.jpeg",
+    "fileDietary": "Vegan",
+    "score": 5,
+    "overlap": [
+      "pancakes"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 54,
+    "recipeName": "Spinach Corn Oats Pancakes",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Spinach Corn Oats Pancakes.jpeg",
+    "file": "Vegetable Lentil Cheese Pancakes.jpeg",
+    "fileDietary": "Vegetarian",
+    "score": 5,
+    "overlap": [
+      "pancakes"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 56,
+    "recipeName": "Moong Dal Spinach Pancakes",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Moong Dal Spinach Pancakes.jpeg",
+    "file": "Peanut Butter Buckwheat Pancakes.jpeg",
+    "fileDietary": "Vegan",
+    "score": 5,
+    "overlap": [
+      "pancakes"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 67,
+    "recipeName": "Vegetable Dalia Porridge",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Vegetable Dalia Porridge.jpeg",
+    "file": "Millet Almond Breakfast Porridge.jpeg",
+    "fileDietary": "Vegan",
+    "score": 5,
+    "overlap": [
+      "porridge"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 69,
+    "recipeName": "Coconut Rice Flour Pancakes",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Coconut Rice Flour Pancakes.jpeg",
+    "file": "Peanut Butter Buckwheat Pancakes.jpeg",
+    "fileDietary": "Vegan",
+    "score": 5,
+    "overlap": [
+      "pancakes"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 71,
+    "recipeName": "Corn Paneer Breakfast Wrap",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Corn Paneer Breakfast Wrap.jpeg",
+    "file": "Spinach Mushroom Tofu Wrap.jpeg",
+    "fileDietary": "Vegan",
+    "score": 5,
+    "overlap": [
+      "wrap"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 81,
+    "recipeName": "Banana Chia Breakfast Pudding",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Banana Chia Breakfast Pudding.jpeg",
+    "file": "Coconut Mango Millet Pudding.jpeg",
+    "fileDietary": "Vegan",
+    "score": 5,
+    "overlap": [
+      "pudding"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 84,
+    "recipeName": "Vegetable Quinoa Breakfast Pancakes",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Vegetable Quinoa Breakfast Pancakes.jpeg",
+    "file": "Peanut Butter Buckwheat Pancakes.jpeg",
+    "fileDietary": "Vegan",
+    "score": 5,
+    "overlap": [
+      "pancakes"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 291,
+    "recipeName": "Chickpea Flour Scramble",
+    "dietary": "Vegan",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Chickpea Flour Scramble.jpg",
+    "file": "Tofu Scramble Breakfast Sandwich.jpeg",
+    "fileDietary": "Vegan",
+    "score": 5,
+    "overlap": [
+      "scramble"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 294,
+    "recipeName": "Coconut Rice Porridge with Nuts",
+    "dietary": "Vegan",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Coconut Rice Porridge with Nuts.jpg",
+    "file": "Millet Almond Breakfast Porridge.jpeg",
+    "fileDietary": "Vegan",
+    "score": 5,
+    "overlap": [
+      "porridge"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 301,
+    "recipeName": "Spinach Moong Dal Pancakes",
+    "dietary": "Vegan",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Spinach Moong Dal Pancakes.jpg",
+    "file": "Peanut Butter Buckwheat Pancakes.jpeg",
+    "fileDietary": "Vegan",
+    "score": 5,
+    "overlap": [
+      "pancakes"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 302,
+    "recipeName": "Roasted Vegetable Breakfast Wrap",
+    "dietary": "Vegan",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Roasted Vegetable Breakfast Wrap.jpg",
+    "file": "Spinach Mushroom Tofu Wrap.jpeg",
+    "fileDietary": "Vegan",
+    "score": 5,
+    "overlap": [
+      "wrap"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 310,
+    "recipeName": "Scrambled Egg Wrap with Capsicum",
+    "dietary": "Eggetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Scrambled Egg Wrap with Capsicum.jpg",
+    "file": "Vegetable Egg Breakfast Burrito.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 5,
+    "overlap": [
+      "egg"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 318,
+    "recipeName": "Shredded Chicken Toast with Herbs",
+    "dietary": "Non-Vegetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Shredded Chicken Toast with Herbs.jpg",
+    "file": "Salmon Spinach Breakfast Toast.jpeg",
+    "fileDietary": "Non-Vegetarian",
+    "score": 5,
+    "overlap": [
+      "toast"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 318,
+    "recipeName": "Shredded Chicken Toast with Herbs",
+    "dietary": "Non-Vegetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Shredded Chicken Toast with Herbs.jpg",
+    "file": "Tuna Avocado Breakfast Toast.jpeg",
+    "fileDietary": "Non-Vegetarian",
+    "score": 5,
+    "overlap": [
+      "toast"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 320,
+    "recipeName": "Chicken Keema Toast",
+    "dietary": "Non-Vegetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Chicken Keema Toast.jpg",
+    "file": "Salmon Spinach Breakfast Toast.jpeg",
+    "fileDietary": "Non-Vegetarian",
+    "score": 5,
+    "overlap": [
+      "toast"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 320,
+    "recipeName": "Chicken Keema Toast",
+    "dietary": "Non-Vegetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Chicken Keema Toast.jpg",
+    "file": "Tuna Avocado Breakfast Toast.jpeg",
+    "fileDietary": "Non-Vegetarian",
+    "score": 5,
+    "overlap": [
+      "toast"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 321,
+    "recipeName": "Turkey Breast Spinach Wrap",
+    "dietary": "Non-Vegetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Turkey Breast Spinach Wrap.jpg",
+    "file": "Chicken Vegetable Breakfast Wrap.jpeg",
+    "fileDietary": "Non-Vegetarian",
+    "score": 5,
+    "overlap": [
+      "wrap"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 321,
+    "recipeName": "Turkey Breast Spinach Wrap",
+    "dietary": "Non-Vegetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Turkey Breast Spinach Wrap.jpg",
+    "file": "Tuna Corn Breakfast Wrap.jpeg",
+    "fileDietary": "Non-Vegetarian",
+    "score": 5,
+    "overlap": [
+      "wrap"
+    ],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 6,
+    "recipeName": "Masala Egg Omelette with Brown Bread",
+    "dietary": "Eggetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Masala Egg Omelette with Brown Bread.jpeg",
+    "file": "Masala Boiled Egg Millet Bowl.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 4,
+    "overlap": [
+      "masala",
+      "egg"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 30,
+    "recipeName": "Ragi Idli",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Ragi Idli.jpeg",
+    "file": "Ragi Coconut Idli.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "ragi",
+      "idli"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 37,
+    "recipeName": "Paneer Vegetable Sandwich",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Paneer Vegetable Sandwich.jpeg",
+    "file": "Masala Paneer Breakfast Sandwich.jpeg",
+    "fileDietary": "Vegetarian",
+    "score": 4,
+    "overlap": [
+      "paneer",
+      "sandwich"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 41,
+    "recipeName": "Masala Egg Bhurji Toast",
+    "dietary": "Eggetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Masala Egg Bhurji Toast.jpeg",
+    "file": "Masala Boiled Egg Millet Bowl.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 4,
+    "overlap": [
+      "masala",
+      "egg"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 41,
+    "recipeName": "Masala Egg Bhurji Toast",
+    "dietary": "Eggetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Masala Egg Bhurji Toast.jpeg",
+    "file": "Masala Egg White Omelette.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 4,
+    "overlap": [
+      "masala",
+      "egg"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 43,
+    "recipeName": "Greek Yogurt Fruit Oat Bowl",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Greek Yogurt Fruit Oat Bowl.jpeg",
+    "file": "Apple Flaxseed Breakfast Smoothie Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 43,
+    "recipeName": "Greek Yogurt Fruit Oat Bowl",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Greek Yogurt Fruit Oat Bowl.jpeg",
+    "file": "Savory Chickpea Breakfast Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 43,
+    "recipeName": "Greek Yogurt Fruit Oat Bowl",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Greek Yogurt Fruit Oat Bowl.jpeg",
+    "file": "Vegetable Quinoa Breakfast Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 44,
+    "recipeName": "Banana Peanut Butter Oatmeal",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Banana Peanut Butter Oatmeal.jpeg",
+    "file": "Peanut Butter Buckwheat Pancakes.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "peanut",
+      "butter"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 46,
+    "recipeName": "Sweet Potato Breakfast Hash",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Sweet Potato Breakfast Hash.jpeg",
+    "file": "Sweet Corn Tofu Breakfast Wrap.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "sweet",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 51,
+    "recipeName": "Quinoa Vegetable Breakfast Bowl",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Quinoa Vegetable Breakfast Bowl.jpeg",
+    "file": "Vegetable Lentil Breakfast Crepes.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "vegetable",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 54,
+    "recipeName": "Spinach Corn Oats Pancakes",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Spinach Corn Oats Pancakes.jpeg",
+    "file": "Corn Spinach Cheese Toast.jpeg",
+    "fileDietary": "Vegetarian",
+    "score": 4,
+    "overlap": [
+      "spinach",
+      "corn"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 55,
+    "recipeName": "Paneer Stuffed Multigrain Paratha",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Paneer Stuffed Multigrain Paratha.jpeg",
+    "file": "Paneer Stuffed Breakfast Pita.jpeg",
+    "fileDietary": "Vegetarian",
+    "score": 4,
+    "overlap": [
+      "paneer",
+      "stuffed"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 57,
+    "recipeName": "Vegetable Semolina Uttapam",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Vegetable Semolina Uttapam.jpeg",
+    "file": "Vegetable Cheese Semolina Bake.jpeg",
+    "fileDietary": "Vegetarian",
+    "score": 4,
+    "overlap": [
+      "vegetable",
+      "semolina"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 58,
+    "recipeName": "Banana Peanut Butter Toast",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Banana Peanut Butter Toast.jpeg",
+    "file": "Peanut Butter Buckwheat Pancakes.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "peanut",
+      "butter"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 61,
+    "recipeName": "Mushroom Spinach Breakfast Toast",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Mushroom Spinach Breakfast Toast.jpeg",
+    "file": "Spinach Mushroom Tofu Wrap.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "mushroom",
+      "spinach"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 64,
+    "recipeName": "Tomato Paneer Breakfast Sandwich",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Tomato Paneer Breakfast Sandwich.jpeg",
+    "file": "Mushroom Paneer Breakfast Quesadilla.jpeg",
+    "fileDietary": "Vegetarian",
+    "score": 4,
+    "overlap": [
+      "paneer",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 64,
+    "recipeName": "Tomato Paneer Breakfast Sandwich",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Tomato Paneer Breakfast Sandwich.jpeg",
+    "file": "Paneer Stuffed Breakfast Pita.jpeg",
+    "fileDietary": "Vegetarian",
+    "score": 4,
+    "overlap": [
+      "paneer",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 64,
+    "recipeName": "Tomato Paneer Breakfast Sandwich",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Tomato Paneer Breakfast Sandwich.jpeg",
+    "file": "Tofu Scramble Breakfast Sandwich.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "breakfast",
+      "sandwich"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 65,
+    "recipeName": "Papaya Banana Breakfast Smoothie",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Papaya Banana Breakfast Smoothie.jpeg",
+    "file": "Apple Flaxseed Breakfast Smoothie Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "breakfast",
+      "smoothie"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 65,
+    "recipeName": "Papaya Banana Breakfast Smoothie",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Papaya Banana Breakfast Smoothie.jpeg",
+    "file": "Ragi Banana Breakfast Muffins.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "banana",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 68,
+    "recipeName": "Masala Scrambled Egg Toast",
+    "dietary": "Eggetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Masala Scrambled Egg Toast.jpeg",
+    "file": "Masala Boiled Egg Millet Bowl.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 4,
+    "overlap": [
+      "masala",
+      "egg"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 68,
+    "recipeName": "Masala Scrambled Egg Toast",
+    "dietary": "Eggetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Masala Scrambled Egg Toast.jpeg",
+    "file": "Masala Egg White Omelette.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 4,
+    "overlap": [
+      "masala",
+      "egg"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 71,
+    "recipeName": "Corn Paneer Breakfast Wrap",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Corn Paneer Breakfast Wrap.jpeg",
+    "file": "Masala Paneer Breakfast Sandwich.jpeg",
+    "fileDietary": "Vegetarian",
+    "score": 4,
+    "overlap": [
+      "paneer",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 71,
+    "recipeName": "Corn Paneer Breakfast Wrap",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Corn Paneer Breakfast Wrap.jpeg",
+    "file": "Mushroom Paneer Breakfast Quesadilla.jpeg",
+    "fileDietary": "Vegetarian",
+    "score": 4,
+    "overlap": [
+      "paneer",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 71,
+    "recipeName": "Corn Paneer Breakfast Wrap",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Corn Paneer Breakfast Wrap.jpeg",
+    "file": "Paneer Stuffed Breakfast Pita.jpeg",
+    "fileDietary": "Vegetarian",
+    "score": 4,
+    "overlap": [
+      "paneer",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 73,
+    "recipeName": "Cucumber Mint Savory Yogurt Bowl",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Cucumber Mint Savory Yogurt Bowl.jpeg",
+    "file": "Apple Flaxseed Breakfast Smoothie Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 73,
+    "recipeName": "Cucumber Mint Savory Yogurt Bowl",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Cucumber Mint Savory Yogurt Bowl.jpeg",
+    "file": "Vegetable Quinoa Breakfast Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 74,
+    "recipeName": "Lentil Vegetable Breakfast Soup",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Lentil Vegetable Breakfast Soup.jpeg",
+    "file": "Quinoa Vegetable Breakfast Patties.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "vegetable",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 74,
+    "recipeName": "Lentil Vegetable Breakfast Soup",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Lentil Vegetable Breakfast Soup.jpeg",
+    "file": "Vegetable Quinoa Breakfast Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "vegetable",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 75,
+    "recipeName": "Avocado Egg Breakfast Toast",
+    "dietary": "Eggetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Avocado Egg Breakfast Toast.jpeg",
+    "file": "Spinach Egg Breakfast Muffins.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 4,
+    "overlap": [
+      "egg",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 75,
+    "recipeName": "Avocado Egg Breakfast Toast",
+    "dietary": "Eggetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Avocado Egg Breakfast Toast.jpeg",
+    "file": "Sweet Potato Egg Breakfast Bowl.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 4,
+    "overlap": [
+      "egg",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 75,
+    "recipeName": "Avocado Egg Breakfast Toast",
+    "dietary": "Eggetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Avocado Egg Breakfast Toast.jpeg",
+    "file": "Vegetable Egg Breakfast Burrito.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 4,
+    "overlap": [
+      "egg",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 76,
+    "recipeName": "Pumpkin Seed Banana Smoothie Bowl",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Pumpkin Seed Banana Smoothie Bowl.jpeg",
+    "file": "Pumpkin Seed Oat Breakfast Bars.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "pumpkin",
+      "seed"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 76,
+    "recipeName": "Pumpkin Seed Banana Smoothie Bowl",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Pumpkin Seed Banana Smoothie Bowl.jpeg",
+    "file": "Savory Chickpea Breakfast Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 76,
+    "recipeName": "Pumpkin Seed Banana Smoothie Bowl",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Pumpkin Seed Banana Smoothie Bowl.jpeg",
+    "file": "Vegetable Quinoa Breakfast Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 78,
+    "recipeName": "Apple Walnut Breakfast Porridge",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Apple Walnut Breakfast Porridge.jpeg",
+    "file": "Apple Flaxseed Breakfast Smoothie Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "apple",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 79,
+    "recipeName": "Vegetable Egg Muffins",
+    "dietary": "Eggetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Vegetable Egg Muffins.jpeg",
+    "file": "Vegetable Egg Breakfast Burrito.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 4,
+    "overlap": [
+      "vegetable",
+      "egg"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 79,
+    "recipeName": "Vegetable Egg Muffins",
+    "dietary": "Eggetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Vegetable Egg Muffins.jpeg",
+    "file": "Vegetable Egg Rice Pancakes.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 4,
+    "overlap": [
+      "vegetable",
+      "egg"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 81,
+    "recipeName": "Banana Chia Breakfast Pudding",
+    "dietary": "Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Banana Chia Breakfast Pudding.jpeg",
+    "file": "Ragi Banana Breakfast Muffins.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "banana",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 84,
+    "recipeName": "Vegetable Quinoa Breakfast Pancakes",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Vegetable Quinoa Breakfast Pancakes.jpeg",
+    "file": "Vegetable Lentil Breakfast Crepes.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "vegetable",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 268,
+    "recipeName": "Quinoa Vegetable Upma",
+    "dietary": "Vegan",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Quinoa Vegetable Upma.jpg",
+    "file": "Quinoa Vegetable Breakfast Patties.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "quinoa",
+      "vegetable"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 268,
+    "recipeName": "Quinoa Vegetable Upma",
+    "dietary": "Vegan",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Quinoa Vegetable Upma.jpg",
+    "file": "Vegetable Quinoa Breakfast Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "quinoa",
+      "vegetable"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 276,
+    "recipeName": "Sweet Corn Dalia",
+    "dietary": "Vegan",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Sweet Corn Dalia.jpg",
+    "file": "Sweet Corn Tofu Breakfast Wrap.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "sweet",
+      "corn"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 298,
+    "recipeName": "Mixed Seed Fruit Bowl",
+    "dietary": "Vegan",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Mixed Seed Fruit Bowl.jpg",
+    "file": "Apple Flaxseed Breakfast Smoothie Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 298,
+    "recipeName": "Mixed Seed Fruit Bowl",
+    "dietary": "Vegan",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Mixed Seed Fruit Bowl.jpg",
+    "file": "Savory Chickpea Breakfast Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 298,
+    "recipeName": "Mixed Seed Fruit Bowl",
+    "dietary": "Vegan",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Mixed Seed Fruit Bowl.jpg",
+    "file": "Vegetable Quinoa Breakfast Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "bowl"
+    ],
+    "dishEquiv": 2
+  },
+  {
+    "recipeId": 300,
+    "recipeName": "Peanut Butter Banana Toast",
+    "dietary": "Vegan",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Peanut Butter Banana Toast.jpg",
+    "file": "Peanut Butter Buckwheat Pancakes.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "peanut",
+      "butter"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 302,
+    "recipeName": "Roasted Vegetable Breakfast Wrap",
+    "dietary": "Vegan",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Roasted Vegetable Breakfast Wrap.jpg",
+    "file": "Quinoa Vegetable Breakfast Patties.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "vegetable",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 302,
+    "recipeName": "Roasted Vegetable Breakfast Wrap",
+    "dietary": "Vegan",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Roasted Vegetable Breakfast Wrap.jpg",
+    "file": "Vegetable Lentil Breakfast Crepes.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "vegetable",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 302,
+    "recipeName": "Roasted Vegetable Breakfast Wrap",
+    "dietary": "Vegan",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Roasted Vegetable Breakfast Wrap.jpg",
+    "file": "Vegetable Quinoa Breakfast Bowl.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "vegetable",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 305,
+    "recipeName": "Sweet Potato Roti with Mint Dip",
+    "dietary": "Vegan",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Sweet Potato Roti with Mint Dip.jpg",
+    "file": "Sweet Potato Chickpea Breakfast Hash.jpeg",
+    "fileDietary": "Vegan",
+    "score": 4,
+    "overlap": [
+      "sweet",
+      "potato"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 307,
+    "recipeName": "Boiled Egg Avocado Toast",
+    "dietary": "Eggetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Boiled Egg Avocado Toast.jpg",
+    "file": "Egg and Avocado Breakfast Pita.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 4,
+    "overlap": [
+      "egg",
+      "avocado"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 307,
+    "recipeName": "Boiled Egg Avocado Toast",
+    "dietary": "Eggetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Boiled Egg Avocado Toast.jpg",
+    "file": "Masala Boiled Egg Millet Bowl.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 4,
+    "overlap": [
+      "boiled",
+      "egg"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 308,
+    "recipeName": "Egg White Vegetable Frittata",
+    "dietary": "Eggetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Egg White Vegetable Frittata.jpg",
+    "file": "Masala Egg White Omelette.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 4,
+    "overlap": [
+      "egg",
+      "white"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 308,
+    "recipeName": "Egg White Vegetable Frittata",
+    "dietary": "Eggetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Egg White Vegetable Frittata.jpg",
+    "file": "Vegetable Egg Breakfast Burrito.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 4,
+    "overlap": [
+      "egg",
+      "vegetable"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 308,
+    "recipeName": "Egg White Vegetable Frittata",
+    "dietary": "Eggetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Egg White Vegetable Frittata.jpg",
+    "file": "Vegetable Egg Rice Pancakes.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 4,
+    "overlap": [
+      "egg",
+      "vegetable"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 309,
+    "recipeName": "Poached Egg over Sautéed Spinach",
+    "dietary": "Eggetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Poached Egg over Sautéed Spinach.jpg",
+    "file": "Carrot Spinach Egg Pancakes.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 4,
+    "overlap": [
+      "egg",
+      "spinach"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 309,
+    "recipeName": "Poached Egg over Sautéed Spinach",
+    "dietary": "Eggetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Poached Egg over Sautéed Spinach.jpg",
+    "file": "Spinach Egg Breakfast Muffins.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 4,
+    "overlap": [
+      "egg",
+      "spinach"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 315,
+    "recipeName": "Baked Egg in Avocado Cup",
+    "dietary": "Eggetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Baked Egg in Avocado Cup.jpg",
+    "file": "Egg and Avocado Breakfast Pita.jpeg",
+    "fileDietary": "Eggetarian",
+    "score": 4,
+    "overlap": [
+      "egg",
+      "avocado"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 316,
+    "recipeName": "Grilled Chicken Breakfast Sausage with Eggs",
+    "dietary": "Non-Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/recipe_316.jpeg",
+    "file": "Chicken and Vegetable Breakfast Bowl.jpeg",
+    "fileDietary": "Non-Vegetarian",
+    "score": 4,
+    "overlap": [
+      "chicken",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 316,
+    "recipeName": "Grilled Chicken Breakfast Sausage with Eggs",
+    "dietary": "Non-Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/recipe_316.jpeg",
+    "file": "Chicken Cheese Breakfast Pita.jpeg",
+    "fileDietary": "Non-Vegetarian",
+    "score": 4,
+    "overlap": [
+      "chicken",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 316,
+    "recipeName": "Grilled Chicken Breakfast Sausage with Eggs",
+    "dietary": "Non-Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/recipe_316.jpeg",
+    "file": "Chicken Millet Breakfast Bowl.jpeg",
+    "fileDietary": "Non-Vegetarian",
+    "score": 4,
+    "overlap": [
+      "chicken",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 316,
+    "recipeName": "Grilled Chicken Breakfast Sausage with Eggs",
+    "dietary": "Non-Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/recipe_316.jpeg",
+    "file": "Chicken Mushroom Breakfast Quesadilla.jpeg",
+    "fileDietary": "Non-Vegetarian",
+    "score": 4,
+    "overlap": [
+      "chicken",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 316,
+    "recipeName": "Grilled Chicken Breakfast Sausage with Eggs",
+    "dietary": "Non-Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/recipe_316.jpeg",
+    "file": "Chicken Oat Breakfast Pancakes.jpeg",
+    "fileDietary": "Non-Vegetarian",
+    "score": 4,
+    "overlap": [
+      "chicken",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 316,
+    "recipeName": "Grilled Chicken Breakfast Sausage with Eggs",
+    "dietary": "Non-Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/recipe_316.jpeg",
+    "file": "Chicken Spinach Breakfast Omelette.jpeg",
+    "fileDietary": "Non-Vegetarian",
+    "score": 4,
+    "overlap": [
+      "chicken",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 316,
+    "recipeName": "Grilled Chicken Breakfast Sausage with Eggs",
+    "dietary": "Non-Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/recipe_316.jpeg",
+    "file": "Chicken Sweet Potato Breakfast Hash.jpeg",
+    "fileDietary": "Non-Vegetarian",
+    "score": 4,
+    "overlap": [
+      "chicken",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 316,
+    "recipeName": "Grilled Chicken Breakfast Sausage with Eggs",
+    "dietary": "Non-Vegetarian",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/recipe_316.jpeg",
+    "file": "Chicken Vegetable Breakfast Wrap.jpeg",
+    "fileDietary": "Non-Vegetarian",
+    "score": 4,
+    "overlap": [
+      "chicken",
+      "breakfast"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 319,
+    "recipeName": "Chicken Ham and Cheese Roll",
+    "dietary": "Non-Vegetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Chicken Ham and Cheese Roll.jpg",
+    "file": "Chicken and Vegetable Breakfast Bowl.jpeg",
+    "fileDietary": "Non-Vegetarian",
+    "score": 4,
+    "overlap": [
+      "chicken",
+      "and"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 319,
+    "recipeName": "Chicken Ham and Cheese Roll",
+    "dietary": "Non-Vegetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Chicken Ham and Cheese Roll.jpg",
+    "file": "Chicken Cheese Breakfast Pita.jpeg",
+    "fileDietary": "Non-Vegetarian",
+    "score": 4,
+    "overlap": [
+      "chicken",
+      "cheese"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 319,
+    "recipeName": "Chicken Ham and Cheese Roll",
+    "dietary": "Non-Vegetarian",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Chicken Ham and Cheese Roll.jpg",
+    "file": "Egg and Chicken Sausage Breakfast Bowl.jpeg",
+    "fileDietary": "Non-Vegetarian",
+    "score": 4,
+    "overlap": [
+      "chicken",
+      "and"
+    ],
+    "dishEquiv": 0
+  },
+  {
+    "recipeId": 49,
+    "recipeName": "Chickpea Flour Vegetable Pancake",
+    "dietary": "Vegan",
+    "hasExistingImage": true,
+    "existingImageUrl": "/images/recipes/breakfast/Chickpea Flour Vegetable Pancake.jpeg",
+    "file": "Peanut Butter Buckwheat Pancakes.jpeg",
+    "fileDietary": "Vegan",
+    "score": 3,
+    "overlap": [],
+    "dishEquiv": 3
+  },
+  {
+    "recipeId": 265,
+    "recipeName": "Moong Dal Palak Cheela",
+    "dietary": "Vegan",
+    "hasExistingImage": false,
+    "existingImageUrl": "/images/recipes/breakfast/Moong Dal Palak Cheela.jpg",
+    "file": "Vegetable Lentil Breakfast Crepes.jpeg",
+    "fileDietary": "Vegan",
+    "score": 3,
+    "overlap": [],
+    "dishEquiv": 3
+  }
+]

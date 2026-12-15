@@ -1,0 +1,92 @@
+{
+  "timestamp": "2026-11-21T09:52:14.850Z",
+  "copyResults": [
+    {
+      "id": 285,
+      "name": "Chia Coconut Pudding with Mango",
+      "sourceFile": "Coconut Mango Millet Pudding.jpeg",
+      "destFile": "recipe_285.jpeg",
+      "imageUrl": "/images/recipes/breakfast/recipe_285.jpeg",
+      "dstPath": "D:\\MealMate\\frontend\\public\\images\\recipes\\breakfast\\recipe_285.jpeg",
+      "size": 57536,
+      "status": "Successfully copied (57536 bytes).",
+      "verified": true
+    },
+    {
+      "id": 316,
+      "name": "Grilled Chicken Breakfast Sausage with Eggs",
+      "sourceFile": "Egg and Chicken Sausage Breakfast Bowl.jpeg",
+      "destFile": "recipe_316.jpeg",
+      "imageUrl": "/images/recipes/breakfast/recipe_316.jpeg",
+      "dstPath": "D:\\MealMate\\frontend\\public\\images\\recipes\\breakfast\\recipe_316.jpeg",
+      "size": 58161,
+      "status": "Successfully copied (58161 bytes).",
+      "verified": true
+    }
+  ],
+  "updatedRows": [
+    {
+      "id": 285,
+      "name": "Chia Coconut Pudding with Mango",
+      "category": "Breakfast",
+      "dietary_type": "Vegan",
+      "image_url": "/images/recipes/breakfast/recipe_285.jpeg"
+    },
+    {
+      "id": 316,
+      "name": "Grilled Chicken Breakfast Sausage with Eggs",
+      "category": "Breakfast",
+      "dietary_type": "Non-Vegetarian",
+      "image_url": "/images/recipes/breakfast/recipe_316.jpeg"
+    }
+  ],
+  "categoryCounts": [
+    {
+      "category": "Breakfast",
+      "count": 125
+    },
+    {
+      "category": "Lunch",
+      "count": 128
+    },
+    {
+      "category": "Dinner",
+      "count": 134
+    },
+    {
+      "category": "Snacks",
+      "count": 113
+    }
+  ],
+  "totalRecipes": 500,
+  "breakfastTotal": 125,
+  "breakfastValidOnDisk": 68,
+  "breakfastMissingOnDisk": 57,
+  "missingSample": [
+    {
+      "id": 265,
+      "name": "Moong Dal Palak Cheela",
+      "image_url": "/images/recipes/breakfast/Moong Dal Palak Cheela.jpg"
+    },
+    {
+      "id": 266,
+      "name": "Barnyard Millet Upma",
+      "image_url": "/images/recipes/breakfast/Barnyard Millet Upma.jpg"
+    },
+    {
+      "id": 267,
+      "name": "Foxtail Millet Khichdi",
+      "image_url": "/images/recipes/breakfast/Foxtail Millet Khichdi.jpg"
+    },
+    {
+      "id": 268,
+      "name": "Quinoa Vegetable Upma",
+      "image_url": "/images/recipes/breakfast/Quinoa Vegetable Upma.jpg"
+    },
+    {
+      "id": 269,
+      "name": "Ragi Vermicelli Upma",
+      "image_url": "/images/recipes/breakfast/Ragi Vermicelli Upma.jpg"
+    }
+  ]
+}

@@ -1,0 +1,749 @@
+[
+  {
+    "id": 266,
+    "name": "Barnyard Millet Upma",
+    "category": "Breakfast",
+    "expectedFilename": "Barnyard Millet Upma.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 267,
+    "name": "Foxtail Millet Khichdi",
+    "category": "Breakfast",
+    "expectedFilename": "Foxtail Millet Khichdi.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 269,
+    "name": "Ragi Vermicelli Upma",
+    "category": "Breakfast",
+    "expectedFilename": "Ragi Vermicelli Upma.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 270,
+    "name": "Oats Moong Dal Idli",
+    "category": "Breakfast",
+    "expectedFilename": "Oats Moong Dal Idli.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 272,
+    "name": "Jowar Vegetable Roti",
+    "category": "Breakfast",
+    "expectedFilename": "Jowar Vegetable Roti.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 275,
+    "name": "Amaranth Almond Porridge",
+    "category": "Breakfast",
+    "expectedFilename": "Amaranth Almond Porridge.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": [
+      "Millet Almond Breakfast Porridge.jpeg (67%)",
+      "Millet Almond Breakfast Porridge.jpeg (67%)"
+    ]
+  },
+  {
+    "id": 277,
+    "name": "Sprouted Horsegram Sundal",
+    "category": "Breakfast",
+    "expectedFilename": "Sprouted Horsegram Sundal.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 278,
+    "name": "Green Pea Poha",
+    "category": "Breakfast",
+    "expectedFilename": "Green Pea Poha.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 280,
+    "name": "Kodo Millet Pongal",
+    "category": "Breakfast",
+    "expectedFilename": "Kodo Millet Pongal.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 282,
+    "name": "Beetroot Ragi Dosa",
+    "category": "Breakfast",
+    "expectedFilename": "Beetroot Ragi Dosa.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 283,
+    "name": "Carrot Moong Dal Idli",
+    "category": "Breakfast",
+    "expectedFilename": "Carrot Moong Dal Idli.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 284,
+    "name": "Zucchini Tomato Toast",
+    "category": "Breakfast",
+    "expectedFilename": "Zucchini Tomato Toast.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": [
+      "Tomato Basil Egg Toast.jpeg (67%)",
+      "Tomato Basil Egg Toast.jpeg (67%)"
+    ]
+  },
+  {
+    "id": 286,
+    "name": "Avocado Flaxseed Toast",
+    "category": "Breakfast",
+    "expectedFilename": "Avocado Flaxseed Toast.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": [
+      "Tuna Avocado Breakfast Toast.jpeg (67%)",
+      "Tuna Avocado Breakfast Toast.jpeg (67%)"
+    ]
+  },
+  {
+    "id": 287,
+    "name": "Buckwheat Vegetable Pancakes",
+    "category": "Breakfast",
+    "expectedFilename": "Buckwheat Vegetable Pancakes.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": [
+      "Peanut Butter Buckwheat Pancakes.jpeg (67%)",
+      "Vegetable Egg Rice Pancakes.jpeg (67%)",
+      "Vegetable Lentil Cheese Pancakes.jpeg (67%)",
+      "Peanut Butter Buckwheat Pancakes.jpeg (67%)",
+      "Tofu Vegetable Buckwheat Noodles.jpg (67%)",
+      "Vegetable Buckwheat Noodle Stir Fry.jpg (67%)",
+      "Vegetable Egg Rice Pancakes.jpeg (67%)",
+      "Vegetable Lentil Cheese Pancakes.jpeg (67%)"
+    ]
+  },
+  {
+    "id": 288,
+    "name": "Little Millet Lemon Rice",
+    "category": "Breakfast",
+    "expectedFilename": "Little Millet Lemon Rice.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": [
+      "veg millet curd rice.jpg (50%)"
+    ]
+  },
+  {
+    "id": 292,
+    "name": "Steamed Corn Methi Dumplings",
+    "category": "Breakfast",
+    "expectedFilename": "Steamed Corn Methi Dumplings.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 293,
+    "name": "Tomato Basil Bruschetta Toast",
+    "category": "Breakfast",
+    "expectedFilename": "Tomato Basil Bruschetta Toast.jpg",
+    "matchStatus": "Strong match",
+    "matchedFile": "Tomato Basil Egg Toast.jpeg",
+    "sourcePath": "D:\\breakfast\\Tomato Basil Egg Toast.jpeg",
+    "sourceDir": "D:/breakfast",
+    "partialMatches": [
+      "Tomato Basil Baked Eggs.webp (50%)"
+    ]
+  },
+  {
+    "id": 294,
+    "name": "Coconut Rice Porridge with Nuts",
+    "category": "Breakfast",
+    "expectedFilename": "Coconut Rice Porridge with Nuts.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": [
+      "Fish Coconut Curry with Red Rice.jpg (60%)"
+    ]
+  },
+  {
+    "id": 295,
+    "name": "Apple Walnut Steel Cut Oats",
+    "category": "Breakfast",
+    "expectedFilename": "Apple Walnut Steel Cut Oats.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 297,
+    "name": "Blueberry Almond Porridge",
+    "category": "Breakfast",
+    "expectedFilename": "Blueberry Almond Porridge.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": [
+      "Millet Almond Breakfast Porridge.jpeg (67%)",
+      "Millet Almond Breakfast Porridge.jpeg (67%)"
+    ]
+  },
+  {
+    "id": 301,
+    "name": "Spinach Moong Dal Pancakes",
+    "category": "Breakfast",
+    "expectedFilename": "Spinach Moong Dal Pancakes.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": [
+      "Carrot Spinach Egg Pancakes.jpeg (50%)",
+      "Carrot Spinach Egg Pancakes.jpeg (50%)",
+      "Spinach Egg Mini Pancakes.jpg (50%)"
+    ]
+  },
+  {
+    "id": 303,
+    "name": "Mushroom Bell Pepper Sauté on Toast",
+    "category": "Breakfast",
+    "expectedFilename": "Mushroom Bell Pepper Sauté on Toast.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 187,
+    "name": "Tomato Lentil Millet Soup",
+    "category": "Dinner",
+    "expectedFilename": "tomato-lentil-millet-soup.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": [
+      "Tomato Egg Curry with Millet.jpg (50%)"
+    ]
+  },
+  {
+    "id": 387,
+    "name": "Dal Tadka with Garlic Jeera Rice",
+    "category": "Dinner",
+    "expectedFilename": "Dal Tadka with Garlic Jeera Rice.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 389,
+    "name": "Kashmiri Rajma Dal with Basmati Rice",
+    "category": "Dinner",
+    "expectedFilename": "Kashmiri Rajma Dal with Basmati Rice.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 392,
+    "name": "Soya Matar Curry with Phulka",
+    "category": "Dinner",
+    "expectedFilename": "Soya Matar Curry with Phulka.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 399,
+    "name": "Lauki Kofta Curry with Steamed Rice",
+    "category": "Dinner",
+    "expectedFilename": "Lauki Kofta Curry with Steamed Rice.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": [
+      "Eggplant Egg Curry with Rice.jpg (50%)",
+      "Fish Coconut Curry with Red Rice.jpg (50%)",
+      "Masala Egg Curry with Brown Rice.jpg (50%)"
+    ]
+  },
+  {
+    "id": 400,
+    "name": "Chana Masala with Jeera Pulao",
+    "category": "Dinner",
+    "expectedFilename": "Chana Masala with Jeera Pulao.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 407,
+    "name": "Roasted Pumpkin Coconut Curry with Quinoa",
+    "category": "Dinner",
+    "expectedFilename": "Roasted Pumpkin Coconut Curry with Quinoa.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": [
+      "Fish Coconut Curry with Red Rice.jpg (50%)",
+      "Vegetable Red Lentil Curry with Quinoa.jpg (50%)"
+    ]
+  },
+  {
+    "id": 409,
+    "name": "Chickpea Butternut Squash Stew",
+    "category": "Dinner",
+    "expectedFilename": "Chickpea Butternut Squash Stew.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": [
+      "Chickpea Sweet Potato Coconut Stew.jpg (50%)",
+      "Fish Chickpea Coconut Stew.jpg (50%)"
+    ]
+  },
+  {
+    "id": 413,
+    "name": "Coconut Spinach Lentil Dal with Red Rice",
+    "category": "Dinner",
+    "expectedFilename": "Coconut Spinach Lentil Dal with Red Rice.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": [
+      "Fish Coconut Curry with Red Rice.jpg (57%)"
+    ]
+  },
+  {
+    "id": 414,
+    "name": "Mediterranean Roasted Vegetable Quinoa Skillet",
+    "category": "Dinner",
+    "expectedFilename": "Mediterranean Roasted Vegetable Quinoa Skillet.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 434,
+    "name": "Steamed Fish in Banana Leaf (Patra Ni Machhi)",
+    "category": "Dinner",
+    "expectedFilename": "Steamed Fish in Banana Leaf (Patra Ni Machhi).jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 231,
+    "name": "Papaya Lime Fruit Bowl",
+    "category": "Snacks",
+    "expectedFilename": "papaya-lime-fruit-bowl.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 243,
+    "name": "Watermelon Mint Bowl",
+    "category": "Snacks",
+    "expectedFilename": "watermelon-mint-bowl.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 257,
+    "name": "Papaya Lime Fruit Cups",
+    "category": "Snacks",
+    "expectedFilename": "papaya-lime-fruit-cups.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 259,
+    "name": "Guava Chaat with Chia Seeds",
+    "category": "Snacks",
+    "expectedFilename": "guava-chaat-chia-seeds.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 264,
+    "name": "Mango Coconut Chia Cups",
+    "category": "Snacks",
+    "expectedFilename": "mango-coconut-chia-cups.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": [
+      "Coconut Mango Millet Pudding.jpeg (50%)",
+      "Yogurt Berry Chia Cups.jpg (50%)"
+    ]
+  },
+  {
+    "id": 443,
+    "name": "Masala Makhana Roasted Lotus Seeds",
+    "category": "Snacks",
+    "expectedFilename": "Masala Makhana Roasted Lotus Seeds.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 448,
+    "name": "Paneer Chilly Dry Stir-Fry",
+    "category": "Snacks",
+    "expectedFilename": "Paneer Chilly Dry Stir-Fry.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 450,
+    "name": "Crispy Besan Methi Muthia",
+    "category": "Snacks",
+    "expectedFilename": "Crispy Besan Methi Muthia.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 451,
+    "name": "Soya Paneer Seekh Kebab",
+    "category": "Snacks",
+    "expectedFilename": "Soya Paneer Seekh Kebab.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 453,
+    "name": "Vegetable Cheese Quesadilla Triangles",
+    "category": "Snacks",
+    "expectedFilename": "Vegetable Cheese Quesadilla Triangles.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": [
+      "Vegetable Cheese Millet Patties with Curry.jpg (50%)",
+      "Vegetable Cheese Semolina Bake.jpeg (50%)",
+      "Vegetable Cottage Cheese Stuffed Zucchini.jpg (50%)",
+      "Vegetable Lentil Cheese Pancakes.jpeg (50%)"
+    ]
+  },
+  {
+    "id": 456,
+    "name": "Baked Beetroot Paneer Tikki",
+    "category": "Snacks",
+    "expectedFilename": "Baked Beetroot Paneer Tikki.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": [
+      "Baked Corn Paneer Fritters.jpg (50%)",
+      "Baked Paneer Millet Nuggets.jpg (50%)",
+      "Broccoli Paneer Baked Rice.jpg (50%)"
+    ]
+  },
+  {
+    "id": 457,
+    "name": "Moong Dal Dahi Chaat",
+    "category": "Snacks",
+    "expectedFilename": "Moong Dal Dahi Chaat.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 459,
+    "name": "Sweet Corn Chaat with Chaat Masala",
+    "category": "Snacks",
+    "expectedFilename": "Sweet Corn Chaat with Chaat Masala.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 463,
+    "name": "Spinach Corn Sandwich Triangles",
+    "category": "Snacks",
+    "expectedFilename": "Spinach Corn Sandwich Triangles.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": [
+      "Corn Spinach Cheese Toast.jpeg (50%)",
+      "Spinach Corn Cottage Cheese Bake.jpg (50%)"
+    ]
+  },
+  {
+    "id": 465,
+    "name": "Paneer Pudina Bruschetta",
+    "category": "Snacks",
+    "expectedFilename": "Paneer Pudina Bruschetta.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 466,
+    "name": "Mixed Sprout Dahi Vada",
+    "category": "Snacks",
+    "expectedFilename": "Mixed Sprout Dahi Vada.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 467,
+    "name": "Roasted Masala Chana Jor Garam",
+    "category": "Snacks",
+    "expectedFilename": "Roasted Masala Chana Jor Garam.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 468,
+    "name": "Crispy Air-Fried Sweet Potato Wedges",
+    "category": "Snacks",
+    "expectedFilename": "Crispy Air-Fried Sweet Potato Wedges.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 469,
+    "name": "Boiled Peanut Chaat with Raw Mango",
+    "category": "Snacks",
+    "expectedFilename": "Boiled Peanut Chaat with Raw Mango.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 471,
+    "name": "Steamed Vegetable Momos with Spicy Dip",
+    "category": "Snacks",
+    "expectedFilename": "Steamed Vegetable Momos with Spicy Dip.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 472,
+    "name": "Poha Chivda Roasted Flattened Rice",
+    "category": "Snacks",
+    "expectedFilename": "Poha Chivda Roasted Flattened Rice.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 473,
+    "name": "Spicy Roasted Kala Chana",
+    "category": "Snacks",
+    "expectedFilename": "Spicy Roasted Kala Chana.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 474,
+    "name": "Guacamole Stuffed Mini Peppers",
+    "category": "Snacks",
+    "expectedFilename": "Guacamole Stuffed Mini Peppers.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": [
+      ". Egg Stuffed Bell Peppers.jpg (50%)",
+      "Chicken Lentil Stuffed Bell Peppers.webp (50%)",
+      "spinach&ricotta stuffed peppers.jpg (50%)",
+      "Turkey Quinoa Stuffed Peppers.jpg (50%)",
+      "Vegan Lentil Stuffed Bell Peppers.jpg (50%)"
+    ]
+  },
+  {
+    "id": 477,
+    "name": "Millet and Vegetable Tikki",
+    "category": "Snacks",
+    "expectedFilename": "Millet and Vegetable Tikki.jpg",
+    "matchStatus": "Strong match",
+    "matchedFile": "Chicken and Vegetable Millet Casserole.jpg",
+    "sourcePath": "D:\\sl\\Chicken and Vegetable Millet Casserole.jpg",
+    "sourceDir": "D:/sl",
+    "partialMatches": [
+      "Chicken and Vegetable Breakfast Bowl.jpeg (50%)",
+      "Egg Curry with Vegetable Millet.jpg (50%)",
+      "Fish and Vegetable Breakfast Patties.jpeg (50%)",
+      "Vegetable Cheese Millet Patties with Curry.jpg (50%)",
+      "Vegetable Egg Millet Casserole.jpg (50%)"
+    ]
+  },
+  {
+    "id": 479,
+    "name": "Stuffed Rice Paper Spring Rolls",
+    "category": "Snacks",
+    "expectedFilename": "Stuffed Rice Paper Spring Rolls.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": [
+      "Prawn Vegetable Rice Paper Rolls.jpg (60%)"
+    ]
+  },
+  {
+    "id": 480,
+    "name": "Crispy Baked Beetroot Chips",
+    "category": "Snacks",
+    "expectedFilename": "Crispy Baked Beetroot Chips.jpg",
+    "matchStatus": "Strong match",
+    "matchedFile": "Crispy Baked Okra Chips.jpg",
+    "sourcePath": "D:\\sl\\Crispy Baked Okra Chips.jpg",
+    "sourceDir": "D:/sl",
+    "partialMatches": [
+      "baked okra chips.png (50%)"
+    ]
+  },
+  {
+    "id": 481,
+    "name": "Steamed Corn on the Cob with Lime",
+    "category": "Snacks",
+    "expectedFilename": "Steamed Corn on the Cob with Lime.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  },
+  {
+    "id": 487,
+    "name": "Boiled Egg Chaat with Sev and Onions",
+    "category": "Snacks",
+    "expectedFilename": "Boiled Egg Chaat with Sev and Onions.jpg",
+    "matchStatus": "No matching source image",
+    "matchedFile": null,
+    "sourcePath": null,
+    "sourceDir": null,
+    "partialMatches": []
+  }
+]

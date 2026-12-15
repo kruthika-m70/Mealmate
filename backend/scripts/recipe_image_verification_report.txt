@@ -1,0 +1,538 @@
+================================================================================
+MEALMATE – COMPLETE RECIPE IMAGE VERIFICATION AUDIT REPORT
+Generated: 2026-11-21T14:45:22.947Z
+Backup Location: D:\MealMate\backend\scripts\backup_recipes_before_verification_2026-11-21T14-26-01-989Z.json
+================================================================================
+
+1. EXECUTIVE AUDIT TOTALS
+--------------------------------------------------------------------------------
+Total Recipes Inspected:                 500
+Total Valid Images (Exact Path):         500
+Total Incorrect Paths (File Verified):   0
+Total Truly Missing Images:              0
+Total Invalid or Corrupted Images:       0
+Total Duplicate Image Assignments:       0
+Total Unmatched Disk Files:              76
+
+2. CATEGORY-WISE SUMMARY
+--------------------------------------------------------------------------------
+Category    | Total | Valid | Path Mismatch (File Exists) | Missing | Invalid
+------------|-------|-------|-----------------------------|---------|--------
+Breakfast   |   125 |   125 |                           0 |       0 |       0
+Lunch       |   128 |   128 |                           0 |       0 |       0
+Dinner      |   134 |   134 |                           0 |       0 |       0
+Snacks      |   113 |   113 |                           0 |       0 |       0
+
+3. INCORRECT PATHS TO UPDATE (0)
+--------------------------------------------------------------------------------
+4. COMPLETELY MISSING RECIPES (0)
+--------------------------------------------------------------------------------
+
+5. DUPLICATE IMAGE ASSIGNMENTS (0)
+--------------------------------------------------------------------------------
+None. Zero duplicate URLs detected.
+
+6. FULL RECIPE VERIFICATION TABLE (ALL 500 RECIPES)
+--------------------------------------------------------------------------------
+ID   | Category   | Verification Status          | Image URL
+--------------------------------------------------------------------------------
+[  1] | Breakfast  | VALID                        | /images/recipes/breakfast/Idli.jpeg
+[  2] | Breakfast  | VALID                        | /images/recipes/breakfast/Vegetable Dosa.jpeg
+[  3] | Breakfast  | VALID                        | /images/recipes/breakfast/Vegetable Upma.jpeg
+[  4] | Breakfast  | VALID                        | /images/recipes/breakfast/Oats Porridge.jpeg
+[  5] | Breakfast  | VALID                        | /images/recipes/breakfast/Poha.jpeg
+[  6] | Breakfast  | VALID                        | /images/recipes/breakfast/Masala Egg Omelette with Brown Bread.jpeg
+[  7] | Lunch      | VALID                        | /images/recipes/lunch/Vegetable Rice.jpeg
+[  8] | Lunch      | VALID                        | /images/recipes/lunch/Dal Rice.jpeg
+[  9] | Lunch      | VALID                        | /images/recipes/lunch/Vegetable Pulao.jpeg
+[ 10] | Lunch      | VALID                        | /images/recipes/lunch/chappathi-dal.jpg
+[ 11] | Lunch      | VALID                        | /images/recipes/lunch/Healthy Vegetable Khichdi.jpeg
+[ 12] | Lunch      | VALID                        | /images/recipes/lunch/Grilled Chicken Rice Bowl.jpeg
+[ 13] | Dinner     | VALID                        | /images/recipes/dinner/Chapati with Vegetable Curry.jpeg
+[ 14] | Dinner     | VALID                        | /images/recipes/dinner/Vegetable Soup.jpeg
+[ 15] | Dinner     | VALID                        | /images/recipes/dinner/millet-dosa.jpg
+[ 16] | Dinner     | VALID                        | /images/recipes/dinner/Paneer-Bhurji.jpg
+[ 17] | Dinner     | VALID                        | /images/recipes/dinner/Egg Fried Brown Rice.jpeg
+[ 18] | Dinner     | VALID                        | /images/recipes/dinner/Steamed Fish with Herb Veggies.jpeg
+[ 19] | Snacks     | VALID                        | /images/recipes/snacks/fruit-salad.jpg
+[ 20] | Snacks     | VALID                        | /images/recipes/snacks/Sprout-Salad.jpg
+[ 21] | Snacks     | VALID                        | /images/recipes/snacks/roasted-chana.jpg
+[ 22] | Snacks     | VALID                        | /images/recipes/snacks/mixed-nuts.jpg
+[ 23] | Snacks     | VALID                        | /images/recipes/snacks/yogurt-with-fruit.jpg
+[ 24] | Snacks     | VALID                        | /images/recipes/snacks/boiled-egg-chart.jpg
+[ 25] | Breakfast  | VALID                        | /images/recipes/breakfast/Ragi Vegetable Dosa.jpeg
+[ 26] | Breakfast  | VALID                        | /images/recipes/breakfast/Pesarattu.jpeg
+[ 27] | Breakfast  | VALID                        | /images/recipes/breakfast/Vegetable Uthappam.jpeg
+[ 28] | Breakfast  | VALID                        | /images/recipes/breakfast/Vegetable Besan Chilla.jpeg
+[ 29] | Breakfast  | VALID                        | /images/recipes/breakfast/Vegetable Dalia.jpeg
+[ 30] | Breakfast  | VALID                        | /images/recipes/breakfast/Ragi Idli.jpeg
+[ 31] | Breakfast  | VALID                        | /images/recipes/breakfast/Millet Vegetable Pongal.jpeg
+[ 32] | Breakfast  | VALID                        | /images/recipes/breakfast/Vegetable Poha with Peanuts.jpeg
+[ 33] | Breakfast  | VALID                        | /images/recipes/breakfast/Vegetable Rava Upma.jpeg
+[ 34] | Breakfast  | VALID                        | /images/recipes/breakfast/Vegetable Oats Chilla.jpeg
+[ 35] | Breakfast  | VALID                        | /images/recipes/breakfast/Sprouted Moong Breakfast Salad.jpeg
+[ 36] | Breakfast  | VALID                        | /images/recipes/breakfast/Vegetable Millet Khichdi.jpeg
+[ 37] | Breakfast  | VALID                        | /images/recipes/breakfast/Paneer Vegetable Sandwich.jpeg
+[ 38] | Breakfast  | VALID                        | /images/recipes/breakfast/Tofu Vegetable Scramble.jpeg
+[ 39] | Breakfast  | VALID                        | /images/recipes/breakfast/Vegetable Ragi Roti.jpeg
+[ 40] | Breakfast  | VALID                        | /images/recipes/breakfast/Vegetable Handvo.jpeg
+[ 41] | Breakfast  | VALID                        | /images/recipes/breakfast/Masala Egg Bhurji Toast.jpeg
+[ 42] | Breakfast  | VALID                        | /images/recipes/breakfast/Spinach Corn Omelette.jpeg
+[ 43] | Breakfast  | VALID                        | /images/recipes/breakfast/Greek Yogurt Fruit Oat Bowl.jpeg
+[ 44] | Breakfast  | VALID                        | /images/recipes/breakfast/Banana Peanut Butter Oatmeal.jpeg
+[ 45] | Breakfast  | VALID                        | /images/recipes/breakfast/Apple Cinnamon Overnight Oats.jpeg
+[ 46] | Breakfast  | VALID                        | /images/recipes/breakfast/Sweet Potato Breakfast Hash.jpeg
+[ 47] | Breakfast  | VALID                        | /images/recipes/breakfast/Moong Dal Vegetable Cheela.jpeg
+[ 48] | Breakfast  | VALID                        | /images/recipes/breakfast/Vegetable Semiya Upma.jpeg
+[ 49] | Breakfast  | VALID                        | /images/recipes/breakfast/Chickpea Flour Vegetable Pancake.jpeg
+[ 50] | Breakfast  | VALID                        | /images/recipes/breakfast/Mushroom Spinach Omelette.jpeg
+[ 51] | Breakfast  | VALID                        | /images/recipes/breakfast/Quinoa Vegetable Breakfast Bowl.jpeg
+[ 52] | Breakfast  | VALID                        | /images/recipes/breakfast/Vegetable Stuffed Whole Wheat Paratha.jpeg
+[ 53] | Breakfast  | VALID                        | /images/recipes/breakfast/Ragi Vegetable Porridge.jpeg
+[ 54] | Breakfast  | VALID                        | /images/recipes/breakfast/Spinach Corn Oats Pancakes.jpeg
+[ 55] | Breakfast  | VALID                        | /images/recipes/breakfast/Paneer Stuffed Multigrain Paratha.jpeg
+[ 56] | Breakfast  | VALID                        | /images/recipes/breakfast/Moong Dal Spinach Pancakes.jpeg
+[ 57] | Breakfast  | VALID                        | /images/recipes/breakfast/Vegetable Semolina Uttapam.jpeg
+[ 58] | Breakfast  | VALID                        | /images/recipes/breakfast/Banana Peanut Butter Toast.jpeg
+[ 59] | Breakfast  | VALID                        | /images/recipes/breakfast/Vegetable Tofu Scramble.jpeg
+[ 60] | Breakfast  | VALID                        | /images/recipes/breakfast/Vegetable Millet Upma.jpeg
+[ 61] | Breakfast  | VALID                        | /images/recipes/breakfast/Mushroom Spinach Breakfast Toast.jpeg
+[ 62] | Breakfast  | VALID                        | /images/recipes/breakfast/Carrot Peas Vegetable Poha.jpeg
+[ 63] | Breakfast  | VALID                        | /images/recipes/breakfast/Chickpea Flour Vegetable Waffles.jpeg
+[ 64] | Breakfast  | VALID                        | /images/recipes/breakfast/Tomato Paneer Breakfast Sandwich.jpeg
+[ 65] | Breakfast  | VALID                        | /images/recipes/breakfast/Papaya Banana Breakfast Smoothie.jpeg
+[ 66] | Breakfast  | VALID                        | /images/recipes/breakfast/Green Peas Vegetable Sandwich.jpeg
+[ 67] | Breakfast  | VALID                        | /images/recipes/breakfast/Vegetable Dalia Porridge.jpeg
+[ 68] | Breakfast  | VALID                        | /images/recipes/breakfast/Masala Scrambled Egg Toast.jpeg
+[ 69] | Breakfast  | VALID                        | /images/recipes/breakfast/Coconut Rice Flour Pancakes.jpeg
+[ 70] | Breakfast  | VALID                        | /images/recipes/breakfast/Beetroot Idli.jpeg
+[ 71] | Breakfast  | VALID                        | /images/recipes/breakfast/Corn Paneer Breakfast Wrap.jpeg
+[ 72] | Breakfast  | VALID                        | /images/recipes/breakfast/Pear Almond Oatmeal.jpeg
+[ 73] | Breakfast  | VALID                        | /images/recipes/breakfast/Cucumber Mint Savory Yogurt Bowl.jpeg
+[ 74] | Breakfast  | VALID                        | /images/recipes/breakfast/Lentil Vegetable Breakfast Soup.jpeg
+[ 75] | Breakfast  | VALID                        | /images/recipes/breakfast/Avocado Egg Breakfast Toast.jpeg
+[ 76] | Breakfast  | VALID                        | /images/recipes/breakfast/Pumpkin Seed Banana Smoothie Bowl.jpeg
+[ 77] | Breakfast  | VALID                        | /images/recipes/breakfast/Vegetable Rice Flour Appe.jpeg
+[ 78] | Breakfast  | VALID                        | /images/recipes/breakfast/Apple Walnut Breakfast Porridge.jpeg
+[ 79] | Breakfast  | VALID                        | /images/recipes/breakfast/Vegetable Egg Muffins.jpeg
+[ 80] | Breakfast  | VALID                        | /images/recipes/breakfast/Ragi Idli with Coconut Chutney.jpeg
+[ 81] | Breakfast  | VALID                        | /images/recipes/breakfast/Banana Chia Breakfast Pudding.jpeg
+[ 82] | Breakfast  | VALID                        | /images/recipes/breakfast/Vegetable Stuffed Oats Paratha.jpeg
+[ 83] | Breakfast  | VALID                        | /images/recipes/breakfast/Mango Yogurt Breakfast Bowl.jpeg
+[ 84] | Breakfast  | VALID                        | /images/recipes/breakfast/Vegetable Quinoa Breakfast Pancakes.jpeg
+[ 85] | Lunch      | VALID                        | /images/recipes/lunch/Vegetable Millet Pulao.jpeg
+[ 86] | Lunch      | VALID                        | /images/recipes/lunch/Chickpea Vegetable Salad Bowl.jpeg
+[ 87] | Lunch      | VALID                        | /images/recipes/lunch/Palak Paneer with Brown Rice.jpeg
+[ 88] | Lunch      | VALID                        | /images/recipes/lunch/moong-dal-vegetable-khichdi.jpg
+[ 89] | Lunch      | VALID                        | /images/recipes/lunch/Vegetable Sambar with Rice.jpeg
+[ 90] | Lunch      | VALID                        | /images/recipes/lunch/Grilled Tofu Vegetable Bowl.jpeg
+[ 91] | Lunch      | VALID                        | /images/recipes/lunch/Chicken Vegetable Brown Rice.jpeg
+[ 92] | Lunch      | VALID                        | /images/recipes/lunch/Rajma Brown Rice Bowl.jpeg
+[ 93] | Lunch      | VALID                        | /images/recipes/lunch/Vegetable Whole Wheat Wrap.jpeg
+[ 94] | Lunch      | VALID                        | /images/recipes/lunch/Egg Vegetable Rice Bowl.jpeg
+[ 95] | Lunch      | VALID                        | /images/recipes/lunch/Lemon Vegetable Quinoa Bowl.jpeg
+[ 96] | Lunch      | VALID                        | /images/recipes/lunch/Spinach Chickpea Rice Bowl.jpeg
+[ 97] | Lunch      | VALID                        | /images/recipes/lunch/Ragi Vegetable Bowl.jpeg
+[ 98] | Lunch      | VALID                        | /images/recipes/lunch/Brown Rice Black Bean Bowl.jpeg
+[ 99] | Lunch      | VALID                        | /images/recipes/lunch/Vegetable Couscous Lunch Bowl.jpeg
+[100] | Lunch      | VALID                        | /images/recipes/lunch/Tofu Vegetable Brown Rice Stir Fry.jpeg
+[101] | Lunch      | VALID                        | /images/recipes/lunch/Sweet Potato Lentil Lunch Bowl.jpeg
+[102] | Lunch      | VALID                        | /images/recipes/lunch/Methi Peas Millet Rice.jpeg
+[103] | Lunch      | VALID                        | /images/recipes/lunch/Tomato Basil Chickpea Pasta.jpeg
+[104] | Lunch      | VALID                        | /images/recipes/lunch/Vegetable Barley Chickpea Pilaf.jpeg
+[105] | Lunch      | VALID                        | /images/recipes/lunch/Paneer Peas Quinoa Bowl.jpeg
+[106] | Lunch      | VALID                        | /images/recipes/lunch/Pumpkin Lentil Coconut Rice.jpeg
+[107] | Lunch      | VALID                        | /images/recipes/lunch/Green Gram Vegetable Salad Rice.jpeg
+[108] | Lunch      | VALID                        | /images/recipes/lunch/Vegetable Hummus Whole Wheat Wrap.jpeg
+[109] | Lunch      | VALID                        | /images/recipes/lunch/Carrot Beetroot Millet Pilaf.jpeg
+[110] | Lunch      | VALID                        | /images/recipes/lunch/. Mushroom Peas Brown Rice.jpeg
+[111] | Lunch      | VALID                        | /images/recipes/lunch/Lemon Coriander Vegetable Rice.jpeg
+[112] | Lunch      | VALID                        | /images/recipes/lunch/cauliflower-chickpea-curry-rice.jpg
+[113] | Lunch      | VALID                        | /images/recipes/lunch/Cabbage Moong Dal Rice Bowl.jpeg
+[114] | Lunch      | VALID                        | /images/recipes/lunch/Grilled Chicken Millet Bowl.jpeg
+[115] | Lunch      | VALID                        | /images/recipes/lunch/Egg Spinach Quinoa Lunch Plate.jpeg
+[116] | Lunch      | VALID                        | /images/recipes/lunch/recipe_116.jpg
+[117] | Lunch      | VALID                        | /images/recipes/lunch/Rajma Quinoa Lunch Bowl.jpeg
+[118] | Lunch      | VALID                        | /images/recipes/lunch/Vegetable Soya Chunk Pulao.jpeg
+[119] | Lunch      | VALID                        | /images/recipes/lunch/Broccoli Lentil Whole Wheat Bowl.jpeg
+[120] | Lunch      | VALID                        | /images/recipes/lunch/Avocado Chickpea Whole Wheat Sandwich.jpeg
+[121] | Lunch      | VALID                        | /images/recipes/lunch/Vegetable Lentil Millet Khichdi.jpeg
+[122] | Lunch      | VALID                        | /images/recipes/lunch/recipe_122.jpg
+[123] | Lunch      | VALID                        | /images/recipes/lunch/Sweet Corn Spinach Whole Wheat Pasta.jpeg
+[124] | Lunch      | VALID                        | /images/recipes/lunch/Lemon Herb Tofu Millet Salad.jpeg
+[125] | Lunch      | VALID                        | /images/recipes/lunch/Chicken Chickpea Brown Rice Bowl.jpeg
+[126] | Lunch      | VALID                        | /images/recipes/lunch/Egg Vegetable Millet Pilaf.jpeg
+[127] | Lunch      | VALID                        | /images/recipes/lunch/Fish Chickpea Vegetable Curry with Rice.jpeg
+[128] | Lunch      | VALID                        | /images/recipes/lunch/Vegetable Peanut Brown Rice Bowl.jpeg
+[129] | Lunch      | VALID                        | /images/recipes/lunch/Bottle Gourd Chana Dal Rice.jpeg
+[130] | Lunch      | VALID                        | /images/recipes/lunch/Vegetable Amaranth Rice Bowl.jpeg
+[131] | Lunch      | VALID                        | /images/recipes/lunch/recipe_131.webp
+[132] | Lunch      | VALID                        | /images/recipes/lunch/Eggplant Lentil Brown Rice Bowl.jpeg
+[133] | Lunch      | VALID                        | /images/recipes/lunch/Paneer Vegetable Barley Bowl.jpeg
+[134] | Lunch      | VALID                        | /images/recipes/lunch/Prawn Vegetable Rice Stir Fry.jpeg
+[135] | Lunch      | VALID                        | /images/recipes/lunch/Moong Sprout Vegetable Whole Wheat Bowl.jpeg
+[136] | Lunch      | VALID                        | /images/recipes/lunch/Chicken Vegetable Millet Khichdi.jpeg
+[137] | Lunch      | VALID                        | /images/recipes/lunch/Vegetable Oats Chickpea Patties with Rice.jpeg
+[138] | Lunch      | VALID                        | /images/recipes/lunch/Vegetable Tofu Rice Noodle Bowl.jpeg
+[139] | Lunch      | VALID                        | /images/recipes/lunch/Turkey Vegetable Brown Rice Bowl.jpeg
+[140] | Lunch      | VALID                        | /images/recipes/lunch/Paneer Spinach Whole Wheat Couscous Plate.jpeg
+[141] | Lunch      | VALID                        | /images/recipes/lunch/Vegetable Rajma Millet Bowl.jpeg
+[142] | Lunch      | VALID                        | /images/recipes/lunch/Vegetable Paneer Brown Rice Salad.jpeg
+[143] | Lunch      | VALID                        | /images/recipes/lunch/Chicken Spinach Quinoa Salad.jpeg
+[144] | Lunch      | VALID                        | /images/recipes/lunch/Egg Vegetable Brown Rice Bowl.jpeg
+[145] | Lunch      | VALID                        | /images/recipes/lunch/Fish Vegetable Quinoa Bowl.jpeg
+[146] | Lunch      | VALID                        | /images/recipes/lunch/Vegetable Chickpea Millet Stuffed Tomatoes.jpeg
+[147] | Lunch      | VALID                        | /images/recipes/lunch/Vegetable Lentil Rice Paper Rolls.jpeg
+[148] | Dinner     | VALID                        | /images/recipes/dinner/Vegetable Quinoa Bowl.jpeg
+[149] | Dinner     | VALID                        | /images/recipes/dinner/Vegetable Oats Khichdi.jpeg
+[150] | Dinner     | VALID                        | /images/recipes/dinner/Paneer Vegetable Stir Fry.jpeg
+[151] | Dinner     | VALID                        | /images/recipes/dinner/Vegetable Stuffed Sweet Potato.jpeg
+[152] | Dinner     | VALID                        | /images/recipes/dinner/Mushroom Brown Rice Bowl.jpeg
+[153] | Dinner     | VALID                        | /images/recipes/dinner/Grilled Chicken Vegetable Plate.jpeg
+[154] | Dinner     | VALID                        | /images/recipes/dinner/Egg Spinach Whole Wheat Wrap.jpeg
+[155] | Dinner     | VALID                        | /images/recipes/dinner/Baked Fish with Sweet Potato.jpeg
+[156] | Dinner     | VALID                        | /images/recipes/dinner/Lentil Vegetable Soup with Toast.jpeg
+[157] | Dinner     | VALID                        | /images/recipes/dinner/Chicken Vegetable Soup.jpeg
+[158] | Dinner     | VALID                        | /images/recipes/dinner/Vegetable Ragi Mudde with Sambar.jpeg
+[159] | Dinner     | VALID                        | /images/recipes/dinner/Lemon Herb Quinoa Vegetable Bowl.jpeg
+[160] | Dinner     | VALID                        | /images/recipes/dinner/Palak Tofu Curry.jpeg
+[161] | Dinner     | VALID                        | /images/recipes/dinner/Vegetable Barley Soup.jpeg
+[162] | Dinner     | VALID                        | /images/recipes/dinner/Baked Sweet Potato Chickpea Bowl.jpeg
+[163] | Dinner     | VALID                        | /images/recipes/dinner/Mixed Millet Vegetable Khichdi.jpeg
+[164] | Dinner     | VALID                        | /images/recipes/dinner/Mushroom Peas Masala with Chapati.jpeg
+[165] | Dinner     | VALID                        | /images/recipes/dinner/Lentil Stuffed Bell Peppers.jpeg
+[166] | Dinner     | VALID                        | /images/recipes/dinner/Tomato Basil Whole Wheat Pasta.jpeg
+[167] | Dinner     | VALID                        | /images/recipes/dinner/Cabbage Carrot Moong Dal Stir Fry.jpeg
+[168] | Dinner     | VALID                        | /images/recipes/dinner/Vegetable Soba Noodle Bowl.jpeg
+[169] | Dinner     | VALID                        | /images/recipes/dinner/Pumpkin Moong Dal Curry.jpeg
+[170] | Dinner     | VALID                        | /images/recipes/dinner/Grilled Tofu Vegetable Skewers.jpeg
+[171] | Dinner     | VALID                        | /images/recipes/dinner/Beetroot Lentil Rice Bowl.jpeg
+[172] | Dinner     | VALID                        | /images/recipes/dinner/Cauliflower Peas Coconut Curry.jpeg
+[173] | Dinner     | VALID                        | /images/recipes/dinner/Spinach Corn Whole Wheat Wrap.jpeg
+[174] | Dinner     | VALID                        | /images/recipes/dinner/Red Kidney Bean Vegetable Stew.jpeg
+[175] | Dinner     | VALID                        | /images/recipes/dinner/Ragi Vegetable Roti with Dal.jpeg
+[176] | Dinner     | VALID                        | /images/recipes/dinner/Zucchini Tomato Lentil Bake.jpeg
+[177] | Dinner     | VALID                        | /images/recipes/dinner/Chickpea Spinach Coconut Stew.jpeg
+[178] | Dinner     | VALID                        | /images/recipes/dinner/Vegetable Hakka Noodles.jpeg
+[179] | Dinner     | VALID                        | /images/recipes/dinner/Amaranth Leaf Dal with Rice.jpeg
+[180] | Dinner     | VALID                        | /images/recipes/dinner/Stuffed Bottle Gourd Curry.jpeg
+[181] | Dinner     | VALID                        | /images/recipes/dinner/Brown Rice Edamame Bowl.jpeg
+[182] | Dinner     | VALID                        | /images/recipes/dinner/Methi Tofu Paratha.jpeg
+[183] | Dinner     | VALID                        | /images/recipes/dinner/Vegetable Ragi Porridge Bowl.jpeg
+[184] | Dinner     | VALID                        | /images/recipes/dinner/Lemon Garlic Chickpea Pasta.jpeg
+[185] | Dinner     | VALID                        | /images/recipes/dinner/Vegetable Oats Soup.jpeg
+[186] | Dinner     | VALID                        | /images/recipes/dinner/Grilled Vegetable Couscous Bowl.jpeg
+[187] | Dinner     | VALID                        | /images/recipes/dinner/tomato-lentil-millet-soup.jpg
+[188] | Dinner     | VALID                        | /images/recipes/dinner/Cabbage Tofu Lettuce Cups.jpeg
+[189] | Dinner     | VALID                        | /images/recipes/dinner/Vegetable Sambar Millet Bowl.jpeg
+[190] | Dinner     | VALID                        | /images/recipes/dinner/Baked Falafel Vegetable Plate.jpeg
+[191] | Dinner     | VALID                        | /images/recipes/dinner/Carrot Peas Vegetable Pulao with Raita.jpeg
+[192] | Dinner     | VALID                        | /images/recipes/dinner/Paneer Spinach Whole Wheat Roll.jpeg
+[193] | Dinner     | VALID                        | /images/recipes/dinner/Vegetable Egg Drop Soup.jpeg
+[194] | Dinner     | VALID                        | /images/recipes/dinner/Vegetable Egg Millet Fried Rice.jpeg
+[195] | Dinner     | VALID                        | /images/recipes/dinner/Baked Fish with Lemon Brown Rice.jpeg
+[196] | Dinner     | VALID                        | /images/recipes/dinner/Chicken Vegetable Millet Pulao.jpeg
+[197] | Dinner     | VALID                        | /images/recipes/dinner/Chicken Spinach Whole Wheat Wrap.jpeg
+[198] | Dinner     | VALID                        | /images/recipes/dinner/Turkey Vegetable Stuffed Zucchini.jpeg
+[199] | Dinner     | VALID                        | /images/recipes/dinner/Chicken Lentil Vegetable Soup.jpeg
+[200] | Dinner     | VALID                        | /images/recipes/dinner/Prawn Vegetable Brown Rice Stir Fry.jpeg
+[201] | Dinner     | VALID                        | /images/recipes/dinner/Chicken Quinoa Stuffed Tomatoes.jpeg
+[202] | Dinner     | VALID                        | /images/recipes/dinner/Fish Coconut Vegetable Stew.jpeg
+[203] | Dinner     | VALID                        | /images/recipes/dinner/Chicken Oats Vegetable Patties.jpeg
+[204] | Dinner     | VALID                        | /images/recipes/dinner/Grilled Chicken Broccoli Quinoa Plate.jpeg
+[205] | Dinner     | VALID                        | /images/recipes/dinner/Eggplant Chicken Tomato Bake.jpeg
+[206] | Dinner     | VALID                        | /images/recipes/dinner/Egg Spinach Brown Rice Bowl.jpeg
+[207] | Dinner     | VALID                        | /images/recipes/dinner/Vegetable Mushroom Egg Fried Rice.jpeg
+[208] | Dinner     | VALID                        | /images/recipes/dinner/Egg Vegetable Oats Pancake Dinner.jpeg
+[209] | Dinner     | VALID                        | /images/recipes/dinner/Paneer Peas Brown Rice Bowl.jpeg
+[210] | Dinner     | VALID                        | /images/recipes/dinner/Vegetable Cheese Millet Bake.jpeg
+[211] | Dinner     | VALID                        | /images/recipes/dinner/Mushroom Paneer Lettuce Bowl.jpeg
+[212] | Dinner     | VALID                        | /images/recipes/dinner/Vegetable Semolina Cheese Uttapam.jpeg
+[213] | Dinner     | VALID                        | /images/recipes/dinner/Egg Paneer Vegetable Scramble Bowl.jpeg
+[214] | Dinner     | VALID                        | /images/recipes/dinner/Eggplant Chickpea Yogurt Bowl.jpeg
+[215] | Dinner     | VALID                        | /images/recipes/dinner/Chicken Cauliflower Rice Bowl.jpeg
+[216] | Dinner     | VALID                        | /images/recipes/dinner/Baked Salmon Vegetable Tray.jpeg
+[217] | Snacks     | VALID                        | /images/recipes/snacks/apple-peanut-bites.jpg
+[218] | Snacks     | VALID                        | /images/recipes/snacks/cucumber-hummus-sticks.png
+[219] | Snacks     | VALID                        | /images/recipes/snacks/Banana -Oat -Energy-balls.jpg
+[220] | Snacks     | VALID                        | /images/recipes/snacks/masala-corn-sweet-corn.jpg
+[221] | Snacks     | VALID                        | /images/recipes/snacks/carrot-cucumber-salad.jpg
+[222] | Snacks     | VALID                        | /images/recipes/snacks/roasted-pumpkin-seeds.jpg
+[223] | Snacks     | VALID                        | /images/recipes/snacks/greek-yogurt-berry-bowl.png
+[224] | Snacks     | VALID                        | /images/recipes/snacks/Spiced -Roasted -Makhana.jpg
+[225] | Snacks     | VALID                        | /images/recipes/snacks/Boiled -Chana -Chaat.jpg
+[226] | Snacks     | VALID                        | /images/recipes/snacks/Avocado -Whole -Wheat -Toast.jpg
+[227] | Snacks     | VALID                        | /images/recipes/snacks/moongdal-salad.jpg
+[228] | Snacks     | VALID                        | /images/recipes/snacks/Sweet-Potato-Chaat.jpg
+[229] | Snacks     | VALID                        | /images/recipes/snacks/recipe_229.jpg
+[230] | Snacks     | VALID                        | /images/recipes/snacks/Baked -Vegetable -Cutlets.jpg
+[231] | Snacks     | VALID                        | /images/recipes/snacks/Papaya Lime Fruit Bowl.jpeg
+[232] | Snacks     | VALID                        | /images/recipes/snacks/basen-veg-pancake.png
+[233] | Snacks     | VALID                        | /images/recipes/snacks/Date -Almond -Snack -Balls.jpg
+[234] | Snacks     | VALID                        | /images/recipes/snacks/tomato-cucumber-bruschetta.png
+[235] | Snacks     | VALID                        | /images/recipes/snacks/Steamed -Corn -Peas -Chaat.jpg
+[236] | Snacks     | VALID                        | /images/recipes/snacks/egg-vegetable-muffins.jpg
+[237] | Snacks     | VALID                        | /images/recipes/snacks/Steamed- Vegetable -Dhokla.jpg
+[238] | Snacks     | VALID                        | /images/recipes/snacks/Ragi-Banana-Pancakes.jpg
+[239] | Snacks     | VALID                        | /images/recipes/snacks/cucumber-mint-yoghurt-dip.jpg
+[240] | Snacks     | VALID                        | /images/recipes/snacks/Baked -Cinnamon -Apple.jpg
+[241] | Snacks     | VALID                        | /images/recipes/snacks/tofu-vegetable-lettuce-cups.jpg
+[242] | Snacks     | VALID                        | /images/recipes/snacks/Roasted -Spiced -Chickpeas.jpeg
+[243] | Snacks     | VALID                        | /images/recipes/snacks/Watermelon Mint Bowl.jpg
+[244] | Snacks     | VALID                        | /images/recipes/snacks/Corn-Spinach-Pancakes.jpg
+[245] | Snacks     | VALID                        | /images/recipes/snacks/recipe_245.jpg
+[246] | Snacks     | VALID                        | /images/recipes/snacks/Baked -Beetroot -Chips.png
+[247] | Snacks     | VALID                        | /images/recipes/snacks/cucumber-hummus-bites.png
+[248] | Snacks     | VALID                        | /images/recipes/snacks/Baked -Sweet -Potato -Wedges.jpg
+[249] | Snacks     | VALID                        | /images/recipes/snacks/Steamed -Corn -Chaat.jpg
+[250] | Snacks     | VALID                        | /images/recipes/snacks/Green -Moong -Sprout -Tikki.jpg
+[251] | Snacks     | VALID                        | /images/recipes/snacks/apple-ricecake.png
+[252] | Snacks     | VALID                        | /images/recipes/snacks/carrot-cucumber-yogurt-dip.jpg
+[253] | Snacks     | VALID                        | /images/recipes/snacks/spicy-masala-makhana.jpg
+[254] | Snacks     | VALID                        | /images/recipes/snacks/recipe_254.jpg
+[255] | Snacks     | VALID                        | /images/recipes/snacks/tomato-avocado-toast.jpg
+[256] | Snacks     | VALID                        | /images/recipes/snacks/Steamed -Vegetable -Rice -Balls.jpg
+[257] | Snacks     | VALID                        | /images/recipes/snacks/Papaya Lime Fruit Cups.jpg
+[258] | Snacks     | VALID                        | /images/recipes/snacks/Baked -Chickpea -Crunch.jpg
+[259] | Snacks     | VALID                        | /images/recipes/snacks/Guava Chaat with Chia Seeds.jpg
+[260] | Snacks     | VALID                        | /images/recipes/snacks/Paneer -Cucumber -Skewers.jpg
+[261] | Snacks     | VALID                        | /images/recipes/snacks/Savory-Oats -Vegetable -Cups.jpeg
+[262] | Snacks     | VALID                        | /images/recipes/snacks/pumpkin-seed-trail-mix.jpg
+[263] | Snacks     | VALID                        | /images/recipes/snacks/Lentil -Cucumber -Salad -Cups.jpeg
+[264] | Snacks     | VALID                        | /images/recipes/snacks/Mango Coconut Chia Cups.jpg
+[265] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_265.jpeg
+[266] | Breakfast  | VALID                        | /images/recipes/breakfast/Barnyard Millet Upma.jpg
+[267] | Breakfast  | VALID                        | /images/recipes/breakfast/Foxtail Millet Khichdi.jpg
+[268] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_268.jpeg
+[269] | Breakfast  | VALID                        | /images/recipes/breakfast/Ragi Vermicelli Upma.jpg
+[270] | Breakfast  | VALID                        | /images/recipes/breakfast/Oats Moong Dal Idli.jpg
+[271] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_271.jpeg
+[272] | Breakfast  | VALID                        | /images/recipes/breakfast/Jowar Vegetable Roti.jpg
+[273] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_273.jpeg
+[274] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_274.jpeg
+[275] | Breakfast  | VALID                        | /images/recipes/breakfast/Amaranth Almond Porridge.jpg
+[276] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_276.jpeg
+[277] | Breakfast  | VALID                        | /images/recipes/breakfast/Sprouted Horsegram Sundal.jpg
+[278] | Breakfast  | VALID                        | /images/recipes/breakfast/Green Pea Poha.jpg
+[279] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_279.jpeg
+[280] | Breakfast  | VALID                        | /images/recipes/breakfast/Kodo Millet Pongal.jpg
+[281] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_281.jpeg
+[282] | Breakfast  | VALID                        | /images/recipes/breakfast/Beetroot Ragi Dosa.jpg
+[283] | Breakfast  | VALID                        | /images/recipes/breakfast/Carrot Moong Dal Idli.jpg
+[284] | Breakfast  | VALID                        | /images/recipes/breakfast/Zucchini Tomato Toast.jpg
+[285] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_285.jpeg
+[286] | Breakfast  | VALID                        | /images/recipes/breakfast/Avocado Flaxseed Toast.jpg
+[287] | Breakfast  | VALID                        | /images/recipes/breakfast/Buckwheat Vegetable Pancakes.jpg
+[288] | Breakfast  | VALID                        | /images/recipes/breakfast/Little Millet Lemon Rice.jpg
+[289] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_289.jpeg
+[290] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_290.jpeg
+[291] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_291.jpeg
+[292] | Breakfast  | VALID                        | /images/recipes/breakfast/Steamed Corn Methi Dumplings.jpg
+[293] | Breakfast  | VALID                        | /images/recipes/breakfast/Tomato Basil Bruschetta Toast.jpg
+[294] | Breakfast  | VALID                        | /images/recipes/breakfast/Coconut Rice Porridge with Nuts.jpg
+[295] | Breakfast  | VALID                        | /images/recipes/breakfast/Apple Walnut Steel Cut Oats.jpg
+[296] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_296.jpeg
+[297] | Breakfast  | VALID                        | /images/recipes/breakfast/Blueberry Almond Porridge.jpg
+[298] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_298.jpeg
+[299] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_299.jpeg
+[300] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_300.jpeg
+[301] | Breakfast  | VALID                        | /images/recipes/breakfast/Spinach Moong Dal Pancakes.jpg
+[302] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_302.jpeg
+[303] | Breakfast  | VALID                        | /images/recipes/breakfast/Mushroom Bell Pepper Sauté on Toast.jpg
+[304] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_304.jpeg
+[305] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_305.jpeg
+[306] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_306.jpeg
+[307] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_307.jpeg
+[308] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_308.jpeg
+[309] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_309.jpeg
+[310] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_310.jpeg
+[311] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_311.jpeg
+[312] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_312.jpeg
+[313] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_313.jpeg
+[314] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_314.jpeg
+[315] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_315.jpeg
+[316] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_316.jpeg
+[317] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_317.jpeg
+[318] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_318.jpeg
+[319] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_319.jpeg
+[320] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_320.jpeg
+[321] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_321.jpeg
+[322] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_322.jpeg
+[323] | Breakfast  | VALID                        | /images/recipes/breakfast/recipe_323.jpeg
+[324] | Lunch      | VALID                        | /images/recipes/lunch/recipe_324.jpg
+[325] | Lunch      | VALID                        | /images/recipes/lunch/recipe_325.jpg
+[326] | Lunch      | VALID                        | /images/recipes/lunch/recipe_326.jpg
+[327] | Lunch      | VALID                        | /images/recipes/lunch/recipe_327.jpg
+[328] | Lunch      | VALID                        | /images/recipes/lunch/recipe_328.jpg
+[329] | Lunch      | VALID                        | /images/recipes/lunch/recipe_329.jpg
+[330] | Lunch      | VALID                        | /images/recipes/lunch/recipe_330.jpg
+[331] | Lunch      | VALID                        | /images/recipes/lunch/recipe_331.jpg
+[332] | Lunch      | VALID                        | /images/recipes/lunch/recipe_332.jpg
+[333] | Lunch      | VALID                        | /images/recipes/lunch/recipe_333.jpg
+[334] | Lunch      | VALID                        | /images/recipes/lunch/recipe_334.jpg
+[335] | Lunch      | VALID                        | /images/recipes/lunch/recipe_335.jpg
+[336] | Lunch      | VALID                        | /images/recipes/lunch/recipe_336.jpg
+[337] | Lunch      | VALID                        | /images/recipes/lunch/recipe_337.jpg
+[338] | Lunch      | VALID                        | /images/recipes/lunch/recipe_338.jpg
+[339] | Lunch      | VALID                        | /images/recipes/lunch/recipe_339.png
+[340] | Lunch      | VALID                        | /images/recipes/lunch/recipe_340.jpg
+[341] | Lunch      | VALID                        | /images/recipes/lunch/recipe_341.jpg
+[342] | Lunch      | VALID                        | /images/recipes/lunch/recipe_342.jpg
+[343] | Lunch      | VALID                        | /images/recipes/lunch/recipe_343.jpg
+[344] | Lunch      | VALID                        | /images/recipes/lunch/recipe_344.jpg
+[345] | Lunch      | VALID                        | /images/recipes/lunch/recipe_345.jpg
+[346] | Lunch      | VALID                        | /images/recipes/lunch/recipe_346.jpg
+[347] | Lunch      | VALID                        | /images/recipes/lunch/recipe_347.jpg
+[348] | Lunch      | VALID                        | /images/recipes/lunch/recipe_348.jpg
+[349] | Lunch      | VALID                        | /images/recipes/lunch/recipe_349.jpg
+[350] | Lunch      | VALID                        | /images/recipes/lunch/recipe_350.jpg
+[351] | Lunch      | VALID                        | /images/recipes/lunch/recipe_351.jpg
+[352] | Lunch      | VALID                        | /images/recipes/lunch/recipe_352.jpg
+[353] | Lunch      | VALID                        | /images/recipes/lunch/recipe_353.jpg
+[354] | Lunch      | VALID                        | /images/recipes/lunch/recipe_354.jpg
+[355] | Lunch      | VALID                        | /images/recipes/lunch/recipe_355.jpg
+[356] | Lunch      | VALID                        | /images/recipes/lunch/recipe_356.jpg
+[357] | Lunch      | VALID                        | /images/recipes/lunch/recipe_357.jpg
+[358] | Lunch      | VALID                        | /images/recipes/lunch/recipe_358.jpg
+[359] | Lunch      | VALID                        | /images/recipes/lunch/recipe_359.jpg
+[360] | Lunch      | VALID                        | /images/recipes/lunch/recipe_360.jpg
+[361] | Lunch      | VALID                        | /images/recipes/lunch/recipe_361.jpg
+[362] | Lunch      | VALID                        | /images/recipes/lunch/recipe_362.jpg
+[363] | Lunch      | VALID                        | /images/recipes/lunch/recipe_363.jpg
+[364] | Lunch      | VALID                        | /images/recipes/lunch/recipe_364.jpg
+[365] | Lunch      | VALID                        | /images/recipes/lunch/recipe_365.jpg
+[366] | Lunch      | VALID                        | /images/recipes/lunch/recipe_366.jpg
+[367] | Lunch      | VALID                        | /images/recipes/lunch/recipe_367.jpg
+[368] | Lunch      | VALID                        | /images/recipes/lunch/recipe_368.jpg
+[369] | Lunch      | VALID                        | /images/recipes/lunch/recipe_369.jpg
+[370] | Lunch      | VALID                        | /images/recipes/lunch/recipe_370.jpg
+[371] | Lunch      | VALID                        | /images/recipes/lunch/recipe_371.jpg
+[372] | Lunch      | VALID                        | /images/recipes/lunch/recipe_372.jpg
+[373] | Lunch      | VALID                        | /images/recipes/lunch/recipe_373.webp
+[374] | Lunch      | VALID                        | /images/recipes/lunch/recipe_374.jpg
+[375] | Lunch      | VALID                        | /images/recipes/lunch/recipe_375.jpg
+[376] | Lunch      | VALID                        | /images/recipes/lunch/recipe_376.jpg
+[377] | Lunch      | VALID                        | /images/recipes/lunch/recipe_377.jpg
+[378] | Lunch      | VALID                        | /images/recipes/lunch/recipe_378.jpg
+[379] | Lunch      | VALID                        | /images/recipes/lunch/recipe_379.jpg
+[380] | Lunch      | VALID                        | /images/recipes/lunch/recipe_380.jpg
+[381] | Lunch      | VALID                        | /images/recipes/lunch/recipe_381.jpg
+[382] | Lunch      | VALID                        | /images/recipes/lunch/recipe_382.jpg
+[383] | Dinner     | VALID                        | /images/recipes/dinner/recipe_383.jpg
+[384] | Dinner     | VALID                        | /images/recipes/dinner/recipe_384.jpg
+[385] | Dinner     | VALID                        | /images/recipes/dinner/recipe_385.jpg
+[386] | Dinner     | VALID                        | /images/recipes/dinner/recipe_386.jpg
+[387] | Dinner     | VALID                        | /images/recipes/dinner/Dal Tadka with Garlic Jeera Rice.jpg
+[388] | Dinner     | VALID                        | /images/recipes/dinner/recipe_388.jpg
+[389] | Dinner     | VALID                        | /images/recipes/dinner/Kashmiri Rajma Dal with Basmati Rice.jpg
+[390] | Dinner     | VALID                        | /images/recipes/dinner/recipe_390.jpg
+[391] | Dinner     | VALID                        | /images/recipes/dinner/recipe_391.jpg
+[392] | Dinner     | VALID                        | /images/recipes/dinner/Soya Matar Curry with Phulka.jpg
+[393] | Dinner     | VALID                        | /images/recipes/dinner/recipe_393.jpg
+[394] | Dinner     | VALID                        | /images/recipes/dinner/recipe_394.jpg
+[395] | Dinner     | VALID                        | /images/recipes/dinner/recipe_395.jpg
+[396] | Dinner     | VALID                        | /images/recipes/dinner/recipe_396.jpg
+[397] | Dinner     | VALID                        | /images/recipes/dinner/recipe_397.jpg
+[398] | Dinner     | VALID                        | /images/recipes/dinner/recipe_398.jpg
+[399] | Dinner     | VALID                        | /images/recipes/dinner/Lauki Kofta Curry with Steamed Rice.jpg
+[400] | Dinner     | VALID                        | /images/recipes/dinner/Chana Masala with Jeera Pulao.jpg
+[401] | Dinner     | VALID                        | /images/recipes/dinner/recipe_401.jpg
+[402] | Dinner     | VALID                        | /images/recipes/dinner/recipe_402.jpg
+[403] | Dinner     | VALID                        | /images/recipes/dinner/recipe_403.jpg
+[404] | Dinner     | VALID                        | /images/recipes/dinner/recipe_404.jpg
+[405] | Dinner     | VALID                        | /images/recipes/dinner/recipe_405.jpg
+[406] | Dinner     | VALID                        | /images/recipes/dinner/recipe_406.jpg
+[407] | Dinner     | VALID                        | /images/recipes/dinner/Roasted Pumpkin Coconut Curry with Quinoa.jpg
+[408] | Dinner     | VALID                        | /images/recipes/dinner/recipe_408.jpg
+[409] | Dinner     | VALID                        | /images/recipes/dinner/Chickpea Butternut Squash Stew.jpg
+[410] | Dinner     | VALID                        | /images/recipes/dinner/recipe_410.jpg
+[411] | Dinner     | VALID                        | /images/recipes/dinner/recipe_411.jpg
+[412] | Dinner     | VALID                        | /images/recipes/dinner/recipe_412.jpg
+[413] | Dinner     | VALID                        | /images/recipes/dinner/Coconut Spinach Lentil Dal with Red Rice.jpg
+[414] | Dinner     | VALID                        | /images/recipes/dinner/Mediterranean Roasted Vegetable Quinoa Skillet.jpg
+[415] | Dinner     | VALID                        | /images/recipes/dinner/recipe_415.jpg
+[416] | Dinner     | VALID                        | /images/recipes/dinner/recipe_416.jpg
+[417] | Dinner     | VALID                        | /images/recipes/dinner/recipe_417.jpg
+[418] | Dinner     | VALID                        | /images/recipes/dinner/recipe_418.jpg
+[419] | Dinner     | VALID                        | /images/recipes/dinner/recipe_419.jpg
+[420] | Dinner     | VALID                        | /images/recipes/dinner/recipe_420.webp
+[421] | Dinner     | VALID                        | /images/recipes/dinner/recipe_421.jpg
+[422] | Dinner     | VALID                        | /images/recipes/dinner/recipe_422.jpg
+[423] | Dinner     | VALID                        | /images/recipes/dinner/recipe_423.jpg
+[424] | Dinner     | VALID                        | /images/recipes/dinner/recipe_424.jpg
+[425] | Dinner     | VALID                        | /images/recipes/dinner/recipe_425.jpg
+[426] | Dinner     | VALID                        | /images/recipes/dinner/recipe_426.jpg
+[427] | Dinner     | VALID                        | /images/recipes/dinner/recipe_427.jpg
+[428] | Dinner     | VALID                        | /images/recipes/dinner/recipe_428.jpg
+[429] | Dinner     | VALID                        | /images/recipes/dinner/recipe_429.jpg
+[430] | Dinner     | VALID                        | /images/recipes/dinner/recipe_430.jpg
+[431] | Dinner     | VALID                        | /images/recipes/dinner/recipe_431.jpg
+[432] | Dinner     | VALID                        | /images/recipes/dinner/recipe_432.jpg
+[433] | Dinner     | VALID                        | /images/recipes/dinner/recipe_433.jpg
+[434] | Dinner     | VALID                        | /images/recipes/dinner/Steamed Fish in Banana Leaf (Patra Ni Machhi).jpg
+[435] | Dinner     | VALID                        | /images/recipes/dinner/recipe_435.jpg
+[436] | Dinner     | VALID                        | /images/recipes/dinner/recipe_436.jpg
+[437] | Dinner     | VALID                        | /images/recipes/dinner/recipe_437.webp
+[438] | Dinner     | VALID                        | /images/recipes/dinner/recipe_438.webp
+[439] | Dinner     | VALID                        | /images/recipes/dinner/recipe_439.jpg
+[440] | Dinner     | VALID                        | /images/recipes/dinner/recipe_440.jpg
+[441] | Dinner     | VALID                        | /images/recipes/dinner/recipe_441.jpg
+[442] | Snacks     | VALID                        | /images/recipes/snacks/recipe_442.webp
+[443] | Snacks     | VALID                        | /images/recipes/snacks/Masala Makhana Roasted Lotus Seeds.jpg
+[444] | Snacks     | VALID                        | /images/recipes/snacks/recipe_444.jpg
+[445] | Snacks     | VALID                        | /images/recipes/snacks/recipe_445.jpg
+[446] | Snacks     | VALID                        | /images/recipes/snacks/recipe_446.jpg
+[447] | Snacks     | VALID                        | /images/recipes/snacks/recipe_447.jpg
+[448] | Snacks     | VALID                        | /images/recipes/snacks/Paneer Chilly Dry Stir-Fry.jpg
+[449] | Snacks     | VALID                        | /images/recipes/snacks/recipe_449.jpg
+[450] | Snacks     | VALID                        | /images/recipes/snacks/Crispy Besan Methi Muthia.jpg
+[451] | Snacks     | VALID                        | /images/recipes/snacks/Soya Paneer Seekh Kebab.jpg
+[452] | Snacks     | VALID                        | /images/recipes/snacks/recipe_452.jpg
+[453] | Snacks     | VALID                        | /images/recipes/snacks/Vegetable Cheese Quesadilla Triangles.jpg
+[454] | Snacks     | VALID                        | /images/recipes/snacks/recipe_454.png
+[455] | Snacks     | VALID                        | /images/recipes/snacks/recipe_455.png
+[456] | Snacks     | VALID                        | /images/recipes/snacks/Baked Beetroot Paneer Tikki.jpg
+[457] | Snacks     | VALID                        | /images/recipes/snacks/Moong Dal Dahi Chaat.jpg
+[458] | Snacks     | VALID                        | /images/recipes/snacks/recipe_458.png
+[459] | Snacks     | VALID                        | /images/recipes/snacks/Sweet Corn Chaat with Chaat Masala.jpg
+[460] | Snacks     | VALID                        | /images/recipes/snacks/recipe_460.jpg
+[461] | Snacks     | VALID                        | /images/recipes/snacks/recipe_461.jpg
+[462] | Snacks     | VALID                        | /images/recipes/snacks/recipe_462.png
+[463] | Snacks     | VALID                        | /images/recipes/snacks/Spinach Corn Sandwich Triangles.jpg
+[464] | Snacks     | VALID                        | /images/recipes/snacks/recipe_464.jpg
+[465] | Snacks     | VALID                        | /images/recipes/snacks/Paneer Pudina Bruschetta.jpg
+[466] | Snacks     | VALID                        | /images/recipes/snacks/Mixed Sprout Dahi Vada.jpg
+[467] | Snacks     | VALID                        | /images/recipes/snacks/Roasted Masala Chana Jor Garam.jpg
+[468] | Snacks     | VALID                        | /images/recipes/snacks/Crispy Air-Fried Sweet Potato Wedges.jpg
+[469] | Snacks     | VALID                        | /images/recipes/snacks/Boiled Peanut Chaat with Raw Mango.jpg
+[470] | Snacks     | VALID                        | /images/recipes/snacks/recipe_470.png
+[471] | Snacks     | VALID                        | /images/recipes/snacks/Steamed Vegetable Momos with Spicy Dip.jpg
+[472] | Snacks     | VALID                        | /images/recipes/snacks/Poha Chivda Roasted Flattened Rice.jpg
+[473] | Snacks     | VALID                        | /images/recipes/snacks/Spicy Roasted Kala Chana.jpg
+[474] | Snacks     | VALID                        | /images/recipes/snacks/Guacamole Stuffed Mini Peppers.jpg
+[475] | Snacks     | VALID                        | /images/recipes/snacks/recipe_475.png
+[476] | Snacks     | VALID                        | /images/recipes/snacks/recipe_476.png
+[477] | Snacks     | VALID                        | /images/recipes/snacks/Millet and Vegetable Tikki.jpg
+[478] | Snacks     | VALID                        | /images/recipes/snacks/recipe_478.png
+[479] | Snacks     | VALID                        | /images/recipes/snacks/Stuffed Rice Paper Spring Rolls.jpg
+[480] | Snacks     | VALID                        | /images/recipes/snacks/Crispy Baked Beetroot Chips.jpg
+[481] | Snacks     | VALID                        | /images/recipes/snacks/Steamed Corn on the Cob with Lime.jpg
+[482] | Snacks     | VALID                        | /images/recipes/snacks/recipe_482.jpg
+[483] | Snacks     | VALID                        | /images/recipes/snacks/recipe_483.jpg
+[484] | Snacks     | VALID                        | /images/recipes/snacks/recipe_484.png
+[485] | Snacks     | VALID                        | /images/recipes/snacks/recipe_485.jpg
+[486] | Snacks     | VALID                        | /images/recipes/snacks/recipe_486.jpg
+[487] | Snacks     | VALID                        | /images/recipes/snacks/Boiled Egg Chaat with Sev and Onions.jpg
+[488] | Snacks     | VALID                        | /images/recipes/snacks/recipe_488.jpg
+[489] | Snacks     | VALID                        | /images/recipes/snacks/recipe_489.jpg
+[490] | Snacks     | VALID                        | /images/recipes/snacks/recipe_490.jpg
+[491] | Snacks     | VALID                        | /images/recipes/snacks/recipe_491.jpg
+[492] | Snacks     | VALID                        | /images/recipes/snacks/recipe_492.jpg
+[493] | Snacks     | VALID                        | /images/recipes/snacks/recipe_493.jpg
+[494] | Snacks     | VALID                        | /images/recipes/snacks/recipe_494.jpg
+[495] | Snacks     | VALID                        | /images/recipes/snacks/recipe_495.jpeg
+[496] | Snacks     | VALID                        | /images/recipes/snacks/recipe_496.jpg
+[497] | Snacks     | VALID                        | /images/recipes/snacks/recipe_497.webp
+[498] | Snacks     | VALID                        | /images/recipes/snacks/recipe_498.jpg
+[499] | Snacks     | VALID                        | /images/recipes/snacks/recipe_499.jpg
+[500] | Snacks     | VALID                        | /images/recipes/snacks/recipe_500.jpg

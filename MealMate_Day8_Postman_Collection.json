@@ -1,0 +1,120 @@
+{
+  "info": {
+    "_postman_id": "mealmate-day8-collection-2026",
+    "name": "MealMate - Day 8 Smart Recipe Recommendations API",
+    "description": "Collection of endpoints for Day 8 Intelligent Ingredient-Based Recipe Recommendations, missing ingredients management, and grocery list integration.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Authentication",
+      "item": [
+        {
+          "name": "Login Test User",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"day4test@mealmate.app\",\n  \"password\": \"TestPass2026!\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/auth/login",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "auth", "login"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Day 8 Recommendations",
+      "item": [
+        {
+          "name": "1. Search / List Ingredients",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/recommendations/ingredients?search=rice",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "recommendations", "ingredients"],
+              "query": [
+                {
+                  "key": "search",
+                  "value": "rice"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "2. Get Recipe Recommendations by Available Ingredients",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"ingredients\": [\n    { \"id\": 1, \"name\": \"Idli Rice\", \"quantity\": \"1\", \"unit\": \"cup\" },\n    { \"id\": 2, \"name\": \"Whole White Urad Dal\", \"quantity\": \"1/4\", \"unit\": \"cup\" },\n    { \"id\": 3, \"name\": \"Fenugreek Seeds\", \"quantity\": \"1/2\", \"unit\": \"tsp\" },\n    { \"id\": 4, \"name\": \"Rock Salt\", \"quantity\": \"1\", \"unit\": \"tsp\" },\n    { \"id\": 5, \"name\": \"Water\", \"quantity\": \"1.5\", \"unit\": \"cups\" },\n    { \"id\": 6, \"name\": \"Sesame Oil\", \"quantity\": \"1/2\", \"unit\": \"tsp\" }\n  ],\n  \"filters\": {\n    \"category\": \"Breakfast\",\n    \"sort_by\": \"match_percentage\",\n    \"min_match_percentage\": 0\n  }\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/recommendations/by-ingredients",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "recommendations", "by-ingredients"]
+            }
+          }
+        },
+        {
+          "name": "3. Get Recipe Details with All Required Ingredients",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/recommendations/1/details",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "recommendations", "1", "details"]
+            }
+          }
+        },
+        {
+          "name": "4. Add Missing Ingredients to User Grocery List",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"grocery_list_id\": 1,\n  \"missing_ingredients\": [\n    {\n      \"ingredient_name\": \"Mustard Seeds\",\n      \"quantity\": \"1/2\",\n      \"unit\": \"tsp\",\n      \"category\": \"Spices and Seasonings\"\n    },\n    {\n      \"ingredient_name\": \"Curry Leaves\",\n      \"quantity\": \"8\",\n      \"unit\": \"leaves\",\n      \"category\": \"Vegetables\"\n    }\n  ]\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/recommendations/1/add-missing-ingredients",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "recommendations", "1", "add-missing-ingredients"]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000",
+      "type": "string"
+    }
+  ]
+}

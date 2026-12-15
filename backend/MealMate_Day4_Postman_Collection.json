@@ -1,0 +1,159 @@
+{
+  "info": {
+    "_postman_id": "mealmate-day4-collection",
+    "name": "MealMate - Day 4: Personalized Meal Planning System",
+    "description": "Collection of all API endpoints for Day 4: Personalized Meal Planning System, including Daily/Weekly generation, Saving, Retrieval, Alternatives, Meal Replacement, and Deletion.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Auth - Login (Get Cookie)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"day4test@mealmate.app\",\n  \"password\": \"TestPass2026!\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/auth/login",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "auth", "login"]
+        }
+      }
+    },
+    {
+      "name": "1. Generate Daily Meal Plan (Preview)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"date\": \"2026-11-06\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/meal-plans/generate/daily",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "meal-plans", "generate", "daily"]
+        }
+      }
+    },
+    {
+      "name": "2. Generate Weekly Meal Plan (Preview)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"start_date\": \"2026-11-06\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/meal-plans/generate/weekly",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "meal-plans", "generate", "weekly"]
+        }
+      }
+    },
+    {
+      "name": "3. Save Meal Plan",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"plan_type\": \"Daily\",\n  \"plan_name\": \"My High-Protein Plan\",\n  \"start_date\": \"2026-11-06\",\n  \"end_date\": \"2026-11-06\",\n  \"days\": [\n    {\n      \"date\": \"2026-11-06\",\n      \"meals\": {\n        \"Breakfast\": { \"id\": 1 },\n        \"Lunch\": { \"id\": 7 },\n        \"Evening Snacks\": { \"id\": 19 },\n        \"Dinner\": { \"id\": 13 }\n      }\n    }\n  ]\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/meal-plans",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "meal-plans"]
+        }
+      }
+    },
+    {
+      "name": "4. Get Saved Meal Plans",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/meal-plans",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "meal-plans"]
+        }
+      }
+    },
+    {
+      "name": "5. Get Meal Plan by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/meal-plans/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "meal-plans", "1"]
+        }
+      }
+    },
+    {
+      "name": "6. Get Alternatives for Meal Slot",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/meal-plans/alternatives?meal_type=Breakfast&exclude_id=1",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "meal-plans", "alternatives"],
+          "query": [
+            { "key": "meal_type", "value": "Breakfast" },
+            { "key": "exclude_id", "value": "1" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "7. Replace Meal Item in Saved Plan",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"recipe_id\": 2\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/meal-plans/1/items/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "meal-plans", "1", "items", "1"]
+        }
+      }
+    },
+    {
+      "name": "8. Delete Meal Plan",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/meal-plans/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "meal-plans", "1"]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000"
+    }
+  ]
+}
+

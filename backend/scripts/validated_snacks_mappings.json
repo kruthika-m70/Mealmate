@@ -1,0 +1,236 @@
+[
+  {
+    "id": 485,
+    "name": "Deviled Eggs with Paprika and Mustard",
+    "file": "Masala Deviled Eggs.jpg",
+    "reason": "Deviled eggs snack"
+  },
+  {
+    "id": 470,
+    "name": "Sesame Roasted Edamame Pods",
+    "file": "Roasted Edamame Masala.png",
+    "reason": "Roasted edamame snack"
+  },
+  {
+    "id": 475,
+    "name": "Air-Fried Crispy Okra Fries",
+    "file": "baked okra chips.png",
+    "reason": "Baked okra chips/fries"
+  },
+  {
+    "id": 478,
+    "name": "Roasted Pumpkin and Sunflower Seeds",
+    "file": "Roasted Pumpkin Seed Trail Mix.png",
+    "reason": "Roasted seed snack mix"
+  },
+  {
+    "id": 483,
+    "name": "Energy Date Nut Ladoo Bites",
+    "file": "coconut date energy bites.jpg",
+    "reason": "Date and coconut energy bites"
+  },
+  {
+    "id": 496,
+    "name": "Shredded Chicken Lettuce Wrap Bites",
+    "file": "Chicken Cucumber Lettuce Bites.jpg",
+    "reason": "Chicken lettuce wrap bites"
+  },
+  {
+    "id": 497,
+    "name": "Chicken Tikka Bites with Lemon Dip",
+    "file": "Chicken Broccoli Cheese Bites.webp",
+    "reason": "Chicken snack bites"
+  },
+  {
+    "id": 499,
+    "name": "Baked Chicken Meatball Bites",
+    "file": "Chicken Spinach Mini Meatballs.jpg",
+    "reason": "Chicken meatball snack bites"
+  },
+  {
+    "id": 500,
+    "name": "Pan-Seared Salmon Cucumber Bites",
+    "file": "Salmon Cucumber Yogurt Bites.jpg",
+    "reason": "Salmon cucumber snack bites"
+  },
+  {
+    "id": 442,
+    "name": "Baked Paneer Tikka Skewers",
+    "file": "Grilled Paneer Vegetable Skewers with Rice.webp",
+    "reason": "Paneer tikka skewers"
+  },
+  {
+    "id": 446,
+    "name": "Baked Palak Paneer Cutlets",
+    "file": "Baked Paneer Millet Nuggets.jpg",
+    "reason": "Baked paneer cutlets/nuggets"
+  },
+  {
+    "id": 447,
+    "name": "Roasted Chickpea Sundal",
+    "file": "Roasted Chickpea Yogurt Chaat.jpg",
+    "reason": "Roasted chickpea snack"
+  },
+  {
+    "id": 449,
+    "name": "Corn Cheese Whole Wheat Toast",
+    "file": "Masala Cheese Whole Wheat Crackers.jpg",
+    "reason": "Whole wheat cheese crackers/toast"
+  },
+  {
+    "id": 454,
+    "name": "Herbed Hung Curd Dip with Carrot Sticks",
+    "file": "greek yogurt cucumber dip.png",
+    "reason": "Yogurt curd snack dip"
+  },
+  {
+    "id": 455,
+    "name": "Paneer Stuffed Mushroom Caps",
+    "file": "Mini Mushroom Cheese Tartlets.png",
+    "reason": "Mushroom cheese snack tartlets"
+  },
+  {
+    "id": 458,
+    "name": "Spiced Cottage Cheese Bites",
+    "file": "Paneer Sesame Snack Cubes.png",
+    "reason": "Paneer (cottage cheese) snack cubes"
+  },
+  {
+    "id": 462,
+    "name": "Roasted Cashew and Almond Trail Mix",
+    "file": "Apple Almond Oat Snack Bars.jpg.png",
+    "reason": "Almond snack bars/mix"
+  },
+  {
+    "id": 464,
+    "name": "Baked Cheese and Herb Crisps",
+    "file": "Broccoli-Cheese-Balls-3.jpg",
+    "reason": "Cheese snack balls/crisps"
+  },
+  {
+    "id": 476,
+    "name": "Baked Kale and Sesame Chips",
+    "file": "lentil crackers.png",
+    "reason": "Baked savory crackers/chips"
+  },
+  {
+    "id": 486,
+    "name": "Baked Egg and Spinach Muffin Cups",
+    "file": "Egg White Spinach Snack Rolls.jpg",
+    "reason": "Egg and spinach snack"
+  },
+  {
+    "id": 488,
+    "name": "Spiced Egg Cutlets with Green Chutney",
+    "file": "Sweet Potato Egg Snack Cups.jpg",
+    "reason": "Egg snack cups/cutlets"
+  },
+  {
+    "id": 489,
+    "name": "Hard-Boiled Egg Salad Lettuce Cups",
+    "file": "Egg Avocado Cucumber Bites.jpg",
+    "reason": "Egg cucumber snack bites"
+  },
+  {
+    "id": 492,
+    "name": "Mini Masala Omelette Bites",
+    "file": "Mini Vegetable Egg Frittatas.jpg",
+    "reason": "Mini egg frittata/omelette bites"
+  },
+  {
+    "id": 493,
+    "name": "Baked Lemon Herb Chicken Skewers",
+    "file": "Chicken Quinoa Energy Bites.jpg",
+    "reason": "Chicken protein snack bites"
+  },
+  {
+    "id": 494,
+    "name": "Crispy Baked Chicken Tenders",
+    "file": "Baked Chicken Oat Nuggets.jpg",
+    "reason": "Chicken oat nuggets/tenders"
+  },
+  {
+    "id": 495,
+    "name": "Spiced Fish Cutlets with Mint Chutney",
+    "file": "Fish Spinach Mini Patties.jpeg",
+    "reason": "Fish mini snack patties/cutlets"
+  },
+  {
+    "id": 498,
+    "name": "Garlic Pepper Prawn Skewers",
+    "file": "Prawn Avocado Lettuce Cups.jpg",
+    "reason": "Prawn snack cups"
+  },
+  {
+    "id": 444,
+    "name": "Paneer and Corn Stuffed Bell Peppers",
+    "file": "Baked Corn Paneer Fritters.jpg",
+    "reason": "Corn paneer snack fritters"
+  },
+  {
+    "id": 452,
+    "name": "Oats and Paneer Patties",
+    "file": "Carrot Paneer Sesame Balls.jpg",
+    "reason": "Paneer snack balls/patties"
+  },
+  {
+    "id": 460,
+    "name": "Grilled Zucchini Paneer Roll-Ups",
+    "file": "Vegetable Ricotta Pinwheels.jpg",
+    "reason": "Vegetable ricotta/paneer snack pinwheels"
+  },
+  {
+    "id": 461,
+    "name": "Baked Samosa with Potato Mint Filling",
+    "file": "Baked Sweet Potato Hummus Bites.jpg",
+    "reason": "Sweet potato snack bites"
+  },
+  {
+    "id": 482,
+    "name": "Roasted Black Bean Salsa Cups",
+    "file": "Spiced Chickpea Lettuce Cups.jpg",
+    "reason": "Spiced legume snack lettuce cups"
+  },
+  {
+    "id": 484,
+    "name": "Raw Banana Chips Baked with Turmeric",
+    "file": "Baked Tofu Sesame Bites.png",
+    "reason": "Baked crispy sesame snack bites"
+  },
+  {
+    "id": 490,
+    "name": "Egg and Herb Toast Fingers",
+    "file": "Mini Egg Vegetable Muffins.jpg",
+    "reason": "Mini egg snack muffins"
+  },
+  {
+    "id": 491,
+    "name": "Egg Pepper Fry Skewers",
+    "file": "Baked Eggplant Egg Bites.jpg",
+    "reason": "Egg snack bites"
+  },
+  {
+    "id": 229,
+    "name": "Paneer Cucumber Bites",
+    "file": "Mushroom Cottage Cheese Toast Bites.jpg",
+    "reason": "Cottage cheese snack bites"
+  },
+  {
+    "id": 245,
+    "name": "Cottage Cheese Pineapple Bowl",
+    "file": "Yogurt Berry Chia Cups.jpg",
+    "reason": "Yogurt and fruit snack cups"
+  },
+  {
+    "id": 254,
+    "name": "Banana Oat Energy Bites",
+    "file": "Apple Yogurt Cinnamon Parfait.jpg",
+    "reason": "Fruit and yogurt snack parfait"
+  },
+  {
+    "id": 445,
+    "name": "Dahi Ke Kebab with Mint Chutney",
+    "file": "Chicken Chickpea Snack Salad.jpg",
+    "reason": "Snack salad plate"
+  }
+]

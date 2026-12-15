@@ -1,0 +1,898 @@
+[
+  {
+    "id": 7,
+    "name": "Vegetable Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Vegetable Rice.jpeg",
+    "description": "Fragrant basmati rice gently cooked with fresh green beans, peas, diced carrots, and mild aromatic spices."
+  },
+  {
+    "id": 8,
+    "name": "Dal Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Dal Rice.jpeg",
+    "description": "Traditional comforting yellow toor dal tempered with cumin, garlic, and ghee, served over steamed rice."
+  },
+  {
+    "id": 9,
+    "name": "Vegetable Pulao",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Vegetable Pulao.jpeg",
+    "description": "Spiced aromatic basmati rice tossed with whole spices, paneer cubes, green peas, and fresh mint."
+  },
+  {
+    "id": 10,
+    "name": "Chapati with Dal",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/chappathi-dal.jpg",
+    "description": "Handmade whole wheat soft chapatis paired with wholesome nutrient-dense yellow moong dal tadka."
+  },
+  {
+    "id": 11,
+    "name": "Healthy Vegetable Khichdi",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Healthy Vegetable Khichdi.jpeg",
+    "description": "A comforting, gut-friendly one-pot meal made of rice, yellow lentils, spinach, and warming spices."
+  },
+  {
+    "id": 12,
+    "name": "Grilled Chicken Rice Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Grilled Chicken Rice Bowl.jpeg",
+    "description": "Lean chicken breast marinated in herbs and yogurt, grilled and served with brown rice and steamed broccoli."
+  },
+  {
+    "id": 85,
+    "name": "Vegetable Millet Pulao",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Vegetable Millet Pulao.jpeg",
+    "description": "A wholesome one-pot meal prepared with foxtail millet and mixed vegetables."
+  },
+  {
+    "id": 86,
+    "name": "Chickpea Vegetable Salad Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Chickpea Vegetable Salad Bowl.jpeg",
+    "description": "A protein-rich lunch bowl combining boiled chickpeas with fresh vegetables and lemon dressing."
+  },
+  {
+    "id": 87,
+    "name": "Palak Paneer with Brown Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Palak Paneer with Brown Rice.jpeg",
+    "description": "A balanced Indian lunch featuring paneer cooked in spinach gravy with brown rice."
+  },
+  {
+    "id": 88,
+    "name": "Moong Dal Vegetable Khichdi",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/moong-dal-vegetable-khichdi.jpg",
+    "description": "A comforting one-pot meal made with yellow moong dal, rice and vegetables."
+  },
+  {
+    "id": 89,
+    "name": "Vegetable Sambar with Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Vegetable Sambar with Rice.jpeg",
+    "description": "A traditional South Indian meal with toor dal, mixed vegetables and steamed rice."
+  },
+  {
+    "id": 90,
+    "name": "Grilled Tofu Vegetable Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Grilled Tofu Vegetable Bowl.jpeg",
+    "description": "A plant-based protein meal with grilled tofu, vegetables and brown rice."
+  },
+  {
+    "id": 91,
+    "name": "Chicken Vegetable Brown Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Chicken Vegetable Brown Rice.jpeg",
+    "description": "A filling lunch with cooked chicken, brown rice and sauteed vegetables."
+  },
+  {
+    "id": 92,
+    "name": "Rajma Brown Rice Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Rajma Brown Rice Bowl.jpeg",
+    "description": "A North Indian-inspired lunch combining kidney bean curry with brown rice."
+  },
+  {
+    "id": 93,
+    "name": "Vegetable Whole Wheat Wrap",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Vegetable Whole Wheat Wrap.jpeg",
+    "description": "A convenient lunch wrap filled with sauteed vegetables and a lightly seasoned chickpea filling."
+  },
+  {
+    "id": 94,
+    "name": "Egg Vegetable Rice Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Egg Vegetable Rice Bowl.jpeg",
+    "description": "A simple lunch bowl made with brown rice, scrambled eggs and mixed vegetables."
+  },
+  {
+    "id": 95,
+    "name": "Lemon Vegetable Quinoa Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Lemon Vegetable Quinoa Bowl.jpeg",
+    "description": "A refreshing quinoa bowl with mixed vegetables and lemon dressing."
+  },
+  {
+    "id": 96,
+    "name": "Spinach Chickpea Rice Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Spinach Chickpea Rice Bowl.jpeg",
+    "description": "A filling rice bowl with chickpeas and iron-rich spinach."
+  },
+  {
+    "id": 97,
+    "name": "Ragi Vegetable Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Ragi Vegetable Bowl.jpeg",
+    "description": "A wholesome finger millet bowl served with lightly cooked vegetables."
+  },
+  {
+    "id": 98,
+    "name": "Brown Rice Black Bean Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Brown Rice Black Bean Bowl.jpeg",
+    "description": "A protein-rich combination of brown rice, black beans and fresh vegetables."
+  },
+  {
+    "id": 99,
+    "name": "Vegetable Couscous Lunch Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Vegetable Couscous Lunch Bowl.jpeg",
+    "description": "A quick couscous meal with colorful vegetables and herbs."
+  },
+  {
+    "id": 100,
+    "name": "Tofu Vegetable Brown Rice Stir Fry",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Tofu Vegetable Brown Rice Stir Fry.jpeg",
+    "description": "A balanced plant-based lunch with tofu, brown rice and stir-fried vegetables."
+  },
+  {
+    "id": 101,
+    "name": "Sweet Potato Lentil Lunch Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Sweet Potato Lentil Lunch Bowl.jpeg",
+    "description": "A hearty bowl of roasted sweet potato, lentils and fresh greens."
+  },
+  {
+    "id": 102,
+    "name": "Methi Peas Millet Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Methi Peas Millet Rice.jpeg",
+    "description": "A fragrant millet and green peas lunch with fresh fenugreek leaves."
+  },
+  {
+    "id": 103,
+    "name": "Tomato Basil Chickpea Pasta",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Tomato Basil Chickpea Pasta.jpeg",
+    "description": "Whole wheat pasta tossed with chickpeas and a homemade tomato basil sauce."
+  },
+  {
+    "id": 104,
+    "name": "Vegetable Barley Chickpea Pilaf",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Vegetable Barley Chickpea Pilaf.jpeg",
+    "description": "A fiber-rich barley pilaf with chickpeas and mixed vegetables."
+  },
+  {
+    "id": 105,
+    "name": "Paneer Peas Quinoa Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Paneer Peas Quinoa Bowl.jpeg",
+    "description": "A vegetarian quinoa bowl with paneer, green peas and mild spices."
+  },
+  {
+    "id": 106,
+    "name": "Pumpkin Lentil Coconut Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Pumpkin Lentil Coconut Rice.jpeg",
+    "description": "A comforting rice meal with pumpkin, lentils and a light coconut flavor."
+  },
+  {
+    "id": 107,
+    "name": "Green Gram Vegetable Salad Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Green Gram Vegetable Salad Rice.jpeg",
+    "description": "A light rice meal topped with cooked green gram and crunchy vegetables."
+  },
+  {
+    "id": 108,
+    "name": "Vegetable Hummus Whole Wheat Wrap",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Vegetable Hummus Whole Wheat Wrap.jpeg",
+    "description": "A whole wheat wrap filled with hummus and fresh crunchy vegetables."
+  },
+  {
+    "id": 109,
+    "name": "Carrot Beetroot Millet Pilaf",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Carrot Beetroot Millet Pilaf.jpeg",
+    "description": "A colorful millet pilaf with beetroot, carrot and warming spices."
+  },
+  {
+    "id": 110,
+    "name": "Mushroom Peas Brown Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/. Mushroom Peas Brown Rice.jpeg",
+    "description": "A savory brown rice dish with mushrooms, peas and mild herbs."
+  },
+  {
+    "id": 111,
+    "name": "Lemon Coriander Vegetable Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Lemon Coriander Vegetable Rice.jpeg",
+    "description": "A light rice dish flavored with lemon, coriander and mixed vegetables."
+  },
+  {
+    "id": 112,
+    "name": "Cauliflower Chickpea Curry with Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/cauliflower-chickpea-curry-rice.jpg",
+    "description": "A mild cauliflower and chickpea curry served with steamed rice."
+  },
+  {
+    "id": 113,
+    "name": "Cabbage Moong Dal Rice Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Cabbage Moong Dal Rice Bowl.jpeg",
+    "description": "A simple balanced meal of moong dal, cabbage and rice."
+  },
+  {
+    "id": 114,
+    "name": "Grilled Chicken Millet Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Grilled Chicken Millet Bowl.jpeg",
+    "description": "A high-protein lunch bowl with grilled chicken, millet and vegetables."
+  },
+  {
+    "id": 115,
+    "name": "Egg Spinach Quinoa Lunch Plate",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Egg Spinach Quinoa Lunch Plate.jpeg",
+    "description": "A nutritious quinoa plate with cooked egg and sautéed spinach."
+  },
+  {
+    "id": 116,
+    "name": "Fish Vegetable Brown Rice Plate",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Fish Vegetable Brown Rice Plate.jpeg",
+    "description": "A balanced non-vegetarian lunch with steamed fish, brown rice and vegetables."
+  },
+  {
+    "id": 117,
+    "name": "Rajma Quinoa Lunch Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Rajma Quinoa Lunch Bowl.jpeg",
+    "description": "A protein-rich bowl of kidney beans, quinoa and fresh vegetables."
+  },
+  {
+    "id": 118,
+    "name": "Vegetable Soya Chunk Pulao",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Vegetable Soya Chunk Pulao.jpeg",
+    "description": "A filling rice pulao with protein-rich soya chunks and vegetables."
+  },
+  {
+    "id": 119,
+    "name": "Broccoli Lentil Whole Wheat Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Broccoli Lentil Whole Wheat Bowl.jpeg",
+    "description": "A wholesome lunch combining lentils, broccoli and whole wheat grains."
+  },
+  {
+    "id": 120,
+    "name": "Avocado Chickpea Whole Wheat Sandwich",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Avocado Chickpea Whole Wheat Sandwich.jpeg",
+    "description": "A filling sandwich with mashed avocado, chickpeas and fresh vegetables."
+  },
+  {
+    "id": 121,
+    "name": "Vegetable Lentil Millet Khichdi",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Vegetable Lentil Millet Khichdi.jpeg",
+    "description": "A one-pot meal made with millet, lentils and mixed vegetables."
+  },
+  {
+    "id": 122,
+    "name": "Paneer Stuffed Bell Pepper Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Paneer Stuffed Bell Pepper Rice.jpeg",
+    "description": "Bell peppers stuffed with paneer and vegetables, served with rice."
+  },
+  {
+    "id": 123,
+    "name": "Sweet Corn Spinach Whole Wheat Pasta",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Sweet Corn Spinach Whole Wheat Pasta.jpeg",
+    "description": "Whole wheat pasta with sweet corn, spinach and a light garlic sauce."
+  },
+  {
+    "id": 124,
+    "name": "Lemon Herb Tofu Millet Salad",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Lemon Herb Tofu Millet Salad.jpeg",
+    "description": "A fresh millet salad with pan-seared tofu and lemon herb dressing."
+  },
+  {
+    "id": 125,
+    "name": "Chicken Chickpea Brown Rice Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Chicken Chickpea Brown Rice Bowl.jpeg",
+    "description": "A protein-packed lunch bowl with chicken, chickpeas and brown rice."
+  },
+  {
+    "id": 126,
+    "name": "Egg Vegetable Millet Pilaf",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Egg Vegetable Millet Pilaf.jpeg",
+    "description": "A wholesome millet pilaf topped with cooked egg and vegetables."
+  },
+  {
+    "id": 127,
+    "name": "Fish Chickpea Vegetable Curry with Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Fish Chickpea Vegetable Curry with Rice.jpeg",
+    "description": "A mild fish curry with chickpeas and vegetables served with rice."
+  },
+  {
+    "id": 128,
+    "name": "Vegetable Peanut Brown Rice Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Vegetable Peanut Brown Rice Bowl.jpeg",
+    "description": "A crunchy vegetable and brown rice bowl with a peanut dressing."
+  },
+  {
+    "id": 129,
+    "name": "Bottle Gourd Chana Dal Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Bottle Gourd Chana Dal Rice.jpeg",
+    "description": "A home-style bottle gourd and chana dal curry served with steamed rice."
+  },
+  {
+    "id": 130,
+    "name": "Vegetable Amaranth Rice Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Vegetable Amaranth Rice Bowl.jpeg",
+    "description": "A simple rice bowl with amaranth leaves and mixed vegetables."
+  },
+  {
+    "id": 131,
+    "name": "Chicken Vegetable Whole Wheat Pasta",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Chicken Vegetable Whole Wheat Pasta.jpeg",
+    "description": "A balanced pasta lunch with chicken breast and colorful vegetables."
+  },
+  {
+    "id": 132,
+    "name": "Eggplant Lentil Brown Rice Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Eggplant Lentil Brown Rice Bowl.jpeg",
+    "description": "A fiber-rich lunch with soft eggplant, lentils and brown rice."
+  },
+  {
+    "id": 133,
+    "name": "Paneer Vegetable Barley Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Paneer Vegetable Barley Bowl.jpeg",
+    "description": "A vegetarian grain bowl with paneer and cooked vegetables."
+  },
+  {
+    "id": 134,
+    "name": "Prawn Vegetable Rice Stir Fry",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Prawn Vegetable Rice Stir Fry.jpeg",
+    "description": "A quick seafood lunch with prawns, rice and crunchy vegetables."
+  },
+  {
+    "id": 135,
+    "name": "Moong Sprout Vegetable Whole Wheat Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Moong Sprout Vegetable Whole Wheat Bowl.jpeg",
+    "description": "A hearty whole wheat bowl with cooked moong sprouts and vegetables."
+  },
+  {
+    "id": 136,
+    "name": "Chicken Vegetable Millet Khichdi",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Chicken Vegetable Millet Khichdi.jpeg",
+    "description": "A one-pot lunch combining millet, chicken and vegetables."
+  },
+  {
+    "id": 137,
+    "name": "Vegetable Oats Chickpea Patties with Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Vegetable Oats Chickpea Patties with Rice.jpeg",
+    "description": "Oats and chickpea patties served with rice and a fresh vegetable side."
+  },
+  {
+    "id": 138,
+    "name": "Vegetable Tofu Rice Noodle Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Vegetable Tofu Rice Noodle Bowl.jpeg",
+    "description": "A light rice noodle bowl with tofu and stir-fried vegetables."
+  },
+  {
+    "id": 139,
+    "name": "Turkey Vegetable Brown Rice Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Turkey Vegetable Brown Rice Bowl.jpeg",
+    "description": "A lean poultry lunch bowl with brown rice and sautéed vegetables."
+  },
+  {
+    "id": 140,
+    "name": "Paneer Spinach Whole Wheat Couscous Plate",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Paneer Spinach Whole Wheat Couscous Plate.jpeg",
+    "description": "A vegetarian plate with paneer, spinach and a small portion of couscous."
+  },
+  {
+    "id": 141,
+    "name": "Vegetable Rajma Millet Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Vegetable Rajma Millet Bowl.jpeg",
+    "description": "A nutritious millet bowl served with kidney bean curry and vegetables."
+  },
+  {
+    "id": 142,
+    "name": "Vegetable Paneer Brown Rice Salad",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Vegetable Paneer Brown Rice Salad.jpeg",
+    "description": "A balanced vegetarian rice salad with paneer and fresh vegetables."
+  },
+  {
+    "id": 143,
+    "name": "Chicken Spinach Quinoa Salad",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Chicken Spinach Quinoa Salad.jpeg",
+    "description": "A protein-rich quinoa salad with cooked chicken and fresh spinach."
+  },
+  {
+    "id": 144,
+    "name": "Egg Vegetable Brown Rice Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Egg Vegetable Brown Rice Bowl.jpeg",
+    "description": "A simple egg-based lunch with brown rice and sautéed vegetables."
+  },
+  {
+    "id": 145,
+    "name": "Fish Vegetable Quinoa Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Fish Vegetable Quinoa Bowl.jpeg",
+    "description": "A light seafood lunch featuring quinoa, steamed fish and vegetables."
+  },
+  {
+    "id": 146,
+    "name": "Vegetable Chickpea Millet Stuffed Tomatoes",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Vegetable Chickpea Millet Stuffed Tomatoes.jpeg",
+    "description": "Baked tomatoes filled with millet, chickpeas and chopped vegetables."
+  },
+  {
+    "id": 147,
+    "name": "Vegetable Lentil Rice Paper Rolls",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Vegetable Lentil Rice Paper Rolls.jpeg",
+    "description": "Fresh rice paper rolls filled with vegetables and cooked lentils."
+  },
+  {
+    "id": 324,
+    "name": "Paneer Tikka Masala Rice Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Paneer Tikka Masala Rice Bowl.jpg",
+    "description": "Charred paneer cubes in a spiced tomato-cashew gravy served over a bed of aromatic steamed brown basmati rice."
+  },
+  {
+    "id": 325,
+    "name": "Palak Corn Brown Rice Pulao",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Palak Corn Brown Rice Pulao.jpg",
+    "description": "Fragrant brown rice tossed with vibrant spinach puree, sweet golden corn kernels, and warming whole spices."
+  },
+  {
+    "id": 326,
+    "name": "Methi Matar Malai with Phulka",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Methi Matar Malai with Phulka.jpg",
+    "description": "Mildly spiced creamy green pea and fresh fenugreek curry paired with soft whole-wheat phulkas."
+  },
+  {
+    "id": 327,
+    "name": "Punjabi Kadhi Pakora with Steamed Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Punjabi Kadhi Pakora with Steamed Rice.jpg",
+    "description": "Golden besan onion fritters submerged in a tangy, slow-simmered yogurt curry tempered with mustard and fenugreek seeds, served with rice."
+  },
+  {
+    "id": 328,
+    "name": "Dal Makhani with Jeera Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Dal Makhani with Jeera Rice.jpg",
+    "description": "Slow-cooked black lentils and kidney beans in a delicately spiced tomato gravy served with cumin-scented basmati rice."
+  },
+  {
+    "id": 329,
+    "name": "Kashmiri Dum Aloo with Roti",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Kashmiri Dum Aloo with Roti.jpg",
+    "description": "Baby potatoes slow-cooked in a fragrant Kashmiri red chili, fennel, and dry ginger yogurt gravy."
+  },
+  {
+    "id": 330,
+    "name": "Bhindi Do Pyaza with Multigrain Roti",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Bhindi Do Pyaza with Multigrain Roti.jpg",
+    "description": "Crisp okra tossed with double the onions, amchur powder, and whole spices paired with fiber-rich multigrain rotis."
+  },
+  {
+    "id": 331,
+    "name": "Aloo Gobi Matar with Whole Wheat Roti",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Aloo Gobi Matar with Whole Wheat Roti.jpg",
+    "description": "Classic homestyle dry curry of cauliflower florets, potato cubes, and tender peas tempered with cumin and ginger."
+  },
+  {
+    "id": 332,
+    "name": "Baingan Bharta with Bajra Roti",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Baingan Bharta with Bajra Roti.jpg",
+    "description": "Smoky fire-roasted mashed eggplant sautéed with onions, garlic, tomatoes, and paired with rustic pearl millet rotis."
+  },
+  {
+    "id": 333,
+    "name": "Lauki Chana Dal with Steamed Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Lauki Chana Dal with Steamed Rice.jpg",
+    "description": "Nutritious yellow split bengal gram and bottle gourd stew cooked with ginger, cumin, and mild tempering."
+  },
+  {
+    "id": 334,
+    "name": "Vegetable Kolhapuri with Chapati",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Vegetable Kolhapuri with Chapati.jpg",
+    "description": "Spicy, aromatic mixed vegetable curry prepared with freshly roasted desiccated coconut and Kolhapuri masala."
+  },
+  {
+    "id": 335,
+    "name": "Kadhai Paneer with Tandoori Roti",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Kadhai Paneer with Tandoori Roti.jpg",
+    "description": "Cubes of cottage cheese tossed with bell peppers, onions, and freshly pounded coriander-fennel kadhai spices."
+  },
+  {
+    "id": 336,
+    "name": "Rajma Masala Bowl with Cucumber Salad",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Rajma Masala Bowl with Cucumber Salad.jpg",
+    "description": "Classic slow-simmered Punjabi red kidney beans in thick onion-tomato gravy served with brown rice and sliced cucumber."
+  },
+  {
+    "id": 337,
+    "name": "Gujarati Kadhi with Khichdi",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Gujarati Kadhi with Khichdi.jpg",
+    "description": "Sweet and tangy spiced buttermilk curry tempered with cinnamon, cloves, and mustard, paired with moong dal khichdi."
+  },
+  {
+    "id": 338,
+    "name": "Rajasthani Gatta Curry with Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Rajasthani Gatta Curry with Rice.jpg",
+    "description": "Tender steamed gram flour dumplings simmered in a spiced yogurt-based gravy served with aromatic steamed rice."
+  },
+  {
+    "id": 339,
+    "name": "Sarson Ka Saag with Makki Roti",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Sarson Ka Saag with Makki Roti.jpg",
+    "description": "Hearty rustic winter green stew of mustard and spinach leaves tempered with garlic, served with maize flatbread."
+  },
+  {
+    "id": 340,
+    "name": "Sindhi Sai Bhaji with Steamed Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Sindhi Sai Bhaji with Steamed Rice.jpg",
+    "description": "Traditional Sindhi stew of spinach, fenugreek, split bengal gram, dill leaves, and garden vegetables served with rice."
+  },
+  {
+    "id": 341,
+    "name": "Chana Saag Curry with Brown Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Chana Saag Curry with Brown Rice.jpg",
+    "description": "Tender chickpeas simmered in a spiced garlic-spinach gravy served over nutrient-dense brown basmati rice."
+  },
+  {
+    "id": 342,
+    "name": "Vegetable Biryani with Mint Raita",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Vegetable Biryani with Mint Raita.jpg",
+    "description": "Layered long-grain basmati rice and garden vegetables infused with saffron, mint, and shahi spices served with curd raita."
+  },
+  {
+    "id": 343,
+    "name": "Mor Kuzhambu with Red Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Mor Kuzhambu with Red Rice.jpg",
+    "description": "South Indian spiced coconut-yogurt stew featuring ash gourd, tempered with mustard seeds and paired with red rice."
+  },
+  {
+    "id": 344,
+    "name": "Avial with Brown Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Avial with Brown Rice.jpg",
+    "description": "Medley of native vegetables gently simmered with coarse coconut-cumin paste and finished with coconut oil and red rice."
+  },
+  {
+    "id": 345,
+    "name": "Kootu Curry with Steamed Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Kootu Curry with Steamed Rice.jpg",
+    "description": "Thick, hearty Kerala feast dish made of yam, raw banana, black chickpeas, and roasted golden coconut flakes."
+  },
+  {
+    "id": 346,
+    "name": "Paneer Bhurji Wrap with Salad",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Paneer Bhurji Wrap with Salad.jpg",
+    "description": "Spiced scrambled paneer with sautéed peppers and onions rolled into whole-wheat wraps with fresh crunchy salad."
+  },
+  {
+    "id": 347,
+    "name": "Vegetable Jalfrezi with Quinoa",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Vegetable Jalfrezi with Quinoa.jpg",
+    "description": "Stir-fried crisp garden vegetables in a tangy tomato-vinegar sauce served over protein-packed fluffy quinoa."
+  },
+  {
+    "id": 348,
+    "name": "Beetroot Paneer Curry with Roti",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Beetroot Paneer Curry with Roti.jpg",
+    "description": "Vibrant ruby-red spiced gravy made of puréed beetroot and aromatic spices with soft paneer cubes and warm rotis."
+  },
+  {
+    "id": 349,
+    "name": "Spiced Chickpea Quinoa Salad Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Spiced Chickpea Quinoa Salad Bowl.jpg",
+    "description": "Warm roasted chickpeas tossed with fluffy quinoa, cucumber, cherry tomatoes, and zesty lemon-tahini dressing."
+  },
+  {
+    "id": 350,
+    "name": "Tofu Broccoli Brown Rice Stir-Fry",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Tofu Broccoli Brown Rice Stir-Fry.jpg",
+    "description": "Firm tofu and fresh broccoli florets flash-cooked in a ginger-garlic tamari sauce over steamed brown rice."
+  },
+  {
+    "id": 351,
+    "name": "Yellow Pumpkin Sambar with Red Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Yellow Pumpkin Sambar with Red Rice.jpg",
+    "description": "Tangy South Indian lentil and sweet yellow pumpkin stew simmered with freshly ground sambar spices and red rice."
+  },
+  {
+    "id": 352,
+    "name": "Black Bean Burrito Bowl with Guacamole",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Black Bean Burrito Bowl with Guacamole.jpg",
+    "description": "Hearty black beans seasoned with cumin, accompanied by cilantro-lime brown rice, corn salsa, and fresh avocado guacamole."
+  },
+  {
+    "id": 353,
+    "name": "Thai Green Vegetable Curry with Jasmine Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Thai Green Vegetable Curry with Jasmine Rice.jpg",
+    "description": "Fragrant coconut milk curry packed with eggplant, zucchini, bell peppers, and fresh Thai basil over steamed jasmine rice."
+  },
+  {
+    "id": 354,
+    "name": "Lemon Coriander Quinoa Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Lemon Coriander Quinoa Bowl.jpg",
+    "description": "Zesty quinoa infused with fresh lemon juice, roasted cumin, steamed green peas, and abundant fresh coriander leaves."
+  },
+  {
+    "id": 355,
+    "name": "Vegetable Dalia Pulao",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Vegetable Dalia Pulao.jpg",
+    "description": "Wholesome broken wheat pulao sautéed with mixed vegetables, cumin, and mild whole spices."
+  },
+  {
+    "id": 356,
+    "name": "Red Kidney Bean Lentil Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Red Kidney Bean Lentil Bowl.jpg",
+    "description": "Hearty plant-based protein bowl combining tender red kidney beans, brown lentils, and steamed brown rice with herbs."
+  },
+  {
+    "id": 357,
+    "name": "Lentil Vegetable Shepherd's Pie",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Lentil Vegetable Shepherd's Pie.jpg",
+    "description": "Savory simmered green lentils and garden vegetables baked beneath a fluffy mashed potato crust."
+  },
+  {
+    "id": 358,
+    "name": "Sweet Potato Black Bean Skillet",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Sweet Potato Black Bean Skillet.jpg",
+    "description": "Diced sweet potatoes roasted with hearty black beans, bell peppers, corn, and smoky chili powder."
+  },
+  {
+    "id": 359,
+    "name": "Chickpea Spinach Coconut Curry",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Chickpea Spinach Coconut Curry.jpg",
+    "description": "Rich and velvety coconut curry loaded with protein-dense chickpeas, wilted spinach, and warm ginger."
+  },
+  {
+    "id": 360,
+    "name": "Soya Chunk Peas Curry with Brown Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Soya Chunk Peas Curry with Brown Rice.jpg",
+    "description": "High-protein textured soya chunks and green peas in a robust onion-tomato sauce paired with brown rice."
+  },
+  {
+    "id": 361,
+    "name": "Roasted Cauliflower Tahini Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Roasted Cauliflower Tahini Bowl.jpg",
+    "description": "Turmeric-spiced roasted cauliflower florets, crunchy chickpeas, cucumber, and creamy sesame tahini over quinoa."
+  },
+  {
+    "id": 362,
+    "name": "Mediterranean Falafel Grain Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Mediterranean Falafel Grain Bowl.jpg",
+    "description": "Crispy pan-seared herb falafel patties served over farro, mixed greens, cherry tomatoes, and tahini sauce."
+  },
+  {
+    "id": 363,
+    "name": "Zucchini Mushroom Whole Wheat Pasta",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Zucchini Mushroom Whole Wheat Pasta.jpg",
+    "description": "Whole wheat penne tossed with sautéed zucchini ribbons, earthy mushrooms, garlic, and fresh basil."
+  },
+  {
+    "id": 364,
+    "name": "Egg Curry with Steamed Basmati Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Egg Curry with Steamed Basmati Rice.jpg",
+    "description": "Boiled eggs pan-seared until golden and simmered in a homestyle onion-tomato gravy with steamed basmati rice."
+  },
+  {
+    "id": 365,
+    "name": "Egg Pepper Fry with Paratha",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Egg Pepper Fry with Paratha.jpg",
+    "description": "Sliced boiled eggs tossed in a spicy, peppery South Indian masala with caramelized onions and whole wheat paratha."
+  },
+  {
+    "id": 366,
+    "name": "Boiled Egg Biryani with Onion Raita",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Boiled Egg Biryani with Onion Raita.jpg",
+    "description": "Fragrant saffron basmati rice layered with spiced boiled eggs, mint, caramelized onions, and cooling raita."
+  },
+  {
+    "id": 367,
+    "name": "Egg Spinach Fried Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Egg Spinach Fried Rice.jpg",
+    "description": "Fluffy brown rice stir-fried with scrambled eggs, fresh tender spinach, scallions, and light soy sauce."
+  },
+  {
+    "id": 368,
+    "name": "Scrambled Egg Quinoa Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Scrambled Egg Quinoa Bowl.jpg",
+    "description": "Soft-set scrambled eggs served over seasoned warm quinoa, avocado slices, and roasted cherry tomatoes."
+  },
+  {
+    "id": 369,
+    "name": "Chettinad Egg Masala with Chapati",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Chettinad Egg Masala with Chapati.jpg",
+    "description": "Hard-boiled eggs cooked in a fiery, aromatic Chettinad spice masala with roasted coconut and whole wheat chapatis."
+  },
+  {
+    "id": 370,
+    "name": "Spanish Potato Egg Frittata",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Spanish Potato Egg Frittata.jpg",
+    "description": "Thick and tender oven-baked egg frittata with thinly sliced caramelized potatoes and sweet onions."
+  },
+  {
+    "id": 371,
+    "name": "Chicken Keema Matar with Phulka",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Chicken Keema Matar with Phulka.jpg",
+    "description": "Lean minced chicken breast cooked with sweet green peas, ginger, garlic, and aromatic spices with warm phulkas."
+  },
+  {
+    "id": 372,
+    "name": "Grilled Chicken Salad Bowl",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Grilled Chicken Salad Bowl.jpg",
+    "description": "Herb-marinated chicken breast slices served over mixed salad greens, cucumber, cherry tomatoes, and lemon-herb dressing."
+  },
+  {
+    "id": 373,
+    "name": "Lemon Herb Grilled Chicken with Brown Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Lemon Herb Grilled Chicken with Brown Rice.jpg",
+    "description": "Tender grilled chicken breast infused with rosemary, garlic, and lemon served over seasoned brown rice and broccoli."
+  },
+  {
+    "id": 374,
+    "name": "Chicken Tikka Rice Bowl with Mint Yogurt",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Chicken Tikka Rice Bowl with Mint Yogurt.jpg",
+    "description": "Smoky oven-grilled spiced chicken tikka pieces served over turmeric basmati rice with cucumber-mint yogurt sauce."
+  },
+  {
+    "id": 375,
+    "name": "Fish Curry with Brown Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Fish Curry with Brown Rice.jpg",
+    "description": "Fresh fish fillets simmered in a tangy tamarind, tomato, and fenugreek South Indian gravy served with brown rice."
+  },
+  {
+    "id": 376,
+    "name": "Bengali Macher Jhol with Steamed Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Bengali Macher Jhol with Steamed Rice.jpg",
+    "description": "Light, soothing Bengali fish curry prepared with cumin, ginger, potato batons, and delicate green chilies with rice."
+  },
+  {
+    "id": 377,
+    "name": "Malabar Fish Curry with Red Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Malabar Fish Curry with Red Rice.jpg",
+    "description": "Coastal Kerala style fish curry cooked in coconut milk with dried kokum (kudampuli), green chilies, and red rice."
+  },
+  {
+    "id": 378,
+    "name": "Chicken Korma with Whole Wheat Naan",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Chicken Korma with Whole Wheat Naan.jpg",
+    "description": "Tender chicken pieces braised in a luxurious yogurt, cashew, and saffron-cardamom sauce with whole wheat naan."
+  },
+  {
+    "id": 379,
+    "name": "Chicken Stir-Fry with Broccoli and Bell Peppers",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Chicken Stir-Fry with Broccoli and Bell Peppers.jpg",
+    "description": "Quick wok-tossed chicken breast slices, broccoli florets, and bell peppers in a savory ginger-garlic sauce with brown rice."
+  },
+  {
+    "id": 380,
+    "name": "Tawa Fish Fry with Cucumber Koshimbir",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Tawa Fish Fry with Cucumber Koshimbir.jpg",
+    "description": "Spiced pan-grilled fish fillet served with a refreshing Maharashtrian cucumber, peanut, and lemon koshimbir."
+  },
+  {
+    "id": 381,
+    "name": "Chicken Pepper Sukka with Chapati",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Chicken Pepper Sukka with Chapati.jpg",
+    "description": "Dry-roasted Mangalorean chicken preparation loaded with freshly pounded black pepper, curry leaves, and warm chapatis."
+  },
+  {
+    "id": 382,
+    "name": "Prawn Moilee with Steamed Rice",
+    "category": "Lunch",
+    "image_url": "/images/recipes/lunch/Prawn Moilee with Steamed Rice.jpg",
+    "description": "Succulent prawns poached in a fragrant coconut milk, turmeric, ginger, and green chili stew served with rice."
+  }
+]

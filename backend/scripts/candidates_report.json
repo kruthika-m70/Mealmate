@@ -1,0 +1,1858 @@
+[
+  {
+    "id": 324,
+    "name": "Paneer Tikka Masala Rice Bowl",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Broccoli Paneer Baked Rice.jpg",
+        "score": 14,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Grilled Paneer Vegetable Skewers with Rice.webp",
+        "score": 14,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Paneer Stuffed Bell Pepper with Rice.jpg",
+        "score": 14,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Tempeh Brown Rice Vegetable Bowl.jpg",
+        "score": 14,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Tofu Broccoli Brown Rice Bowl.jpg",
+        "score": 14,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 325,
+    "name": "Palak Corn Brown Rice Pulao",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Palak Corn Cheese Rice Bowl.jpg",
+        "score": 19,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Corn Spinach Cheese Toast.jpeg",
+        "score": 17,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Spinach Corn Cottage Cheese Bake.jpg",
+        "score": 17,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Tempeh Brown Rice Vegetable Bowl.jpg",
+        "score": 14,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Tofu Broccoli Brown Rice Bowl.jpg",
+        "score": 14,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 326,
+    "name": "Methi Matar Malai with Phulka",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Vegetable Cheese Millet Patties with Curry.jpg",
+        "score": 13,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Vegetable Red Lentil Curry with Quinoa.jpg",
+        "score": 13,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Mushroom Peas Whole Wheat Casserole.jpg",
+        "score": 8,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Spiced Green Peas Hummus Toast.png",
+        "score": 8,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Grilled Paneer Vegetable Skewers with Rice.webp",
+        "score": 7,
+        "dietary": "Vegetarian"
+      }
+    ]
+  },
+  {
+    "id": 327,
+    "name": "Punjabi Kadhi Pakora with Steamed Rice",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Grilled Paneer Vegetable Skewers with Rice.webp",
+        "score": 16,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Paneer Stuffed Bell Pepper with Rice.jpg",
+        "score": 16,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "veg millet curd rice.jpg",
+        "score": 12,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Vegetable Cheese Millet Patties with Curry.jpg",
+        "score": 11,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Vegetable Red Lentil Curry with Quinoa.jpg",
+        "score": 11,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 328,
+    "name": "Dal Makhani with Jeera Rice",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Grilled Paneer Vegetable Skewers with Rice.webp",
+        "score": 14,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Paneer Stuffed Bell Pepper with Rice.jpg",
+        "score": 14,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Broccoli Paneer Baked Rice.jpg",
+        "score": 7,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Lentil Sweet Potato Rice Bowl.jpg",
+        "score": 7,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Mediterranean Lentil Rice Bowl.jpg",
+        "score": 7,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 329,
+    "name": "Kashmiri Dum Aloo with Roti",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Grilled Paneer Vegetable Skewers with Rice.webp",
+        "score": 5,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Paneer Stuffed Bell Pepper with Rice.jpg",
+        "score": 5,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Vegetable Cheese Millet Patties with Curry.jpg",
+        "score": 5,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Vegetable Red Lentil Curry with Quinoa.jpg",
+        "score": 5,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Apple Yogurt Cinnamon Parfait.jpg",
+        "score": 2,
+        "dietary": "Vegetarian"
+      }
+    ]
+  },
+  {
+    "id": 330,
+    "name": "Bhindi Do Pyaza with Multigrain Roti",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Crispy Baked Okra Chips.jpg",
+        "score": 13,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "baked okra chips.png",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Grilled Paneer Vegetable Skewers with Rice.webp",
+        "score": 9,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Paneer Stuffed Bell Pepper with Rice.jpg",
+        "score": 9,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Vegetable Cheese Millet Patties with Curry.jpg",
+        "score": 9,
+        "dietary": "Vegetarian"
+      }
+    ]
+  },
+  {
+    "id": 331,
+    "name": "Aloo Gobi Matar with Whole Wheat Roti",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Mushroom Peas Whole Wheat Casserole.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Broccoli Paneer Whole Wheat Pasta.jpg",
+        "score": 10,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Masala Cheese Whole Wheat Crackers.jpg",
+        "score": 10,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Paneer Lentil Whole Wheat Bowl.jpg",
+        "score": 10,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Paneer Tomato Whole Wheat Lasagna.jpg",
+        "score": 10,
+        "dietary": "Vegetarian"
+      }
+    ]
+  },
+  {
+    "id": 332,
+    "name": "Baingan Bharta with Bajra Roti",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Vegetable Cheese Millet Patties with Curry.jpg",
+        "score": 11,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Grilled Paneer Vegetable Skewers with Rice.webp",
+        "score": 9,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Paneer Stuffed Bell Pepper with Rice.jpg",
+        "score": 9,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Vegetable Red Lentil Curry with Quinoa.jpg",
+        "score": 9,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Baked Broccoli Cheese Millet Casserole.jpg",
+        "score": 2,
+        "dietary": "Vegetarian"
+      }
+    ]
+  },
+  {
+    "id": 333,
+    "name": "Lauki Chana Dal with Steamed Rice",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Chickpea Sweet Potato Coconut Stew.jpg",
+        "score": 15,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Grilled Paneer Vegetable Skewers with Rice.webp",
+        "score": 12,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Paneer Stuffed Bell Pepper with Rice.jpg",
+        "score": 12,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Vegetable Red Lentil Curry with Quinoa.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Lentil Sweet Potato Rice Bowl.jpg",
+        "score": 10,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 334,
+    "name": "Vegetable Kolhapuri with Chapati",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Vegetable Cheese Millet Patties with Curry.jpg",
+        "score": 16,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Vegetable Red Lentil Curry with Quinoa.jpg",
+        "score": 16,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Grilled Paneer Vegetable Skewers with Rice.webp",
+        "score": 14,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Tofu Coconut Vegetable Stew.jpg",
+        "score": 9,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Vegetable Paneer Coconut Stew.jpg",
+        "score": 9,
+        "dietary": "Vegetarian"
+      }
+    ]
+  },
+  {
+    "id": 335,
+    "name": "Kadhai Paneer with Tandoori Roti",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Paneer Stuffed Bell Pepper with Rice.jpg",
+        "score": 14,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Grilled Paneer Vegetable Skewers with Rice.webp",
+        "score": 12,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Vegetable Cheese Millet Patties with Curry.jpg",
+        "score": 9,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Paneer Sesame Snack Cubes.png",
+        "score": 7,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Vegetable Red Lentil Curry with Quinoa.jpg",
+        "score": 7,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 336,
+    "name": "Rajma Masala Bowl with Cucumber Salad",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Red Kidney Bean Millet Casserole.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Grilled Paneer Vegetable Skewers with Rice.webp",
+        "score": 9,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Paneer Stuffed Bell Pepper with Rice.jpg",
+        "score": 9,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Tempeh Brown Rice Vegetable Bowl.jpg",
+        "score": 9,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Tofu Broccoli Brown Rice Bowl.jpg",
+        "score": 9,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 337,
+    "name": "Gujarati Kadhi with Khichdi",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Vegetable Cheese Millet Patties with Curry.jpg",
+        "score": 11,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Vegetable Red Lentil Curry with Quinoa.jpg",
+        "score": 11,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Grilled Paneer Vegetable Skewers with Rice.webp",
+        "score": 9,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Paneer Stuffed Bell Pepper with Rice.jpg",
+        "score": 9,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Apple Yogurt Cinnamon Parfait.jpg",
+        "score": 7,
+        "dietary": "Vegetarian"
+      }
+    ]
+  },
+  {
+    "id": 338,
+    "name": "Rajasthani Gatta Curry with Rice",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Grilled Paneer Vegetable Skewers with Rice.webp",
+        "score": 14,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Paneer Stuffed Bell Pepper with Rice.jpg",
+        "score": 14,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Vegetable Cheese Millet Patties with Curry.jpg",
+        "score": 12,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Vegetable Red Lentil Curry with Quinoa.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Broccoli Paneer Baked Rice.jpg",
+        "score": 7,
+        "dietary": "Vegetarian"
+      }
+    ]
+  },
+  {
+    "id": 339,
+    "name": "Sarson Ka Saag with Makki Roti",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Baked Spinach Cheese Croquettes.png",
+        "score": 10,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Chickpea Spinach Millet Pilaf.jpg",
+        "score": 10,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Corn Spinach Cheese Toast.jpeg",
+        "score": 10,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Paneer Spinach Millet Casserole.jpg",
+        "score": 10,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Spinach Cheese Whole Wheat Toast.jpeg",
+        "score": 10,
+        "dietary": "Vegetarian"
+      }
+    ]
+  },
+  {
+    "id": 340,
+    "name": "Sindhi Sai Bhaji with Steamed Rice",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Grilled Paneer Vegetable Skewers with Rice.webp",
+        "score": 14,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Paneer Stuffed Bell Pepper with Rice.jpg",
+        "score": 14,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Broccoli Paneer Baked Rice.jpg",
+        "score": 7,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Lentil Sweet Potato Rice Bowl.jpg",
+        "score": 7,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Mediterranean Lentil Rice Bowl.jpg",
+        "score": 7,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 341,
+    "name": "Chana Saag Curry with Brown Rice",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Chickpea Spinach Millet Pilaf.jpg",
+        "score": 18,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Tofu Spinach Tomato Curry.jpg",
+        "score": 15,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Tempeh Brown Rice Vegetable Bowl.jpg",
+        "score": 14,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Tofu Broccoli Brown Rice Bowl.jpg",
+        "score": 14,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Coconut Chickpea Millet Curry.jpg",
+        "score": 13,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 342,
+    "name": "Vegetable Biryani with Mint Raita",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Grilled Paneer Vegetable Skewers with Rice.webp",
+        "score": 16,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Vegetable Cheese Millet Patties with Curry.jpg",
+        "score": 14,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Vegetable Red Lentil Curry with Quinoa.jpg",
+        "score": 14,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Paneer Stuffed Bell Pepper with Rice.jpg",
+        "score": 11,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Tempeh Brown Rice Vegetable Bowl.jpg",
+        "score": 7,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 343,
+    "name": "Mor Kuzhambu with Red Rice",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Grilled Paneer Vegetable Skewers with Rice.webp",
+        "score": 16,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Paneer Stuffed Bell Pepper with Rice.jpg",
+        "score": 16,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "veg millet curd rice.jpg",
+        "score": 15,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Vegetable Red Lentil Curry with Quinoa.jpg",
+        "score": 14,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Apple Yogurt Cinnamon Parfait.jpg",
+        "score": 10,
+        "dietary": "Vegetarian"
+      }
+    ]
+  },
+  {
+    "id": 344,
+    "name": "Avial with Brown Rice",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Grilled Paneer Vegetable Skewers with Rice.webp",
+        "score": 16,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Paneer Stuffed Bell Pepper with Rice.jpg",
+        "score": 16,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Chickpea Sweet Potato Coconut Stew.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Tempeh Brown Rice Vegetable Bowl.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Tofu Broccoli Brown Rice Bowl.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 345,
+    "name": "Kootu Curry with Steamed Rice",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Vegetable Red Lentil Curry with Quinoa.jpg",
+        "score": 16,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Coconut Chickpea Millet Curry.jpg",
+        "score": 13,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Lentil Sweet Potato Rice Bowl.jpg",
+        "score": 11,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Mediterranean Lentil Rice Bowl.jpg",
+        "score": 11,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Vegan Pumpkin Chickpea Curry.jpg",
+        "score": 11,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 346,
+    "name": "Paneer Bhurji Wrap with Salad",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Grilled Paneer Vegetable Skewers with Rice.webp",
+        "score": 22,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Paneer Stuffed Bell Pepper with Rice.jpg",
+        "score": 22,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "grilled paneer salad.jpg",
+        "score": 20,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Broccoli Paneer Whole Wheat Pasta.jpg",
+        "score": 17,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Paneer Lentil Whole Wheat Bowl.jpg",
+        "score": 17,
+        "dietary": "Vegetarian"
+      }
+    ]
+  },
+  {
+    "id": 347,
+    "name": "Vegetable Jalfrezi with Quinoa",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Vegetable Red Lentil Curry with Quinoa.jpg",
+        "score": 17,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Edamame Vegetable Quinoa Salad.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Quinoa Black Bean Vegetable Bowl.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Quinoa Vegetable Breakfast Patties.jpeg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Vegetable Quinoa Breakfast Bowl.jpeg",
+        "score": 12,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 348,
+    "name": "Beetroot Paneer Curry with Roti",
+    "dietary": "Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Grilled Paneer Vegetable Skewers with Rice.webp",
+        "score": 14,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Paneer Stuffed Bell Pepper with Rice.jpg",
+        "score": 14,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Mushroom Paneer Coconut Curry.jpg",
+        "score": 12,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Vegetable Cheese Millet Patties with Curry.jpg",
+        "score": 12,
+        "dietary": "Vegetarian"
+      },
+      {
+        "file": "Vegetable Red Lentil Curry with Quinoa.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 349,
+    "name": "Spiced Chickpea Quinoa Salad Bowl",
+    "dietary": "Vegan",
+    "topCandidates": [
+      {
+        "file": "Edamame Vegetable Quinoa Salad.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Quinoa Black Bean Vegetable Bowl.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Roasted Pumpkin Chickpea Salad.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Tomato Mozzarella Quinoa Salad.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Vegetable Quinoa Breakfast Bowl.jpeg",
+        "score": 12,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 350,
+    "name": "Tofu Broccoli Brown Rice Stir-Fry",
+    "dietary": "Vegan",
+    "topCandidates": [
+      {
+        "file": "Tofu Broccoli Brown Rice Bowl.jpg",
+        "score": 28,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Vegan Broccoli Cashew Stir Fry.jpg",
+        "score": 17,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Tempeh Brown Rice Vegetable Bowl.jpg",
+        "score": 14,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Vegetable Buckwheat Noodle Stir Fry.jpg",
+        "score": 10,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Baked Tofu Sesame Bites.png",
+        "score": 7,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 351,
+    "name": "Yellow Pumpkin Sambar with Red Rice",
+    "dietary": "Vegan",
+    "topCandidates": [
+      {
+        "file": "Vegetable Red Lentil Curry with Quinoa.jpg",
+        "score": 14,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Lentil Sweet Potato Rice Bowl.jpg",
+        "score": 11,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Mediterranean Lentil Rice Bowl.jpg",
+        "score": 9,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Pumpkin Seed Oat Breakfast Bars.jpeg",
+        "score": 7,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Roasted Pumpkin Chickpea Salad.jpg",
+        "score": 7,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 352,
+    "name": "Black Bean Burrito Bowl with Guacamole",
+    "dietary": "Vegan",
+    "topCandidates": [
+      {
+        "file": "Quinoa Black Bean Vegetable Bowl.jpg",
+        "score": 17,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Black Bean Quinoa Stuffed Zucchini.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Black Bean Sweet Potato Wrap.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Tempeh Brown Rice Vegetable Bowl.jpg",
+        "score": 9,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Tofu Broccoli Brown Rice Bowl.jpg",
+        "score": 9,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 353,
+    "name": "Thai Green Vegetable Curry with Jasmine Rice",
+    "dietary": "Vegan",
+    "topCandidates": [
+      {
+        "file": "Vegetable Red Lentil Curry with Quinoa.jpg",
+        "score": 19,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Tempeh Brown Rice Vegetable Bowl.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Coconut Chickpea Millet Curry.jpg",
+        "score": 9,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Lentil Sweet Potato Rice Bowl.jpg",
+        "score": 7,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Mediterranean Lentil Rice Bowl.jpg",
+        "score": 7,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 354,
+    "name": "Lemon Coriander Quinoa Bowl",
+    "dietary": "Vegan",
+    "topCandidates": [
+      {
+        "file": "Quinoa Black Bean Vegetable Bowl.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Vegetable Quinoa Breakfast Bowl.jpeg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Vegetable Red Lentil Curry with Quinoa.jpg",
+        "score": 9,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Black Bean Quinoa Stuffed Zucchini.jpg",
+        "score": 7,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Edamame Vegetable Quinoa Salad.jpg",
+        "score": 7,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 355,
+    "name": "Vegetable Dalia Pulao",
+    "dietary": "Vegan",
+    "topCandidates": [
+      {
+        "file": "Vegan Cauliflower Peas Pulao.jpg",
+        "score": 13,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Vegetable Red Lentil Curry with Quinoa.jpg",
+        "score": 13,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Edamame Vegetable Quinoa Salad.jpg",
+        "score": 11,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Quinoa Black Bean Vegetable Bowl.jpg",
+        "score": 11,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Quinoa Vegetable Breakfast Patties.jpeg",
+        "score": 11,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 356,
+    "name": "Red Kidney Bean Lentil Bowl",
+    "dietary": "Vegan",
+    "topCandidates": [
+      {
+        "file": "Red Kidney Bean Millet Casserole.jpg",
+        "score": 17,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Lentil Sweet Potato Rice Bowl.jpg",
+        "score": 14,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Mediterranean Lentil Rice Bowl.jpg",
+        "score": 14,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Tempeh Brown Rice Vegetable Bowl.jpg",
+        "score": 13,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Tofu Broccoli Brown Rice Bowl.jpg",
+        "score": 13,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 357,
+    "name": "Lentil Vegetable Shepherd's Pie",
+    "dietary": "Vegan",
+    "topCandidates": [
+      {
+        "file": "Lentil Mushroom Shepherd's Pie.jpg",
+        "score": 15,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Vegetable Lentil Breakfast Crepes.jpeg",
+        "score": 10,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Vegetable Red Lentil Curry with Quinoa.jpg",
+        "score": 10,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Lentil Sweet Potato Rice Bowl.jpg",
+        "score": 7,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Edamame Vegetable Quinoa Salad.jpg",
+        "score": 5,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 358,
+    "name": "Sweet Potato Black Bean Skillet",
+    "dietary": "Vegan",
+    "topCandidates": [
+      {
+        "file": "Black Bean Sweet Potato Wrap.jpg",
+        "score": 24,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Baked Sweet Potato Hummus Bites.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Black Bean Quinoa Stuffed Zucchini.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Chickpea Sweet Potato Coconut Stew.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Lentil Sweet Potato Rice Bowl.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 359,
+    "name": "Chickpea Spinach Coconut Curry",
+    "dietary": "Vegan",
+    "topCandidates": [
+      {
+        "file": "Coconut Chickpea Millet Curry.jpg",
+        "score": 19,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Tofu Spinach Tomato Curry.jpg",
+        "score": 14,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Chickpea Spinach Millet Pilaf.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Chickpea Sweet Potato Coconut Stew.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Vegan Pumpkin Chickpea Curry.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 360,
+    "name": "Soya Chunk Peas Curry with Brown Rice",
+    "dietary": "Vegan",
+    "topCandidates": [
+      {
+        "file": "Tempeh Brown Rice Vegetable Bowl.jpg",
+        "score": 14,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Tofu Broccoli Brown Rice Bowl.jpg",
+        "score": 14,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Vegetable Red Lentil Curry with Quinoa.jpg",
+        "score": 12,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Spiced Green Peas Hummus Toast.png",
+        "score": 9,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Lentil Sweet Potato Rice Bowl.jpg",
+        "score": 7,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 362,
+    "name": "Mediterranean Falafel Grain Bowl",
+    "dietary": "Vegan",
+    "topCandidates": [
+      {
+        "file": "Mediterranean Lentil Rice Bowl.jpg",
+        "score": 10,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Roasted Cauliflower Tahini Bowl.jpg",
+        "score": 7,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Apple Flaxseed Breakfast Smoothie Bowl.jpeg",
+        "score": 5,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Lentil Sweet Potato Rice Bowl.jpg",
+        "score": 5,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Quinoa Black Bean Vegetable Bowl.jpg",
+        "score": 5,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 363,
+    "name": "Zucchini Mushroom Whole Wheat Pasta",
+    "dietary": "Vegan",
+    "topCandidates": [
+      {
+        "file": "Mushroom Peas Whole Wheat Casserole.jpg",
+        "score": 19,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Spiced Tofu Stuffed Whole Wheat Pita.jpg",
+        "score": 14,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Tofu Stuffed Whole Wheat Rolls.jpg",
+        "score": 14,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Black Bean Quinoa Stuffed Zucchini.jpg",
+        "score": 7,
+        "dietary": "Vegan"
+      },
+      {
+        "file": "Lentil Mushroom Shepherd's Pie.jpg",
+        "score": 5,
+        "dietary": "Vegan"
+      }
+    ]
+  },
+  {
+    "id": 364,
+    "name": "Egg Curry with Steamed Basmati Rice",
+    "dietary": "Eggetarian",
+    "topCandidates": [
+      {
+        "file": "Eggplant Egg Curry with Rice.jpg",
+        "score": 24,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Masala Egg Curry with Brown Rice.jpg",
+        "score": 24,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Egg Fried Brown Rice with Vegetables.jpg",
+        "score": 19,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Tomato Egg Curry with Millet.jpg",
+        "score": 19,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Egg Curry with Vegetable Millet.jpg",
+        "score": 17,
+        "dietary": "Eggetarian"
+      }
+    ]
+  },
+  {
+    "id": 365,
+    "name": "Egg Pepper Fry with Paratha",
+    "dietary": "Eggetarian",
+    "topCandidates": [
+      {
+        "file": "Egg Shakshuka with Whole Wheat Pita.jpg",
+        "score": 16,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Masala Egg Curry with Brown Rice.jpg",
+        "score": 14,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Egg Curry with Vegetable Millet.jpg",
+        "score": 12,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Egg Fried Brown Rice with Vegetables.jpg",
+        "score": 12,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Eggplant Egg Curry with Rice.jpg",
+        "score": 12,
+        "dietary": "Eggetarian"
+      }
+    ]
+  },
+  {
+    "id": 366,
+    "name": "Boiled Egg Biryani with Onion Raita",
+    "dietary": "Eggetarian",
+    "topCandidates": [
+      {
+        "file": "Egg Fried Brown Rice with Vegetables.jpg",
+        "score": 14,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Eggplant Egg Curry with Rice.jpg",
+        "score": 14,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Masala Egg Curry with Brown Rice.jpg",
+        "score": 14,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Egg Curry with Vegetable Millet.jpg",
+        "score": 12,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Egg Shakshuka with Whole Wheat Pita.jpg",
+        "score": 12,
+        "dietary": "Eggetarian"
+      }
+    ]
+  },
+  {
+    "id": 367,
+    "name": "Egg Spinach Fried Rice",
+    "dietary": "Eggetarian",
+    "topCandidates": [
+      {
+        "file": "Egg Fried Brown Rice with Vegetables.jpg",
+        "score": 23,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Spinach Cheese Egg Rice Bowl.jpg",
+        "score": 19,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Masala Egg Curry with Brown Rice.jpg",
+        "score": 16,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Broccoli Egg Brown Rice Bowl.jpg",
+        "score": 14,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Eggplant Egg Curry with Rice.jpg",
+        "score": 14,
+        "dietary": "Eggetarian"
+      }
+    ]
+  },
+  {
+    "id": 368,
+    "name": "Scrambled Egg Quinoa Bowl",
+    "dietary": "Eggetarian",
+    "topCandidates": [
+      {
+        "file": "Mushroom Scrambled Egg Toast.jpeg",
+        "score": 12,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Spinach Egg Quinoa Salad.jpg",
+        "score": 12,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Broccoli Egg Brown Rice Bowl.jpg",
+        "score": 10,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Egg and Chickpea Mediterranean Bowl.jpg",
+        "score": 10,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Egg Vegetable Couscous Bowl.jpg",
+        "score": 10,
+        "dietary": "Eggetarian"
+      }
+    ]
+  },
+  {
+    "id": 369,
+    "name": "Chettinad Egg Masala with Chapati",
+    "dietary": "Eggetarian",
+    "topCandidates": [
+      {
+        "file": "Masala Egg Curry with Brown Rice.jpg",
+        "score": 19,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Egg Shakshuka with Whole Wheat Pita.jpg",
+        "score": 16,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Masala Boiled Egg Millet Bowl.jpeg",
+        "score": 14,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Egg Curry with Vegetable Millet.jpg",
+        "score": 12,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Egg Fried Brown Rice with Vegetables.jpg",
+        "score": 12,
+        "dietary": "Eggetarian"
+      }
+    ]
+  },
+  {
+    "id": 370,
+    "name": "Spanish Potato Egg Frittata",
+    "dietary": "Eggetarian",
+    "topCandidates": [
+      {
+        "file": "Broccoli Egg Cheese Frittata.jpeg",
+        "score": 22,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Vegetable Eggplant Frittata.jpg",
+        "score": 19,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Mini Vegetable Egg Frittatas.jpg",
+        "score": 18,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Sweet Potato Egg Breakfast Bowl.jpeg",
+        "score": 12,
+        "dietary": "Eggetarian"
+      },
+      {
+        "file": "Sweet Potato Egg Snack Cups.jpg",
+        "score": 12,
+        "dietary": "Eggetarian"
+      }
+    ]
+  },
+  {
+    "id": 371,
+    "name": "Chicken Keema Matar with Phulka",
+    "dietary": "Non-Vegetarian",
+    "topCandidates": [
+      {
+        "file": "chicken sweet corn brown rice bowl.jpg",
+        "score": 13,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Chicken Sweet Potato Breakfast Hash.jpeg",
+        "score": 13,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Chicken Sweet Potato Snack Patties.png",
+        "score": 13,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Baked Chicken Oat Nuggets.jpg",
+        "score": 11,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Baked Chicken Sesame Strips.jpg",
+        "score": 11,
+        "dietary": "Non-Vegetarian"
+      }
+    ]
+  },
+  {
+    "id": 372,
+    "name": "Grilled Chicken Salad Bowl",
+    "dietary": "Non-Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Grilled Chicken Quinoa Lunch Bowl.jpg",
+        "score": 17,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Chicken Chickpea Mediterranean Salad.jpg",
+        "score": 14,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Chicken Chickpea Snack Salad.jpg",
+        "score": 14,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Chicken and Vegetable Breakfast Bowl.jpeg",
+        "score": 12,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Chicken Broccoli Millet Bowl.jpg",
+        "score": 12,
+        "dietary": "Non-Vegetarian"
+      }
+    ]
+  },
+  {
+    "id": 373,
+    "name": "Lemon Herb Grilled Chicken with Brown Rice",
+    "dietary": "Non-Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Chicken Mushroom Brown Rice Casserole.webp",
+        "score": 21,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "chicken sweet corn brown rice bowl.jpg",
+        "score": 21,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Grilled Chicken Broccoli Dinner Plate.jpg",
+        "score": 16,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Prawn Broccoli Brown Rice Stir Fry.jpg",
+        "score": 16,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Fish Brown Rice Vegetable Plate.jpg",
+        "score": 14,
+        "dietary": "Non-Vegetarian"
+      }
+    ]
+  },
+  {
+    "id": 374,
+    "name": "Chicken Tikka Rice Bowl with Mint Yogurt",
+    "dietary": "Non-Vegetarian",
+    "topCandidates": [
+      {
+        "file": "chicken sweet corn brown rice bowl.jpg",
+        "score": 19,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Chicken Mushroom Brown Rice Casserole.webp",
+        "score": 14,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Fish Coconut Curry with Red Rice.jpg",
+        "score": 14,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Grilled Chicken Quinoa Lunch Bowl.jpg",
+        "score": 14,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Chicken and Vegetable Breakfast Bowl.jpeg",
+        "score": 12,
+        "dietary": "Non-Vegetarian"
+      }
+    ]
+  },
+  {
+    "id": 375,
+    "name": "Fish Curry with Brown Rice",
+    "dietary": "Non-Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Fish Coconut Curry with Red Rice.jpg",
+        "score": 26,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Fish Brown Rice Vegetable Plate.jpg",
+        "score": 21,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Baked Fish with Sweet Potato Mash.jpg",
+        "score": 14,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Chicken Mushroom Brown Rice Casserole.webp",
+        "score": 14,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "chicken sweet corn brown rice bowl.jpg",
+        "score": 14,
+        "dietary": "Non-Vegetarian"
+      }
+    ]
+  },
+  {
+    "id": 376,
+    "name": "Bengali Macher Jhol with Steamed Rice",
+    "dietary": "Non-Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Fish Coconut Curry with Red Rice.jpg",
+        "score": 20,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Baked Fish with Sweet Potato Mash.jpg",
+        "score": 13,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Fish Chickpea Coconut Stew.jpg",
+        "score": 12,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Fish Tomato Vegetable Stew.jpg",
+        "score": 12,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Baked Salmon with Quinoa and Asparagus.jpg",
+        "score": 9,
+        "dietary": "Non-Vegetarian"
+      }
+    ]
+  },
+  {
+    "id": 377,
+    "name": "Malabar Fish Curry with Red Rice",
+    "dietary": "Non-Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Fish Coconut Curry with Red Rice.jpg",
+        "score": 35,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Baked Fish with Sweet Potato Mash.jpg",
+        "score": 14,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Fish Brown Rice Vegetable Plate.jpg",
+        "score": 14,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Fish Chickpea Coconut Stew.jpg",
+        "score": 9,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Prawn Coconut Vegetable Curry.jpg",
+        "score": 9,
+        "dietary": "Non-Vegetarian"
+      }
+    ]
+  },
+  {
+    "id": 378,
+    "name": "Chicken Korma with Whole Wheat Naan",
+    "dietary": "Non-Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Baked Chicken Vegetable Whole Wheat Pasta.webp",
+        "score": 25,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Chicken Spinach Whole Wheat Pasta.jpg",
+        "score": 25,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Tuna Whole Wheat Mini Sandwiches.jpg",
+        "score": 14,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Tuna Whole Wheat Pasta Salad.jpg",
+        "score": 14,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Turkey Spinach Whole Wheat Meatballs.jpg",
+        "score": 14,
+        "dietary": "Non-Vegetarian"
+      }
+    ]
+  },
+  {
+    "id": 379,
+    "name": "Chicken Stir-Fry with Broccoli and Bell Peppers",
+    "dietary": "Non-Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Chicken Lentil Stuffed Bell Peppers.webp",
+        "score": 21,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Prawn Broccoli Brown Rice Stir Fry.jpg",
+        "score": 21,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Chicken Broccoli Cheese Bites.webp",
+        "score": 14,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Chicken Broccoli Millet Bowl.jpg",
+        "score": 14,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Grilled Chicken Broccoli Dinner Plate.jpg",
+        "score": 14,
+        "dietary": "Non-Vegetarian"
+      }
+    ]
+  },
+  {
+    "id": 380,
+    "name": "Tawa Fish Fry with Cucumber Koshimbir",
+    "dietary": "Non-Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Baked Fish with Sweet Potato Mash.jpg",
+        "score": 14,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Fish Coconut Curry with Red Rice.jpg",
+        "score": 14,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "baked fish chickpea salad.jpg",
+        "score": 7,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Baked Fish Millet Fingers.jpg",
+        "score": 7,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Baked Salmon with Quinoa and Asparagus.jpg",
+        "score": 7,
+        "dietary": "Non-Vegetarian"
+      }
+    ]
+  },
+  {
+    "id": 381,
+    "name": "Chicken Pepper Sukka with Chapati",
+    "dietary": "Non-Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Chicken Lentil Stuffed Bell Peppers.webp",
+        "score": 14,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Baked Chicken Oat Nuggets.jpg",
+        "score": 11,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Baked Chicken Sesame Strips.jpg",
+        "score": 11,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Baked Chicken Vegetable Whole Wheat Pasta.webp",
+        "score": 11,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "chicken  lentil stew.jpg",
+        "score": 11,
+        "dietary": "Non-Vegetarian"
+      }
+    ]
+  },
+  {
+    "id": 382,
+    "name": "Prawn Moilee with Steamed Rice",
+    "dietary": "Non-Vegetarian",
+    "topCandidates": [
+      {
+        "file": "Prawn Coconut Vegetable Curry.jpg",
+        "score": 17,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Fish Coconut Curry with Red Rice.jpg",
+        "score": 16,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Prawn Broccoli Brown Rice Stir Fry.jpg",
+        "score": 12,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Prawn Vegetable Breakfast Fried Rice.jpeg",
+        "score": 12,
+        "dietary": "Non-Vegetarian"
+      },
+      {
+        "file": "Prawn Vegetable Rice Paper Rolls.jpg",
+        "score": 12,
+        "dietary": "Non-Vegetarian"
+      }
+    ]
+  }
+]

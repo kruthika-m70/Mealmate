@@ -1,0 +1,3064 @@
+[
+  {
+    "name": "Vegetable Millet Pulao",
+    "description": "A wholesome one-pot meal prepared with foxtail millet and mixed vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/lunch/vegetable-millet-pulao.jpg",
+    "preparation_time": 15,
+    "cooking_time": 25,
+    "servings": 2,
+    "calories": 290,
+    "protein": 8.5,
+    "carbohydrates": 52,
+    "fiber": 6.5,
+    "fat": 6,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Wash and soak foxtail millet for 15 minutes.",
+      "Heat sunflower oil in a pressure cooker and add cumin seeds.",
+      "Add chopped onion, carrot, beans and green peas.",
+      "Add turmeric powder, salt and the drained millet.",
+      "Pour in water and mix all ingredients.",
+      "Cook until the millet is soft and the vegetables are tender.",
+      "Allow the pressure to release naturally and serve warm."
+    ],
+    "cooking_tips": [
+      "Adjust water according to the millet package instructions.",
+      "Add seasonal vegetables for variety."
+    ],
+    "ingredients": [
+      {
+        "name": "Foxtail Millet",
+        "quantity": "150",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Green Beans",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Green Peas",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Seeds",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Turmeric Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "300",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Chickpea Vegetable Salad Bowl",
+    "description": "A protein-rich lunch bowl combining boiled chickpeas with fresh vegetables and lemon dressing.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/lunch/chickpea-vegetable-salad-bowl.jpg",
+    "preparation_time": 15,
+    "cooking_time": 15,
+    "servings": 2,
+    "calories": 275,
+    "protein": 12,
+    "carbohydrates": 39,
+    "fiber": 10,
+    "fat": 8,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Soak chickpeas overnight and cook until tender.",
+      "Drain the cooked chickpeas and allow them to cool.",
+      "Chop cucumber, tomato, carrot and onion.",
+      "Combine the chickpeas and vegetables in a bowl.",
+      "Add lemon juice, cumin powder and salt.",
+      "Mix gently and serve fresh."
+    ],
+    "cooking_tips": [
+      "Cook chickpeas thoroughly before preparing the salad.",
+      "Add lemon juice just before serving."
+    ],
+    "ingredients": [
+      {
+        "name": "Chickpeas",
+        "quantity": "150",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cucumber",
+        "quantity": "80",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "80",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": "15",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Palak Paneer with Brown Rice",
+    "description": "A balanced Indian lunch featuring paneer cooked in spinach gravy with brown rice.",
+    "category": "Lunch",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/lunch/palak-paneer-brown-rice.jpg",
+    "preparation_time": 15,
+    "cooking_time": 25,
+    "servings": 2,
+    "calories": 390,
+    "protein": 17,
+    "carbohydrates": 48,
+    "fiber": 5,
+    "fat": 15,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Dairy products"
+    ],
+    "instructions": [
+      "Wash spinach leaves and blanch them briefly in boiling water.",
+      "Cool the spinach and blend into a smooth puree.",
+      "Cook brown rice separately until tender.",
+      "Heat oil in a pan and saute chopped onion and tomatoes.",
+      "Add ginger, garlic and cumin seeds.",
+      "Add spinach puree, turmeric powder and salt.",
+      "Add paneer cubes and simmer until heated through.",
+      "Serve the palak paneer with cooked brown rice."
+    ],
+    "cooking_tips": [
+      "Avoid overcooking spinach to retain its colour.",
+      "Use low-fat paneer if preferred."
+    ],
+    "ingredients": [
+      {
+        "name": "Spinach",
+        "quantity": "200",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Paneer",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [
+          "Milk"
+        ],
+        "restriction_tags": [
+          "Dairy products"
+        ]
+      },
+      {
+        "name": "Brown Rice",
+        "quantity": "120",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "80",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Garlic",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Ginger",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Seeds",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Turmeric Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Moong Dal Vegetable Khichdi",
+    "description": "A comforting one-pot meal made with yellow moong dal, rice and vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/lunch/moong-dal-vegetable-khichdi.jpg",
+    "preparation_time": 10,
+    "cooking_time": 25,
+    "servings": 2,
+    "calories": 310,
+    "protein": 12,
+    "carbohydrates": 53,
+    "fiber": 7,
+    "fat": 6,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Wash rice and yellow moong dal together.",
+      "Chop carrot, beans and tomatoes.",
+      "Heat sunflower oil in a pressure cooker.",
+      "Add cumin seeds, turmeric powder and chopped vegetables.",
+      "Add washed rice, dal, salt and water.",
+      "Pressure cook until rice and dal become soft.",
+      "Mix gently and serve warm."
+    ],
+    "cooking_tips": [
+      "Adjust water to obtain a soft or thick consistency.",
+      "Add vegetables according to seasonal availability."
+    ],
+    "ingredients": [
+      {
+        "name": "Steamed Rice",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Yellow Moong Dal",
+        "quantity": "70",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Green Beans",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Seeds",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Turmeric Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "8",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "400",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Sambar with Rice",
+    "description": "A traditional South Indian meal with toor dal, mixed vegetables and steamed rice.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/lunch/vegetable-sambar-rice.jpg",
+    "preparation_time": 15,
+    "cooking_time": 30,
+    "servings": 2,
+    "calories": 350,
+    "protein": 12,
+    "carbohydrates": 62,
+    "fiber": 8,
+    "fat": 7,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Wash and pressure cook toor dal until soft.",
+      "Chop carrot, drumstick, pumpkin and tomatoes.",
+      "Cook the vegetables in water until tender.",
+      "Add tamarind water, turmeric powder and sambar powder.",
+      "Add cooked dal and simmer for several minutes.",
+      "Prepare a tempering with oil, mustard seeds and curry leaves.",
+      "Add the tempering to the sambar.",
+      "Serve with freshly cooked steamed rice."
+    ],
+    "cooking_tips": [
+      "Adjust tamarind according to your taste.",
+      "Cook vegetables until tender but not mushy."
+    ],
+    "ingredients": [
+      {
+        "name": "Toor Dal (Pigeon Peas)",
+        "quantity": "80",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Steamed Rice",
+        "quantity": "150",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Drumstick",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Pumpkin",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "60",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tamarind",
+        "quantity": "10",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sambar Powder",
+        "quantity": "8",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Turmeric Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "8",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Grilled Tofu Vegetable Bowl",
+    "description": "A plant-based protein meal with grilled tofu, vegetables and brown rice.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/lunch/grilled-tofu-vegetable-bowl.jpg",
+    "preparation_time": 15,
+    "cooking_time": 20,
+    "servings": 2,
+    "calories": 365,
+    "protein": 19,
+    "carbohydrates": 43,
+    "fiber": 6,
+    "fat": 13,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Drain tofu and cut it into cubes.",
+      "Mix tofu with lemon juice, pepper and a little salt.",
+      "Wash and chop broccoli, carrot and bell pepper.",
+      "Heat a non-stick pan and lightly grease it with oil.",
+      "Grill tofu cubes until lightly golden on all sides.",
+      "Saute vegetables until tender but slightly crisp.",
+      "Serve tofu and vegetables over cooked brown rice."
+    ],
+    "cooking_tips": [
+      "Press tofu before cooking to remove excess water.",
+      "Avoid overcooking vegetables to retain their texture."
+    ],
+    "ingredients": [
+      {
+        "name": "Firm Tofu",
+        "quantity": "150",
+        "unit": "g",
+        "allergen_tags": [
+          "Soy"
+        ],
+        "restriction_tags": []
+      },
+      {
+        "name": "Brown Rice",
+        "quantity": "120",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Broccoli",
+        "quantity": "60",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "8",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Chicken Vegetable Brown Rice",
+    "description": "A filling lunch with cooked chicken, brown rice and sauteed vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Non-Vegetarian",
+    "image_url": "/images/recipes/lunch/chicken-vegetable-brown-rice.jpg",
+    "preparation_time": 15,
+    "cooking_time": 25,
+    "servings": 2,
+    "calories": 420,
+    "protein": 30,
+    "carbohydrates": 48,
+    "fiber": 5,
+    "fat": 11,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Wash and cook brown rice until tender.",
+      "Cut chicken into small pieces.",
+      "Season chicken with turmeric, pepper and salt.",
+      "Heat oil in a pan and cook chicken thoroughly.",
+      "Add chopped carrot, beans and bell pepper.",
+      "Saute until vegetables are tender.",
+      "Serve the cooked chicken and vegetables with brown rice."
+    ],
+    "cooking_tips": [
+      "Cook chicken until the thickest portion reaches 74 degrees Celsius.",
+      "Use a food thermometer to check doneness."
+    ],
+    "ingredients": [
+      {
+        "name": "Chicken Breast",
+        "quantity": "200",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Brown Rice",
+        "quantity": "120",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Green Beans",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Turmeric Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Rajma Brown Rice Bowl",
+    "description": "A North Indian-inspired lunch combining kidney bean curry with brown rice.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/lunch/rajma-brown-rice-bowl.jpg",
+    "preparation_time": 15,
+    "cooking_time": 35,
+    "servings": 2,
+    "calories": 385,
+    "protein": 15,
+    "carbohydrates": 65,
+    "fiber": 11,
+    "fat": 7,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Soak kidney beans overnight and drain the water.",
+      "Pressure cook kidney beans until completely soft.",
+      "Cook brown rice separately.",
+      "Heat oil in a pan and add cumin seeds.",
+      "Add chopped onion, tomatoes, ginger and garlic.",
+      "Add turmeric and coriander powder.",
+      "Add cooked kidney beans and some cooking liquid.",
+      "Simmer until the gravy thickens and serve with brown rice."
+    ],
+    "cooking_tips": [
+      "Always soak and thoroughly cook dried kidney beans.",
+      "Adjust gravy consistency with water."
+    ],
+    "ingredients": [
+      {
+        "name": "Kidney Beans",
+        "quantity": "120",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Brown Rice",
+        "quantity": "120",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Ginger",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Garlic",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Seeds",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Turmeric Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Coriander Powder",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "8",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Whole Wheat Wrap",
+    "description": "A convenient lunch wrap filled with sauteed vegetables and a lightly seasoned chickpea filling.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/lunch/vegetable-whole-wheat-wrap.jpg",
+    "preparation_time": 15,
+    "cooking_time": 15,
+    "servings": 2,
+    "calories": 330,
+    "protein": 11,
+    "carbohydrates": 49,
+    "fiber": 8,
+    "fat": 9,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ],
+    "instructions": [
+      "Mix whole wheat atta with water and a pinch of salt.",
+      "Knead into a soft dough and rest for 10 minutes.",
+      "Divide the dough and roll into thin rotis.",
+      "Cook each roti on a hot pan until cooked on both sides.",
+      "Heat oil in another pan and saute chopped carrot, cabbage and bell pepper.",
+      "Add cooked chickpeas, cumin powder and salt.",
+      "Place the filling inside each roti and roll into a wrap.",
+      "Serve warm."
+    ],
+    "cooking_tips": [
+      "Do not overfill the wraps.",
+      "Keep cooked rotis covered to prevent them from drying."
+    ],
+    "ingredients": [
+      {
+        "name": "Whole Wheat Atta",
+        "quantity": "120",
+        "unit": "g",
+        "allergen_tags": [
+          "Wheat"
+        ],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Chickpeas",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cabbage",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "8",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "70",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Egg Vegetable Rice Bowl",
+    "description": "A simple lunch bowl made with brown rice, scrambled eggs and mixed vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Eggetarian",
+    "image_url": "/images/recipes/lunch/egg-vegetable-rice-bowl.jpg",
+    "preparation_time": 10,
+    "cooking_time": 15,
+    "servings": 2,
+    "calories": 370,
+    "protein": 16,
+    "carbohydrates": 48,
+    "fiber": 5,
+    "fat": 12,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Cook brown rice and keep aside.",
+      "Beat eggs with a pinch of salt.",
+      "Heat oil in a pan and scramble the eggs until fully cooked.",
+      "Add chopped carrot, beans and onion.",
+      "Saute vegetables until tender.",
+      "Add cooked rice and black pepper.",
+      "Mix well and heat through before serving."
+    ],
+    "cooking_tips": [
+      "Cook eggs until both the white and yolk are firm.",
+      "Use leftover refrigerated rice only if it has been stored safely and reheated thoroughly."
+    ],
+    "ingredients": [
+      {
+        "name": "Brown Rice",
+        "quantity": "120",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Eggs",
+        "quantity": "2",
+        "unit": "large",
+        "allergen_tags": [
+          "Eggs"
+        ],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Green Beans",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "8",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  [
+  {
+    "name": "Lemon Vegetable Quinoa Bowl",
+    "description": "A refreshing quinoa bowl with mixed vegetables and lemon dressing.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/lemon-vegetable-quinoa-bowl.jpg",
+    "preparation_time": 15,
+    "cooking_time": 20,
+    "servings": 1,
+    "calories": 360,
+    "protein": 12,
+    "carbohydrates": 58,
+    "fiber": 9,
+    "fat": 9,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Rinse quinoa thoroughly and cook it in water until fluffy.",
+      "Chop carrot, cucumber, capsicum and tomato.",
+      "Steam or lightly sauté the vegetables until tender.",
+      "Mix quinoa and vegetables in a bowl.",
+      "Add lemon juice, black pepper and a little salt before serving."
+    ],
+    "cooking_tips": [
+      "Do not overcook quinoa; keep the grains separate.",
+      "Add lemon juice just before serving for freshness."
+    ],
+    "ingredients": [
+      {"name": "Quinoa", "quantity": "60", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "40", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cucumber", "quantity": "40", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Capsicum", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tomatoes", "quantity": "40", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Lemon Juice", "quantity": "10", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Black Pepper", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Salt", "quantity": "2", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Spinach Chickpea Rice Bowl",
+    "description": "A filling rice bowl with chickpeas and iron-rich spinach.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/spinach-chickpea-rice-bowl.jpg",
+    "preparation_time": 15,
+    "cooking_time": 20,
+    "servings": 1,
+    "calories": 390,
+    "protein": 15,
+    "carbohydrates": 63,
+    "fiber": 11,
+    "fat": 8,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Cook rice and keep it aside.",
+      "Rinse cooked chickpeas and drain excess water.",
+      "Heat oil and sauté onion, garlic and tomato.",
+      "Add chopped spinach, chickpeas, turmeric and cumin.",
+      "Cook until spinach softens and serve over rice."
+    ],
+    "cooking_tips": [
+      "Use fully cooked chickpeas.",
+      "Add a squeeze of lemon to complement the spinach."
+    ],
+    "ingredients": [
+      {"name": "Steamed Rice", "quantity": "150", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Chickpeas", "quantity": "80", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Spinach", "quantity": "60", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Onion", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tomatoes", "quantity": "40", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Garlic", "quantity": "5", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Turmeric Powder", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cumin Seeds", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Ragi Vegetable Bowl",
+    "description": "A wholesome finger millet bowl served with lightly cooked vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/ragi-vegetable-bowl.jpg",
+    "preparation_time": 15,
+    "cooking_time": 20,
+    "servings": 1,
+    "calories": 340,
+    "protein": 9,
+    "carbohydrates": 62,
+    "fiber": 8,
+    "fat": 7,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Mix ragi flour with water to make a smooth batter.",
+      "Cook the mixture over low heat while stirring until thick.",
+      "Chop beans, carrot and peas.",
+      "Sauté the vegetables with cumin and turmeric.",
+      "Serve the cooked ragi with the vegetables."
+    ],
+    "cooking_tips": [
+      "Add water gradually to prevent lumps.",
+      "Cook ragi thoroughly before serving."
+    ],
+    "ingredients": [
+      {"name": "Ragi Flour (Finger Millet Flour)", "quantity": "60", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "40", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Green Beans", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Green Peas", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cumin Seeds", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Turmeric Powder", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Water", "quantity": "200", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Brown Rice Black Bean Bowl",
+    "description": "A protein-rich combination of brown rice, black beans and fresh vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/brown-rice-black-bean-bowl.jpg",
+    "preparation_time": 15,
+    "cooking_time": 30,
+    "servings": 1,
+    "calories": 410,
+    "protein": 16,
+    "carbohydrates": 68,
+    "fiber": 12,
+    "fat": 9,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Rinse and cook brown rice until tender.",
+      "Cook soaked black beans until completely soft.",
+      "Chop tomato, cucumber and capsicum.",
+      "Arrange rice, beans and vegetables in a bowl.",
+      "Season with lemon juice, cumin and black pepper."
+    ],
+    "cooking_tips": [
+      "Soak dried beans before cooking to reduce cooking time.",
+      "Never use undercooked kidney-type beans or pulses."
+    ],
+    "ingredients": [
+      {"name": "Brown Rice", "quantity": "65", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Black Beans", "quantity": "80", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tomatoes", "quantity": "40", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cucumber", "quantity": "40", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Capsicum", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Lemon Juice", "quantity": "10", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cumin Powder", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Black Pepper", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Vegetable Couscous Lunch Bowl",
+    "description": "A quick couscous meal with colorful vegetables and herbs.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/vegetable-couscous-lunch-bowl.jpg",
+    "preparation_time": 10,
+    "cooking_time": 15,
+    "servings": 1,
+    "calories": 370,
+    "protein": 11,
+    "carbohydrates": 65,
+    "fiber": 7,
+    "fat": 8,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": ["Gluten-containing foods"],
+    "instructions": [
+      "Place couscous in a bowl and pour over hot water according to packet directions.",
+      "Cover and allow it to absorb the water.",
+      "Sauté chopped carrot, capsicum and zucchini.",
+      "Fluff couscous with a fork and mix in the vegetables.",
+      "Season with lemon juice and herbs."
+    ],
+    "cooking_tips": [
+      "Check the couscous packet for the correct water ratio.",
+      "Couscous is usually made from wheat and contains gluten."
+    ],
+    "ingredients": [
+      {"name": "Couscous", "quantity": "65", "unit": "g", "allergen_tags": ["Wheat"], "restriction_tags": ["Gluten-containing foods"]},
+      {"name": "Carrot", "quantity": "40", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Capsicum", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Zucchini", "quantity": "40", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Lemon Juice", "quantity": "10", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Olive Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Dried Oregano", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Tofu Vegetable Brown Rice Stir Fry",
+    "description": "A balanced plant-based lunch with tofu, brown rice and stir-fried vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/tofu-vegetable-brown-rice-stir-fry.jpg",
+    "preparation_time": 15,
+    "cooking_time": 15,
+    "servings": 1,
+    "calories": 400,
+    "protein": 20,
+    "carbohydrates": 55,
+    "fiber": 8,
+    "fat": 12,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Cook brown rice and set it aside.",
+      "Cut tofu into cubes and pat dry.",
+      "Heat oil and lightly brown the tofu.",
+      "Add broccoli, carrot and capsicum and stir-fry until tender-crisp.",
+      "Add rice and a small amount of low-sodium soy sauce, then mix well."
+    ],
+    "cooking_tips": [
+      "Use firm tofu so the cubes hold their shape.",
+      "Soy sauce commonly contains soy and may contain wheat; check its label."
+    ],
+    "ingredients": [
+      {"name": "Brown Rice", "quantity": "60", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tofu", "quantity": "100", "unit": "g", "allergen_tags": ["Soy"], "restriction_tags": []},
+      {"name": "Broccoli", "quantity": "50", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Capsicum", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Soy Sauce", "quantity": "5", "unit": "ml", "allergen_tags": ["Soy", "Wheat"], "restriction_tags": ["Gluten-containing foods"]},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Sweet Potato Lentil Lunch Bowl",
+    "description": "A hearty bowl of roasted sweet potato, lentils and fresh greens.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/sweet-potato-lentil-lunch-bowl.jpg",
+    "preparation_time": 15,
+    "cooking_time": 25,
+    "servings": 1,
+    "calories": 390,
+    "protein": 17,
+    "carbohydrates": 65,
+    "fiber": 13,
+    "fat": 7,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Peel and cube the sweet potato.",
+      "Roast or steam the cubes until tender.",
+      "Cook lentils until soft and drain excess water.",
+      "Combine lentils with spinach and chopped tomato.",
+      "Add sweet potato, lemon juice and black pepper before serving."
+    ],
+    "cooking_tips": [
+      "Cut sweet potato into even cubes for uniform cooking.",
+      "Cook lentils until fully tender."
+    ],
+    "ingredients": [
+      {"name": "Sweet Potato", "quantity": "120", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Red Lentils", "quantity": "55", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Spinach", "quantity": "40", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tomatoes", "quantity": "40", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Lemon Juice", "quantity": "10", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Olive Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Black Pepper", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Methi Peas Millet Rice",
+    "description": "A fragrant millet and green peas lunch with fresh fenugreek leaves.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/methi-peas-millet-rice.jpg",
+    "preparation_time": 15,
+    "cooking_time": 25,
+    "servings": 1,
+    "calories": 350,
+    "protein": 11,
+    "carbohydrates": 63,
+    "fiber": 8,
+    "fat": 7,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Rinse millet and soak briefly if required by the variety.",
+      "Heat oil and add cumin seeds.",
+      "Add onion, green peas and chopped methi leaves.",
+      "Add millet, water and turmeric.",
+      "Cover and cook until millet is soft and water is absorbed."
+    ],
+    "cooking_tips": [
+      "Adjust water according to the millet variety.",
+      "Use fresh methi leaves for a stronger aroma."
+    ],
+    "ingredients": [
+      {"name": "Foxtail Millet", "quantity": "65", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Green Peas", "quantity": "40", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Fenugreek Leaves", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Onion", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cumin Seeds", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Turmeric Powder", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Tomato Basil Chickpea Pasta",
+    "description": "Whole wheat pasta tossed with chickpeas and a homemade tomato basil sauce.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/tomato-basil-chickpea-pasta.jpg",
+    "preparation_time": 10,
+    "cooking_time": 20,
+    "servings": 1,
+    "calories": 420,
+    "protein": 18,
+    "carbohydrates": 69,
+    "fiber": 11,
+    "fat": 9,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": ["Gluten-containing foods"],
+    "instructions": [
+      "Boil whole wheat pasta until cooked but firm.",
+      "Heat oil and sauté garlic and chopped tomatoes.",
+      "Add cooked chickpeas and simmer until the tomatoes soften.",
+      "Stir in chopped basil and black pepper.",
+      "Toss the sauce with pasta and serve warm."
+    ],
+    "cooking_tips": [
+      "Reserve a little pasta water to loosen the sauce.",
+      "Whole wheat pasta contains gluten."
+    ],
+    "ingredients": [
+      {"name": "Whole Wheat Pasta", "quantity": "70", "unit": "g", "allergen_tags": ["Wheat"], "restriction_tags": ["Gluten-containing foods"]},
+      {"name": "Chickpeas", "quantity": "60", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tomatoes", "quantity": "100", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Garlic", "quantity": "5", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Fresh Basil", "quantity": "5", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Olive Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Black Pepper", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Vegetable Barley Chickpea Pilaf",
+    "description": "A fiber-rich barley pilaf with chickpeas and mixed vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/vegetable-barley-chickpea-pilaf.jpg",
+    "preparation_time": 15,
+    "cooking_time": 30,
+    "servings": 1,
+    "calories": 405,
+    "protein": 16,
+    "carbohydrates": 70,
+    "fiber": 13,
+    "fat": 8,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": ["Gluten-containing foods"],
+    "instructions": [
+      "Rinse barley and soak it if needed.",
+      "Heat oil and sauté onion and garlic.",
+      "Add carrot, peas and cooked chickpeas.",
+      "Add barley, water and mild spices.",
+      "Simmer until barley is tender and serve warm."
+    ],
+    "cooking_tips": [
+      "Check the barley packet for soaking and cooking instructions.",
+      "Barley contains gluten and is unsuitable for a gluten-free diet."
+    ],
+    "ingredients": [
+      {"name": "Pearl Barley", "quantity": "60", "unit": "g", "allergen_tags": [], "restriction_tags": ["Gluten-containing foods"]},
+      {"name": "Chickpeas", "quantity": "50", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Green Peas", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Onion", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Garlic", "quantity": "5", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cumin Seeds", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Paneer Peas Quinoa Bowl",
+    "description": "A vegetarian quinoa bowl with paneer, green peas and mild spices.",
+    "category": "Lunch",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/paneer-peas-quinoa-bowl.jpg",
+    "preparation_time": 15,
+    "cooking_time": 20,
+    "servings": 1,
+    "calories": 430,
+    "protein": 22,
+    "carbohydrates": 52,
+    "fiber": 7,
+    "fat": 15,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": ["Dairy products"],
+    "instructions": [
+      "Rinse quinoa and cook until fluffy.",
+      "Cut paneer into small cubes.",
+      "Heat oil and sauté cumin, peas and chopped tomato.",
+      "Add paneer and cook gently until heated through.",
+      "Serve the paneer mixture over quinoa."
+    ],
+    "cooking_tips": [
+      "Use fresh paneer and avoid over-frying it.",
+      "Paneer contains milk."
+    ],
+    "ingredients": [
+      {"name": "Quinoa", "quantity": "55", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Paneer", "quantity": "80", "unit": "g", "allergen_tags": ["Milk"], "restriction_tags": ["Dairy products"]},
+      {"name": "Green Peas", "quantity": "35", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tomatoes", "quantity": "40", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cumin Seeds", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Pumpkin Lentil Coconut Rice",
+    "description": "A comforting rice meal with pumpkin, lentils and a light coconut flavor.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/pumpkin-lentil-coconut-rice.jpg",
+    "preparation_time": 15,
+    "cooking_time": 25,
+    "servings": 1,
+    "calories": 395,
+    "protein": 13,
+    "carbohydrates": 66,
+    "fiber": 9,
+    "fat": 10,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Cook rice and lentils separately until tender.",
+      "Peel and cube the pumpkin.",
+      "Heat oil and sauté onion and pumpkin with turmeric.",
+      "Add cooked lentils and light coconut milk.",
+      "Simmer until pumpkin is soft and serve with rice."
+    ],
+    "cooking_tips": [
+      "Use light coconut milk to keep the dish less rich.",
+      "Avoid overcooking pumpkin into a complete puree."
+    ],
+    "ingredients": [
+      {"name": "Steamed Rice", "quantity": "130", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Yellow Moong Dal", "quantity": "35", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Pumpkin", "quantity": "100", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Light Coconut Milk", "quantity": "40", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Onion", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Turmeric Powder", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Green Gram Vegetable Salad Rice",
+    "description": "A light rice meal topped with cooked green gram and crunchy vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/green-gram-vegetable-salad-rice.jpg",
+    "preparation_time": 15,
+    "cooking_time": 20,
+    "servings": 1,
+    "calories": 365,
+    "protein": 15,
+    "carbohydrates": 61,
+    "fiber": 10,
+    "fat": 7,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Cook rice and green gram until tender.",
+      "Chop cucumber, tomato and carrot.",
+      "Mix the cooked green gram with the vegetables.",
+      "Add lemon juice, cumin powder and salt.",
+      "Serve the mixture over warm rice."
+    ],
+    "cooking_tips": [
+      "Cook green gram fully before mixing.",
+      "Keep cucumber raw for a fresh crunch."
+    ],
+    "ingredients": [
+      {"name": "Steamed Rice", "quantity": "130", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Whole Green Gram", "quantity": "60", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cucumber", "quantity": "40", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tomatoes", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Lemon Juice", "quantity": "10", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cumin Powder", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Vegetable Hummus Whole Wheat Wrap",
+    "description": "A whole wheat wrap filled with hummus and fresh crunchy vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/vegetable-hummus-whole-wheat-wrap.jpg",
+    "preparation_time": 15,
+    "cooking_time": 10,
+    "servings": 1,
+    "calories": 380,
+    "protein": 13,
+    "carbohydrates": 57,
+    "fiber": 10,
+    "fat": 11,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": ["Gluten-containing foods"],
+    "instructions": [
+      "Prepare or use ready-made hummus made from cooked chickpeas and tahini.",
+      "Warm the whole wheat wrap on a pan.",
+      "Spread hummus evenly over the wrap.",
+      "Add sliced cucumber, carrot, lettuce and tomato.",
+      "Roll tightly, cut in half and serve."
+    ],
+    "cooking_tips": [
+      "Check ready-made hummus for sesame and other allergens.",
+      "Whole wheat wraps contain gluten."
+    ],
+    "ingredients": [
+      {"name": "Whole Wheat Atta (Wheat)", "quantity": "55", "unit": "g", "allergen_tags": ["Wheat"], "restriction_tags": ["Gluten-containing foods"]},
+      {"name": "Chickpeas", "quantity": "45", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tahini", "quantity": "8", "unit": "g", "allergen_tags": ["Sesame"], "restriction_tags": []},
+      {"name": "Cucumber", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Lettuce", "quantity": "20", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tomatoes", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Lemon Juice", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Carrot Beetroot Millet Pilaf",
+    "description": "A colorful millet pilaf with beetroot, carrot and warming spices.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/carrot-beetroot-millet-pilaf.jpg",
+    "preparation_time": 15,
+    "cooking_time": 25,
+    "servings": 1,
+    "calories": 345,
+    "protein": 9,
+    "carbohydrates": 64,
+    "fiber": 8,
+    "fat": 7,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Rinse millet and drain.",
+      "Grate beetroot and carrot.",
+      "Heat oil and sauté cumin and onion.",
+      "Add the vegetables, millet, turmeric and water.",
+      "Cover and cook until millet is tender."
+    ],
+    "cooking_tips": [
+      "Use gloves when handling beetroot if you want to avoid staining.",
+      "Adjust water according to the millet variety."
+    ],
+    "ingredients": [
+      {"name": "Foxtail Millet", "quantity": "65", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Beetroot", "quantity": "50", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "40", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Onion", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cumin Seeds", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Turmeric Powder", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Mushroom Peas Brown Rice",
+    "description": "A savory brown rice dish with mushrooms, peas and mild herbs.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/mushroom-peas-brown-rice.jpg",
+    "preparation_time": 15,
+    "cooking_time": 25,
+    "servings": 1,
+    "calories": 375,
+    "protein": 12,
+    "carbohydrates": 65,
+    "fiber": 8,
+    "fat": 8,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Cook brown rice until tender.",
+      "Clean and slice mushrooms.",
+      "Heat oil and sauté garlic and onion.",
+      "Add mushrooms and peas and cook until tender.",
+      "Mix in brown rice, pepper and herbs."
+    ],
+    "cooking_tips": [
+      "Cook mushrooms until their released moisture evaporates.",
+      "Use fresh herbs for extra flavor."
+    ],
+    "ingredients": [
+      {"name": "Brown Rice", "quantity": "65", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Mushrooms", "quantity": "70", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Green Peas", "quantity": "35", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Onion", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Garlic", "quantity": "5", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Olive Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Dried Oregano", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Lemon Coriander Vegetable Rice",
+    "description": "A light rice dish flavored with lemon, coriander and mixed vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/lemon-coriander-vegetable-rice.jpg",
+    "preparation_time": 10,
+    "cooking_time": 15,
+    "servings": 1,
+    "calories": 350,
+    "protein": 8,
+    "carbohydrates": 63,
+    "fiber": 6,
+    "fat": 8,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Cook rice and allow it to cool slightly.",
+      "Heat oil and add mustard seeds and curry leaves.",
+      "Add chopped carrot and beans and sauté until tender.",
+      "Add rice, turmeric, lemon juice and chopped coriander.",
+      "Mix gently and serve."
+    ],
+    "cooking_tips": [
+      "Use leftover refrigerated rice only if it has been cooled and stored safely.",
+      "Add lemon juice after turning off the heat."
+    ],
+    "ingredients": [
+      {"name": "Steamed Rice", "quantity": "160", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Green Beans", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Lemon Juice", "quantity": "12", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Coriander Leaves", "quantity": "5", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Mustard Seeds", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Curry Leaves", "quantity": "3", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Turmeric Powder", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Cauliflower Chickpea Curry with Rice",
+    "description": "A mild cauliflower and chickpea curry served with steamed rice.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/cauliflower-chickpea-curry-rice.jpg",
+    "preparation_time": 15,
+    "cooking_time": 25,
+    "servings": 1,
+    "calories": 405,
+    "protein": 15,
+    "carbohydrates": 68,
+    "fiber": 12,
+    "fat": 8,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Cook rice and set aside.",
+      "Cut cauliflower into small florets.",
+      "Heat oil and sauté onion, tomato and ginger.",
+      "Add cauliflower, cooked chickpeas and spices.",
+      "Add water and simmer until cauliflower is tender."
+    ],
+    "cooking_tips": [
+      "Keep cauliflower florets similar in size.",
+      "Use fully cooked chickpeas."
+    ],
+    "ingredients": [
+      {"name": "Steamed Rice", "quantity": "130", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cauliflower", "quantity": "100", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Chickpeas", "quantity": "60", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Onion", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tomatoes", "quantity": "40", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Ginger", "quantity": "3", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Turmeric Powder", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Cabbage Moong Dal Rice Bowl",
+    "description": "A simple balanced meal of moong dal, cabbage and rice.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/cabbage-moong-dal-rice-bowl.jpg",
+    "preparation_time": 10,
+    "cooking_time": 25,
+    "servings": 1,
+    "calories": 370,
+    "protein": 14,
+    "carbohydrates": 65,
+    "fiber": 9,
+    "fat": 7,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Rinse moong dal and cook until soft.",
+      "Cook rice separately.",
+      "Shred cabbage and chop onion.",
+      "Sauté cumin, onion and cabbage with turmeric.",
+      "Add cooked dal, simmer briefly and serve with rice."
+    ],
+    "cooking_tips": [
+      "Avoid overcooking cabbage so it retains some texture.",
+      "Adjust the dal consistency with water."
+    ],
+    "ingredients": [
+      {"name": "Yellow Moong Dal", "quantity": "45", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Steamed Rice", "quantity": "130", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cabbage", "quantity": "60", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Onion", "quantity": "20", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cumin Seeds", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Turmeric Powder", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Grilled Chicken Millet Bowl",
+    "description": "A high-protein lunch bowl with grilled chicken, millet and vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Non-Vegetarian",
+    "image_url": "/images/recipes/grilled-chicken-millet-bowl.jpg",
+    "preparation_time": 15,
+    "cooking_time": 20,
+    "servings": 1,
+    "calories": 430,
+    "protein": 34,
+    "carbohydrates": 48,
+    "fiber": 6,
+    "fat": 11,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Rinse and cook millet until tender.",
+      "Season chicken breast with lemon, pepper and a little salt.",
+      "Grill or pan-cook chicken until its center reaches 74°C.",
+      "Steam broccoli and carrot until tender.",
+      "Slice chicken and serve over millet with vegetables."
+    ],
+    "cooking_tips": [
+      "Use a food thermometer to confirm chicken reaches 74°C internally.",
+      "Keep raw chicken separate from ready-to-eat ingredients."
+    ],
+    "ingredients": [
+      {"name": "Foxtail Millet", "quantity": "60", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Chicken Breast", "quantity": "120", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Broccoli", "quantity": "40", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Lemon Juice", "quantity": "10", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Black Pepper", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Olive Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Egg Spinach Quinoa Lunch Plate",
+    "description": "A nutritious quinoa plate with cooked egg and sautéed spinach.",
+    "category": "Lunch",
+    "dietary_type": "Eggetarian",
+    "image_url": "/images/recipes/egg-spinach-quinoa-lunch-plate.jpg",
+    "preparation_time": 10,
+    "cooking_time": 20,
+    "servings": 1,
+    "calories": 390,
+    "protein": 21,
+    "carbohydrates": 47,
+    "fiber": 6,
+    "fat": 13,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Rinse quinoa and cook until fluffy.",
+      "Boil the egg until fully cooked and slice it.",
+      "Heat oil and sauté garlic and spinach.",
+      "Season spinach with pepper and a little salt.",
+      "Serve spinach and egg over quinoa."
+    ],
+    "cooking_tips": [
+      "Cook eggs until both white and yolk are firm.",
+      "Rinse quinoa before cooking to remove its natural coating."
+    ],
+    "ingredients": [
+      {"name": "Quinoa", "quantity": "55", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Eggs", "quantity": "1", "unit": "piece", "allergen_tags": ["Eggs"], "restriction_tags": []},
+      {"name": "Spinach", "quantity": "60", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Garlic", "quantity": "4", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Olive Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Black Pepper", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Fish Vegetable Brown Rice Plate",
+    "description": "A balanced non-vegetarian lunch with steamed fish, brown rice and vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Non-Vegetarian",
+    "image_url": "/images/recipes/fish-vegetable-brown-rice-plate.jpg",
+    "preparation_time": 15,
+    "cooking_time": 20,
+    "servings": 1,
+    "calories": 420,
+    "protein": 32,
+    "carbohydrates": 50,
+    "fiber": 6,
+    "fat": 10,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Cook brown rice until tender.",
+      "Season fish fillet with lemon, pepper and herbs.",
+      "Steam or bake fish until it reaches 63°C internally and flakes easily.",
+      "Steam beans and carrot.",
+      "Serve fish with brown rice and vegetables."
+    ],
+    "cooking_tips": [
+      "Check fish carefully for bones before cooking.",
+      "Use a thermometer to check the fish reaches 63°C."
+    ],
+    "ingredients": [
+      {"name": "Brown Rice", "quantity": "60", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "White Fish Fillet (Fish)", "quantity": "120", "unit": "g", "allergen_tags": ["Fish"], "restriction_tags": []},
+      {"name": "Green Beans", "quantity": "35", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "35", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Lemon Juice", "quantity": "10", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Olive Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Black Pepper", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  }
+],
+[
+  {
+    "name": "Rajma Quinoa Lunch Bowl",
+    "description": "A protein-rich bowl of kidney beans, quinoa and fresh vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/rajma-quinoa-lunch-bowl.jpg",
+    "preparation_time": 15,
+    "cooking_time": 30,
+    "servings": 1,
+    "calories": 410,
+    "protein": 17,
+    "carbohydrates": 68,
+    "fiber": 13,
+    "fat": 8,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Rinse quinoa and cook until fluffy.",
+      "Soak kidney beans and pressure-cook until completely soft.",
+      "Sauté onion, tomato and ginger with cumin.",
+      "Add cooked kidney beans and simmer with a little water.",
+      "Serve the bean mixture over quinoa."
+    ],
+    "cooking_tips": [
+      "Never use undercooked kidney beans; boil them thoroughly.",
+      "Adjust the curry consistency with water."
+    ],
+    "ingredients": [
+      {"name": "Quinoa", "quantity": "55", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Kidney Beans", "quantity": "80", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Onion", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tomatoes", "quantity": "50", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Ginger", "quantity": "4", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cumin Seeds", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Vegetable Soya Chunk Pulao",
+    "description": "A filling rice pulao with protein-rich soya chunks and vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/vegetable-soya-chunk-pulao.jpg",
+    "preparation_time": 15,
+    "cooking_time": 25,
+    "servings": 1,
+    "calories": 420,
+    "protein": 23,
+    "carbohydrates": 61,
+    "fiber": 9,
+    "fat": 9,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Soak soya chunks in hot water, then drain and squeeze out excess water.",
+      "Rinse rice and set aside.",
+      "Sauté onion, carrot and peas with cumin.",
+      "Add soya chunks, rice, turmeric and water.",
+      "Cover and cook until the rice is tender."
+    ],
+    "cooking_tips": [
+      "Rinse and squeeze soya chunks after soaking to improve texture.",
+      "Soya chunks contain soy."
+    ],
+    "ingredients": [
+      {"name": "Basmati Rice", "quantity": "60", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Soya Chunks", "quantity": "35", "unit": "g", "allergen_tags": ["Soy"], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Green Peas", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Onion", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cumin Seeds", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Turmeric Powder", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Broccoli Lentil Whole Wheat Bowl",
+    "description": "A wholesome lunch combining lentils, broccoli and whole wheat grains.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/broccoli-lentil-whole-wheat-bowl.jpg",
+    "preparation_time": 15,
+    "cooking_time": 25,
+    "servings": 1,
+    "calories": 395,
+    "protein": 19,
+    "carbohydrates": 60,
+    "fiber": 12,
+    "fat": 8,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": ["Gluten-containing foods"],
+    "instructions": [
+      "Cook whole wheat cracked grains until tender.",
+      "Cook lentils separately until soft.",
+      "Steam broccoli until tender-crisp.",
+      "Combine the cooked grains, lentils and broccoli.",
+      "Season with lemon juice, pepper and olive oil."
+    ],
+    "cooking_tips": [
+      "Check the grain packet for cooking time.",
+      "Whole wheat grains contain gluten."
+    ],
+    "ingredients": [
+      {"name": "Broken Wheat (Dalia)", "quantity": "55", "unit": "g", "allergen_tags": ["Wheat"], "restriction_tags": ["Gluten-containing foods"]},
+      {"name": "Red Lentils", "quantity": "40", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Broccoli", "quantity": "70", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Lemon Juice", "quantity": "10", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Olive Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Black Pepper", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Avocado Chickpea Whole Wheat Sandwich",
+    "description": "A filling sandwich with mashed avocado, chickpeas and fresh vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/avocado-chickpea-whole-wheat-sandwich.jpg",
+    "preparation_time": 15,
+    "cooking_time": 5,
+    "servings": 1,
+    "calories": 400,
+    "protein": 15,
+    "carbohydrates": 52,
+    "fiber": 12,
+    "fat": 15,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": ["Gluten-containing foods"],
+    "instructions": [
+      "Mash cooked chickpeas with avocado and lemon juice.",
+      "Add chopped onion, tomato and black pepper.",
+      "Toast whole wheat bread lightly.",
+      "Spread the mixture over one bread slice.",
+      "Cover with the second slice and serve."
+    ],
+    "cooking_tips": [
+      "Use ripe avocado for a creamy filling.",
+      "Whole wheat bread contains gluten."
+    ],
+    "ingredients": [
+      {"name": "Whole Wheat Brown Bread", "quantity": "2", "unit": "slices", "allergen_tags": ["Wheat"], "restriction_tags": ["Gluten-containing foods"]},
+      {"name": "Chickpeas", "quantity": "60", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Avocado", "quantity": "50", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Onion", "quantity": "15", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tomatoes", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Lemon Juice", "quantity": "8", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Vegetable Lentil Millet Khichdi",
+    "description": "A one-pot meal made with millet, lentils and mixed vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/vegetable-lentil-millet-khichdi.jpg",
+    "preparation_time": 15,
+    "cooking_time": 25,
+    "servings": 1,
+    "calories": 370,
+    "protein": 14,
+    "carbohydrates": 64,
+    "fiber": 10,
+    "fat": 7,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Rinse millet and moong dal.",
+      "Chop carrot, beans and peas.",
+      "Heat oil and add cumin and turmeric.",
+      "Add millet, dal, vegetables and water.",
+      "Pressure-cook until everything is soft."
+    ],
+    "cooking_tips": [
+      "Adjust water for a softer or thicker khichdi.",
+      "Rinse grains and lentils before cooking."
+    ],
+    "ingredients": [
+      {"name": "Foxtail Millet", "quantity": "45", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Yellow Moong Dal", "quantity": "35", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Green Beans", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Green Peas", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cumin Seeds", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Turmeric Powder", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Paneer Stuffed Bell Pepper Rice",
+    "description": "Bell peppers stuffed with paneer and vegetables, served with rice.",
+    "category": "Lunch",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/paneer-stuffed-bell-pepper-rice.jpg",
+    "preparation_time": 15,
+    "cooking_time": 25,
+    "servings": 1,
+    "calories": 430,
+    "protein": 21,
+    "carbohydrates": 52,
+    "fiber": 7,
+    "fat": 15,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": ["Dairy products"],
+    "instructions": [
+      "Cook rice and set aside.",
+      "Cut bell pepper in half and remove seeds.",
+      "Crumble paneer and mix with chopped onion and tomato.",
+      "Fill pepper halves with the paneer mixture.",
+      "Bake or cover-cook until the pepper softens and serve with rice."
+    ],
+    "cooking_tips": [
+      "Do not overfill the pepper halves.",
+      "Paneer contains milk."
+    ],
+    "ingredients": [
+      {"name": "Steamed Rice", "quantity": "120", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Paneer", "quantity": "80", "unit": "g", "allergen_tags": ["Milk"], "restriction_tags": ["Dairy products"]},
+      {"name": "Capsicum", "quantity": "100", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Onion", "quantity": "20", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tomatoes", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cumin Powder", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Sweet Corn Spinach Whole Wheat Pasta",
+    "description": "Whole wheat pasta with sweet corn, spinach and a light garlic sauce.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/sweet-corn-spinach-whole-wheat-pasta.jpg",
+    "preparation_time": 10,
+    "cooking_time": 20,
+    "servings": 1,
+    "calories": 405,
+    "protein": 15,
+    "carbohydrates": 68,
+    "fiber": 10,
+    "fat": 9,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": ["Gluten-containing foods"],
+    "instructions": [
+      "Boil whole wheat pasta until tender.",
+      "Heat oil and sauté garlic.",
+      "Add sweet corn and chopped spinach.",
+      "Cook until spinach wilts and corn is heated through.",
+      "Add pasta, pepper and a little pasta water and toss."
+    ],
+    "cooking_tips": [
+      "Avoid overcooking the pasta.",
+      "Whole wheat pasta contains gluten."
+    ],
+    "ingredients": [
+      {"name": "Whole Wheat Pasta", "quantity": "70", "unit": "g", "allergen_tags": ["Wheat"], "restriction_tags": ["Gluten-containing foods"]},
+      {"name": "Sweet Corn", "quantity": "50", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Spinach", "quantity": "50", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Garlic", "quantity": "5", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Olive Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Black Pepper", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Lemon Herb Tofu Millet Salad",
+    "description": "A fresh millet salad with pan-seared tofu and lemon herb dressing.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/lemon-herb-tofu-millet-salad.jpg",
+    "preparation_time": 15,
+    "cooking_time": 20,
+    "servings": 1,
+    "calories": 380,
+    "protein": 20,
+    "carbohydrates": 49,
+    "fiber": 8,
+    "fat": 12,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Cook millet and allow it to cool slightly.",
+      "Cube tofu and pan-sear until lightly golden.",
+      "Chop cucumber, tomato and coriander.",
+      "Mix millet, tofu and vegetables.",
+      "Dress with lemon juice, olive oil and pepper."
+    ],
+    "cooking_tips": [
+      "Pat tofu dry before pan-searing.",
+      "Tofu contains soy."
+    ],
+    "ingredients": [
+      {"name": "Foxtail Millet", "quantity": "55", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tofu", "quantity": "100", "unit": "g", "allergen_tags": ["Soy"], "restriction_tags": []},
+      {"name": "Cucumber", "quantity": "35", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tomatoes", "quantity": "35", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Coriander Leaves", "quantity": "5", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Lemon Juice", "quantity": "10", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Olive Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Chicken Chickpea Brown Rice Bowl",
+    "description": "A protein-packed lunch bowl with chicken, chickpeas and brown rice.",
+    "category": "Lunch",
+    "dietary_type": "Non-Vegetarian",
+    "image_url": "/images/recipes/chicken-chickpea-brown-rice-bowl.jpg",
+    "preparation_time": 15,
+    "cooking_time": 25,
+    "servings": 1,
+    "calories": 470,
+    "protein": 39,
+    "carbohydrates": 56,
+    "fiber": 9,
+    "fat": 11,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Cook brown rice until tender.",
+      "Season chicken with pepper, turmeric and lemon juice.",
+      "Cook chicken thoroughly until its center reaches 74°C.",
+      "Warm cooked chickpeas with chopped tomato and cumin.",
+      "Serve chicken and chickpeas over brown rice."
+    ],
+    "cooking_tips": [
+      "Use a food thermometer to check chicken reaches 74°C.",
+      "Keep raw chicken utensils separate from cooked food."
+    ],
+    "ingredients": [
+      {"name": "Brown Rice", "quantity": "55", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Chicken Breast", "quantity": "110", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Chickpeas", "quantity": "50", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tomatoes", "quantity": "35", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Lemon Juice", "quantity": "10", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cumin Powder", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Olive Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Egg Vegetable Millet Pilaf",
+    "description": "A wholesome millet pilaf topped with cooked egg and vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Eggetarian",
+    "image_url": "/images/recipes/egg-vegetable-millet-pilaf.jpg",
+    "preparation_time": 15,
+    "cooking_time": 25,
+    "servings": 1,
+    "calories": 390,
+    "protein": 18,
+    "carbohydrates": 55,
+    "fiber": 7,
+    "fat": 12,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Rinse and cook millet until tender.",
+      "Boil an egg until fully cooked and chop it.",
+      "Sauté onion, carrot and peas with cumin.",
+      "Add cooked millet and mix gently.",
+      "Top with chopped egg and coriander."
+    ],
+    "cooking_tips": [
+      "Cook eggs until the yolk and white are firm.",
+      "Add the egg at the end to prevent it from breaking apart."
+    ],
+    "ingredients": [
+      {"name": "Foxtail Millet", "quantity": "60", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Eggs", "quantity": "1", "unit": "piece", "allergen_tags": ["Eggs"], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Green Peas", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Onion", "quantity": "20", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cumin Seeds", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Fish Chickpea Vegetable Curry with Rice",
+    "description": "A mild fish curry with chickpeas and vegetables served with rice.",
+    "category": "Lunch",
+    "dietary_type": "Non-Vegetarian",
+    "image_url": "/images/recipes/fish-chickpea-vegetable-curry-rice.jpg",
+    "preparation_time": 15,
+    "cooking_time": 25,
+    "servings": 1,
+    "calories": 440,
+    "protein": 32,
+    "carbohydrates": 58,
+    "fiber": 8,
+    "fat": 10,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Cook rice and set aside.",
+      "Sauté onion, tomato, ginger and turmeric.",
+      "Add cooked chickpeas and a little water.",
+      "Add fish pieces and simmer gently until the fish reaches 63°C and flakes easily.",
+      "Serve the curry with rice."
+    ],
+    "cooking_tips": [
+      "Check fish for bones before cooking.",
+      "Avoid stirring roughly after adding fish."
+    ],
+    "ingredients": [
+      {"name": "Steamed Rice", "quantity": "130", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "White Fish Fillet (Fish)", "quantity": "100", "unit": "g", "allergen_tags": ["Fish"], "restriction_tags": []},
+      {"name": "Chickpeas", "quantity": "45", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Onion", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tomatoes", "quantity": "40", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Ginger", "quantity": "4", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Turmeric Powder", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Vegetable Peanut Brown Rice Bowl",
+    "description": "A crunchy vegetable and brown rice bowl with a peanut dressing.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/vegetable-peanut-brown-rice-bowl.jpg",
+    "preparation_time": 15,
+    "cooking_time": 20,
+    "servings": 1,
+    "calories": 420,
+    "protein": 14,
+    "carbohydrates": 59,
+    "fiber": 9,
+    "fat": 15,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Cook brown rice until tender.",
+      "Steam broccoli and carrot.",
+      "Mix peanut butter with lemon juice and warm water to make a dressing.",
+      "Arrange rice and vegetables in a bowl.",
+      "Drizzle with peanut dressing and serve."
+    ],
+    "cooking_tips": [
+      "Check peanut butter labels for added sugar and salt.",
+      "Peanuts are a major allergen; do not serve to anyone with peanut allergy."
+    ],
+    "ingredients": [
+      {"name": "Brown Rice", "quantity": "60", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Broccoli", "quantity": "50", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "35", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Peanut Butter", "quantity": "15", "unit": "g", "allergen_tags": ["Peanuts"], "restriction_tags": []},
+      {"name": "Lemon Juice", "quantity": "8", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Water", "quantity": "15", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Bottle Gourd Chana Dal Rice",
+    "description": "A home-style bottle gourd and chana dal curry served with steamed rice.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/bottle-gourd-chana-dal-rice.jpg",
+    "preparation_time": 15,
+    "cooking_time": 30,
+    "servings": 1,
+    "calories": 380,
+    "protein": 15,
+    "carbohydrates": 66,
+    "fiber": 10,
+    "fat": 7,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Soak chana dal and cook until tender.",
+      "Peel and cube bottle gourd.",
+      "Sauté onion, tomato, cumin and turmeric.",
+      "Add bottle gourd, cooked dal and water.",
+      "Simmer until the gourd is soft and serve with rice."
+    ],
+    "cooking_tips": [
+      "Taste bottle gourd before cooking; discard it if it is bitter.",
+      "Do not overcook the dal into a paste."
+    ],
+    "ingredients": [
+      {"name": "Steamed Rice", "quantity": "130", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Chana Dal", "quantity": "45", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Bottle Gourd", "quantity": "100", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Onion", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tomatoes", "quantity": "35", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cumin Seeds", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Turmeric Powder", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Vegetable Amaranth Rice Bowl",
+    "description": "A simple rice bowl with amaranth leaves and mixed vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/vegetable-amaranth-rice-bowl.jpg",
+    "preparation_time": 10,
+    "cooking_time": 20,
+    "servings": 1,
+    "calories": 350,
+    "protein": 9,
+    "carbohydrates": 62,
+    "fiber": 8,
+    "fat": 7,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Cook rice and set aside.",
+      "Wash and chop amaranth leaves.",
+      "Sauté garlic and onion in oil.",
+      "Add leaves, carrot and peas and cook until tender.",
+      "Serve the vegetable mixture over rice."
+    ],
+    "cooking_tips": [
+      "Wash leafy vegetables thoroughly.",
+      "Cook amaranth leaves until fully wilted."
+    ],
+    "ingredients": [
+      {"name": "Steamed Rice", "quantity": "150", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Amaranth Leaves", "quantity": "60", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Green Peas", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Onion", "quantity": "20", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Garlic", "quantity": "4", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Chicken Vegetable Whole Wheat Pasta",
+    "description": "A balanced pasta lunch with chicken breast and colorful vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Non-Vegetarian",
+    "image_url": "/images/recipes/chicken-vegetable-whole-wheat-pasta.jpg",
+    "preparation_time": 15,
+    "cooking_time": 20,
+    "servings": 1,
+    "calories": 450,
+    "protein": 35,
+    "carbohydrates": 58,
+    "fiber": 9,
+    "fat": 10,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": ["Gluten-containing foods"],
+    "instructions": [
+      "Boil whole wheat pasta until tender.",
+      "Cut chicken into small pieces.",
+      "Cook chicken in a pan until its center reaches 74°C.",
+      "Add carrot, capsicum and tomato and cook until tender.",
+      "Mix in pasta, herbs and a little pasta water."
+    ],
+    "cooking_tips": [
+      "Check chicken reaches 74°C internally.",
+      "Whole wheat pasta contains gluten."
+    ],
+    "ingredients": [
+      {"name": "Whole Wheat Pasta", "quantity": "65", "unit": "g", "allergen_tags": ["Wheat"], "restriction_tags": ["Gluten-containing foods"]},
+      {"name": "Chicken Breast", "quantity": "110", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Capsicum", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tomatoes", "quantity": "35", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Olive Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Dried Oregano", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Eggplant Lentil Brown Rice Bowl",
+    "description": "A fiber-rich lunch with soft eggplant, lentils and brown rice.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/eggplant-lentil-brown-rice-bowl.jpg",
+    "preparation_time": 15,
+    "cooking_time": 25,
+    "servings": 1,
+    "calories": 395,
+    "protein": 16,
+    "carbohydrates": 65,
+    "fiber": 12,
+    "fat": 8,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Cook brown rice and lentils separately.",
+      "Cube eggplant and chop tomato.",
+      "Sauté onion and garlic in oil.",
+      "Add eggplant, tomato and spices and cook until soft.",
+      "Stir in lentils and serve with brown rice."
+    ],
+    "cooking_tips": [
+      "Cut eggplant into even cubes.",
+      "Cook lentils until tender before adding them."
+    ],
+    "ingredients": [
+      {"name": "Brown Rice", "quantity": "55", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Red Lentils", "quantity": "45", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Eggplant", "quantity": "90", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tomatoes", "quantity": "40", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Onion", "quantity": "20", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Garlic", "quantity": "4", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Paneer Vegetable Barley Bowl",
+    "description": "A vegetarian grain bowl with paneer and cooked vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/paneer-vegetable-barley-bowl.jpg",
+    "preparation_time": 15,
+    "cooking_time": 30,
+    "servings": 1,
+    "calories": 440,
+    "protein": 22,
+    "carbohydrates": 59,
+    "fiber": 9,
+    "fat": 14,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": ["Dairy products", "Gluten-containing foods"],
+    "instructions": [
+      "Rinse and cook pearl barley until tender.",
+      "Cut paneer into cubes.",
+      "Sauté carrot, peas and capsicum.",
+      "Add paneer and cook gently until warmed through.",
+      "Serve the paneer and vegetables over barley."
+    ],
+    "cooking_tips": [
+      "Barley contains gluten.",
+      "Paneer contains milk."
+    ],
+    "ingredients": [
+      {"name": "Pearl Barley", "quantity": "55", "unit": "g", "allergen_tags": [], "restriction_tags": ["Gluten-containing foods"]},
+      {"name": "Paneer", "quantity": "80", "unit": "g", "allergen_tags": ["Milk"], "restriction_tags": ["Dairy products"]},
+      {"name": "Carrot", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Green Peas", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Capsicum", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Olive Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Prawn Vegetable Rice Stir Fry",
+    "description": "A quick seafood lunch with prawns, rice and crunchy vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Non-Vegetarian",
+    "image_url": "/images/recipes/prawn-vegetable-rice-stir-fry.jpg",
+    "preparation_time": 15,
+    "cooking_time": 15,
+    "servings": 1,
+    "calories": 405,
+    "protein": 29,
+    "carbohydrates": 55,
+    "fiber": 5,
+    "fat": 9,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Cook rice and allow it to cool slightly.",
+      "Clean and devein prawns.",
+      "Heat oil and sauté garlic, carrot and capsicum.",
+      "Add prawns and cook until opaque and firm.",
+      "Add rice, pepper and lemon juice and toss."
+    ],
+    "cooking_tips": [
+      "Cook prawns thoroughly until opaque and firm.",
+      "Prawns are crustacean shellfish and a major allergen."
+    ],
+    "ingredients": [
+      {"name": "Steamed Rice", "quantity": "150", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Prawns", "quantity": "100", "unit": "g", "allergen_tags": ["Crustaceans"], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Capsicum", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Garlic", "quantity": "5", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Lemon Juice", "quantity": "8", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Moong Sprout Vegetable Whole Wheat Bowl",
+    "description": "A hearty whole wheat bowl with cooked moong sprouts and vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/moong-sprout-vegetable-whole-wheat-bowl.jpg",
+    "preparation_time": 15,
+    "cooking_time": 15,
+    "servings": 1,
+    "calories": 365,
+    "protein": 15,
+    "carbohydrates": 60,
+    "fiber": 11,
+    "fat": 7,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": ["Gluten-containing foods"],
+    "instructions": [
+      "Cook whole wheat grains until tender.",
+      "Steam moong sprouts until thoroughly cooked.",
+      "Chop cucumber, tomato and carrot.",
+      "Mix cooked sprouts with the vegetables and lemon juice.",
+      "Serve over the cooked whole wheat grains."
+    ],
+    "cooking_tips": [
+      "Cook sprouts thoroughly rather than eating them raw.",
+      "Whole wheat grains contain gluten."
+    ],
+    "ingredients": [
+      {"name": "Broken Wheat (Dalia)", "quantity": "55", "unit": "g", "allergen_tags": ["Wheat"], "restriction_tags": ["Gluten-containing foods"]},
+      {"name": "Moong Sprouts", "quantity": "70", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cucumber", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tomatoes", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Lemon Juice", "quantity": "8", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Chicken Vegetable Millet Khichdi",
+    "description": "A one-pot lunch combining millet, chicken and vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Non-Vegetarian",
+    "image_url": "/images/recipes/chicken-vegetable-millet-khichdi.jpg",
+    "preparation_time": 15,
+    "cooking_time": 25,
+    "servings": 1,
+    "calories": 425,
+    "protein": 34,
+    "carbohydrates": 52,
+    "fiber": 7,
+    "fat": 10,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Rinse millet and moong dal.",
+      "Cut chicken into small pieces.",
+      "Sauté onion and carrot with cumin.",
+      "Add chicken and cook until the outside is no longer raw.",
+      "Add millet, dal, water and turmeric and cook until millet is soft and chicken reaches 74°C."
+    ],
+    "cooking_tips": [
+      "Check the thickest chicken piece reaches 74°C internally.",
+      "Add extra water if a softer khichdi is preferred."
+    ],
+    "ingredients": [
+      {"name": "Foxtail Millet", "quantity": "50", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Yellow Moong Dal", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Chicken Breast", "quantity": "100", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Onion", "quantity": "20", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cumin Seeds", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Turmeric Powder", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Vegetable Oats Chickpea Patties with Rice",
+    "description": "Oats and chickpea patties served with rice and a fresh vegetable side.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/vegetable-oats-chickpea-patties-rice.jpg",
+    "preparation_time": 20,
+    "cooking_time": 15,
+    "servings": 1,
+    "calories": 405,
+    "protein": 16,
+    "carbohydrates": 62,
+    "fiber": 11,
+    "fat": 10,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Mash cooked chickpeas in a bowl.",
+      "Add rolled oats, grated carrot and chopped onion.",
+      "Season and shape the mixture into small patties.",
+      "Pan-cook with a little oil until both sides are golden and the center is hot.",
+      "Serve with steamed rice and cucumber."
+    ],
+    "cooking_tips": [
+      "Use certified gluten-free oats if gluten avoidance is required.",
+      "Chill the mixture briefly if the patties are difficult to shape."
+    ],
+    "ingredients": [
+      {"name": "Rolled Oats", "quantity": "35", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Chickpeas", "quantity": "55", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Onion", "quantity": "15", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Steamed Rice", "quantity": "120", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cucumber", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Vegetable Tofu Rice Noodle Bowl",
+    "description": "A light rice noodle bowl with tofu and stir-fried vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/vegetable-tofu-rice-noodle-bowl.jpg",
+    "preparation_time": 15,
+    "cooking_time": 15,
+    "servings": 1,
+    "calories": 390,
+    "protein": 18,
+    "carbohydrates": 59,
+    "fiber": 6,
+    "fat": 10,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Prepare rice noodles according to packet instructions.",
+      "Cube tofu and pat dry.",
+      "Stir-fry carrot, capsicum and cabbage.",
+      "Add tofu and cook until warmed through.",
+      "Toss with rice noodles, lemon juice and pepper."
+    ],
+    "cooking_tips": [
+      "Do not over-soak rice noodles.",
+      "Tofu contains soy; check packaged noodles for cross-contact warnings."
+    ],
+    "ingredients": [
+      {"name": "Rice Noodles", "quantity": "65", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tofu", "quantity": "90", "unit": "g", "allergen_tags": ["Soy"], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Capsicum", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cabbage", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Lemon Juice", "quantity": "8", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Turkey Vegetable Brown Rice Bowl",
+    "description": "A lean poultry lunch bowl with brown rice and sautéed vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Non-Vegetarian",
+    "image_url": "/images/recipes/turkey-vegetable-brown-rice-bowl.jpg",
+    "preparation_time": 15,
+    "cooking_time": 25,
+    "servings": 1,
+    "calories": 430,
+    "protein": 35,
+    "carbohydrates": 51,
+    "fiber": 6,
+    "fat": 11,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Cook brown rice until tender.",
+      "Season turkey mince with pepper and herbs.",
+      "Cook turkey thoroughly until its center reaches 74°C.",
+      "Sauté carrot, beans and capsicum.",
+      "Serve turkey and vegetables over brown rice."
+    ],
+    "cooking_tips": [
+      "Use a thermometer to confirm ground turkey reaches 74°C.",
+      "Keep raw poultry separate from other ingredients."
+    ],
+    "ingredients": [
+      {"name": "Brown Rice", "quantity": "60", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Turkey Mince", "quantity": "110", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Green Beans", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Capsicum", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Olive Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Black Pepper", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Paneer Spinach Whole Wheat Couscous Plate",
+    "description": "A vegetarian plate with paneer, spinach and a small portion of couscous.",
+    "category": "Lunch",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/paneer-spinach-whole-wheat-couscous-plate.jpg",
+    "preparation_time": 10,
+    "cooking_time": 15,
+    "servings": 1,
+    "calories": 430,
+    "protein": 22,
+    "carbohydrates": 55,
+    "fiber": 7,
+    "fat": 14,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": ["Dairy products", "Gluten-containing foods"],
+    "instructions": [
+      "Prepare couscous according to packet instructions.",
+      "Cube paneer and chop spinach.",
+      "Sauté garlic and spinach in a little oil.",
+      "Add paneer and cook gently until warmed through.",
+      "Serve the paneer spinach mixture with couscous."
+    ],
+    "cooking_tips": [
+      "Couscous contains wheat and gluten.",
+      "Paneer contains milk."
+    ],
+    "ingredients": [
+      {"name": "Couscous", "quantity": "55", "unit": "g", "allergen_tags": ["Wheat"], "restriction_tags": ["Gluten-containing foods"]},
+      {"name": "Paneer", "quantity": "80", "unit": "g", "allergen_tags": ["Milk"], "restriction_tags": ["Dairy products"]},
+      {"name": "Spinach", "quantity": "60", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Garlic", "quantity": "4", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Olive Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  }
+],
+[
+  {
+    "name": "Vegetable Rajma Millet Bowl",
+    "description": "A nutritious millet bowl served with kidney bean curry and vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/vegetable-rajma-millet-bowl.jpg",
+    "preparation_time": 15,
+    "cooking_time": 30,
+    "servings": 1,
+    "calories": 405,
+    "protein": 16,
+    "carbohydrates": 67,
+    "fiber": 12,
+    "fat": 8,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Rinse millet and cook until tender.",
+      "Soak kidney beans and pressure-cook until completely soft.",
+      "Sauté onion, tomato and cumin in oil.",
+      "Add cooked kidney beans and simmer with turmeric and water.",
+      "Serve the curry over millet with chopped coriander."
+    ],
+    "cooking_tips": [
+      "Kidney beans must be thoroughly cooked before serving.",
+      "Adjust the curry consistency with water."
+    ],
+    "ingredients": [
+      {"name": "Foxtail Millet", "quantity": "60", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Kidney Beans", "quantity": "70", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Onion", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tomatoes", "quantity": "40", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cumin Seeds", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Turmeric Powder", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Vegetable Paneer Brown Rice Salad",
+    "description": "A balanced vegetarian rice salad with paneer and fresh vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/vegetable-paneer-brown-rice-salad.jpg",
+    "preparation_time": 15,
+    "cooking_time": 20,
+    "servings": 1,
+    "calories": 420,
+    "protein": 21,
+    "carbohydrates": 53,
+    "fiber": 7,
+    "fat": 14,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": ["Dairy products"],
+    "instructions": [
+      "Cook brown rice until tender and allow it to cool slightly.",
+      "Cut paneer into small cubes and lightly pan-sear.",
+      "Chop cucumber, tomato and capsicum.",
+      "Combine rice, paneer and vegetables.",
+      "Add lemon juice, pepper and coriander before serving."
+    ],
+    "cooking_tips": [
+      "Use fresh paneer and avoid over-frying.",
+      "Paneer contains milk."
+    ],
+    "ingredients": [
+      {"name": "Brown Rice", "quantity": "60", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Paneer", "quantity": "75", "unit": "g", "allergen_tags": ["Milk"], "restriction_tags": ["Dairy products"]},
+      {"name": "Cucumber", "quantity": "35", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tomatoes", "quantity": "35", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Capsicum", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Lemon Juice", "quantity": "8", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Coriander Leaves", "quantity": "5", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Chicken Spinach Quinoa Salad",
+    "description": "A protein-rich quinoa salad with cooked chicken and fresh spinach.",
+    "category": "Lunch",
+    "dietary_type": "Non-Vegetarian",
+    "image_url": "/images/recipes/chicken-spinach-quinoa-salad.jpg",
+    "preparation_time": 15,
+    "cooking_time": 20,
+    "servings": 1,
+    "calories": 420,
+    "protein": 36,
+    "carbohydrates": 43,
+    "fiber": 6,
+    "fat": 11,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Rinse quinoa and cook until fluffy.",
+      "Season chicken breast with lemon juice and pepper.",
+      "Pan-cook chicken until the center reaches 74°C.",
+      "Wash and chop spinach and cucumber.",
+      "Combine quinoa, spinach, cucumber and sliced cooked chicken."
+    ],
+    "cooking_tips": [
+      "Use a food thermometer to confirm chicken reaches 74°C internally.",
+      "Keep raw chicken separate from salad ingredients."
+    ],
+    "ingredients": [
+      {"name": "Quinoa", "quantity": "55", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Chicken Breast", "quantity": "110", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Spinach", "quantity": "40", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cucumber", "quantity": "35", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Lemon Juice", "quantity": "10", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Olive Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Black Pepper", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Egg Vegetable Brown Rice Bowl",
+    "description": "A simple egg-based lunch with brown rice and sautéed vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Eggetarian",
+    "image_url": "/images/recipes/egg-vegetable-brown-rice-bowl.jpg",
+    "preparation_time": 10,
+    "cooking_time": 20,
+    "servings": 1,
+    "calories": 390,
+    "protein": 19,
+    "carbohydrates": 54,
+    "fiber": 6,
+    "fat": 12,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Cook brown rice until tender.",
+      "Scramble eggs in a lightly oiled pan until fully cooked.",
+      "Sauté carrot, peas and capsicum.",
+      "Add the cooked rice and mix with the vegetables.",
+      "Top with scrambled eggs and serve warm."
+    ],
+    "cooking_tips": [
+      "Cook eggs thoroughly before serving.",
+      "Add pepper and coriander for extra flavor."
+    ],
+    "ingredients": [
+      {"name": "Brown Rice", "quantity": "60", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Eggs", "quantity": "2", "unit": "piece", "allergen_tags": ["Eggs"], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Green Peas", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Capsicum", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Sunflower Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Black Pepper", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Fish Vegetable Quinoa Bowl",
+    "description": "A light seafood lunch featuring quinoa, steamed fish and vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Non-Vegetarian",
+    "image_url": "/images/recipes/fish-vegetable-quinoa-bowl.jpg",
+    "preparation_time": 15,
+    "cooking_time": 20,
+    "servings": 1,
+    "calories": 400,
+    "protein": 31,
+    "carbohydrates": 45,
+    "fiber": 6,
+    "fat": 10,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Rinse quinoa and cook until fluffy.",
+      "Season fish with lemon juice and black pepper.",
+      "Steam or bake fish until it reaches 63°C internally and flakes easily.",
+      "Steam broccoli and carrot.",
+      "Serve fish and vegetables over quinoa."
+    ],
+    "cooking_tips": [
+      "Check fish for bones before cooking.",
+      "Use a thermometer to confirm the fish reaches 63°C."
+    ],
+    "ingredients": [
+      {"name": "Quinoa", "quantity": "55", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "White Fish Fillet (Fish)", "quantity": "110", "unit": "g", "allergen_tags": ["Fish"], "restriction_tags": []},
+      {"name": "Broccoli", "quantity": "40", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Lemon Juice", "quantity": "10", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Olive Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Black Pepper", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Vegetable Chickpea Millet Stuffed Tomatoes",
+    "description": "Baked tomatoes filled with millet, chickpeas and chopped vegetables.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/vegetable-chickpea-millet-stuffed-tomatoes.jpg",
+    "preparation_time": 20,
+    "cooking_time": 25,
+    "servings": 1,
+    "calories": 375,
+    "protein": 14,
+    "carbohydrates": 62,
+    "fiber": 11,
+    "fat": 8,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Cook millet until tender.",
+      "Cut the tops off large tomatoes and scoop out some of the pulp.",
+      "Mix cooked millet with chickpeas, carrot and chopped tomato pulp.",
+      "Fill the tomatoes with the mixture.",
+      "Bake until the tomatoes soften and the filling is hot."
+    ],
+    "cooking_tips": [
+      "Choose firm, large tomatoes for easier stuffing.",
+      "Do not overbake or the tomatoes may collapse."
+    ],
+    "ingredients": [
+      {"name": "Foxtail Millet", "quantity": "50", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Chickpeas", "quantity": "55", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Tomatoes", "quantity": "150", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Onion", "quantity": "15", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Olive Oil", "quantity": "5", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cumin Powder", "quantity": "1", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  },
+  {
+    "name": "Vegetable Lentil Rice Paper Rolls",
+    "description": "Fresh rice paper rolls filled with vegetables and cooked lentils.",
+    "category": "Lunch",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/vegetable-lentil-rice-paper-rolls.jpg",
+    "preparation_time": 20,
+    "cooking_time": 15,
+    "servings": 1,
+    "calories": 350,
+    "protein": 13,
+    "carbohydrates": 57,
+    "fiber": 9,
+    "fat": 7,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Cook lentils until soft and drain well.",
+      "Slice cucumber, carrot and capsicum into thin strips.",
+      "Dip rice paper sheets briefly in warm water.",
+      "Place lentils and vegetables in the center of each sheet.",
+      "Fold the sides and roll tightly before serving."
+    ],
+    "cooking_tips": [
+      "Do not soak rice paper for too long.",
+      "Allow lentils to cool before filling the rolls."
+    ],
+    "ingredients": [
+      {"name": "Rice Paper Sheets", "quantity": "3", "unit": "piece", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Red Lentils", "quantity": "45", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Cucumber", "quantity": "35", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Carrot", "quantity": "30", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Capsicum", "quantity": "25", "unit": "g", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Lemon Juice", "quantity": "8", "unit": "ml", "allergen_tags": [], "restriction_tags": []},
+      {"name": "Coriander Leaves", "quantity": "5", "unit": "g", "allergen_tags": [], "restriction_tags": []}
+    ]
+  }
+]
+]

@@ -1,0 +1,287 @@
+{
+  "info": {
+    "_postman_id": "mealmate-day11-collection-2026",
+    "name": "MealMate - Day 11 Personalized Health Tips & Smart Recommendations API",
+    "description": "Comprehensive Postman collection for Day 11 Personalized Health Tips, Goal-Based Recommendations, Allergy-Safe Recipe Suggestions, Hydration Guidance, Physical Activity Suggestions, Daily & Weekly Insights, and Tip Bookmarking with Feedback.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Authentication",
+      "item": [
+        {
+          "name": "Login Test User",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"day4test@mealmate.app\",\n  \"password\": \"TestPass2026!\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/auth/login",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "auth", "login"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "1. Personalized Health Tips",
+      "item": [
+        {
+          "name": "Get Personalized Health Tips",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health-tips/personalized",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health-tips", "personalized"]
+            }
+          }
+        },
+        {
+          "name": "Filter Tips by Category (Nutrition)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health-tips/category/Nutrition",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health-tips", "category", "Nutrition"]
+            }
+          }
+        },
+        {
+          "name": "Filter Tips by Category (Hydration)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health-tips/category/Hydration",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health-tips", "category", "Hydration"]
+            }
+          }
+        },
+        {
+          "name": "Filter Tips by Category (Physical Activity)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health-tips/category/Physical%20Activity",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health-tips", "category", "Physical%20Activity"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "2. Goal-Based Recommendations",
+      "item": [
+        {
+          "name": "Get Goal-Based Lifestyle Recommendations",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health-tips/goals",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health-tips", "goals"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "3. Personalized Recipe Recommendations",
+      "item": [
+        {
+          "name": "Get Allergy-Safe Personalized Recipes",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health-tips/recipes?limit=6",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health-tips", "recipes"],
+              "query": [
+                {
+                  "key": "limit",
+                  "value": "6"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Filtered Recipes by Meal Type (Lunch)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health-tips/recipes?category=Lunch&limit=6",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health-tips", "recipes"],
+              "query": [
+                {
+                  "key": "category",
+                  "value": "Lunch"
+                },
+                {
+                  "key": "limit",
+                  "value": "6"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "4. Hydration & Physical Activity",
+      "item": [
+        {
+          "name": "Get Hydration Guidance",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health-tips/hydration",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health-tips", "hydration"]
+            }
+          }
+        },
+        {
+          "name": "Get Physical Activity Suggestions",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health-tips/activity",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health-tips", "activity"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "5. Daily & Weekly Insights",
+      "item": [
+        {
+          "name": "Get Daily Health Insights",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health-tips/insights/daily",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health-tips", "insights", "daily"]
+            }
+          }
+        },
+        {
+          "name": "Get 7-Day Weekly Health Insights",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health-tips/insights/weekly",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health-tips", "insights", "weekly"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "6. Saved Tips & Feedback",
+      "item": [
+        {
+          "name": "Get All Saved Tips",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health-tips/saved",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health-tips", "saved"]
+            }
+          }
+        },
+        {
+          "name": "Save a Health Tip",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"health_tip_id\": 1\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/health-tips/saved",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health-tips", "saved"]
+            }
+          }
+        },
+        {
+          "name": "Submit Tip Feedback (Helpful / Not Helpful)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"health_tip_id\": 1,\n  \"is_helpful\": true,\n  \"feedback_text\": \"Very helpful and practical recommendation.\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/health-tips/feedback",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health-tips", "feedback"]
+            }
+          }
+        },
+        {
+          "name": "Remove a Saved Tip",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health-tips/saved/1",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health-tips", "saved", "1"]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000",
+      "type": "string"
+    }
+  ]
+}

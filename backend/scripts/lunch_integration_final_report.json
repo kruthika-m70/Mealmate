@@ -1,0 +1,594 @@
+{
+  "timestamp": "2026-11-20T08:05:53.277Z",
+  "sourceDir": "D:/sl",
+  "targetDir": "D:\\MealMate\\frontend\\public\\images\\recipes\\lunch",
+  "totalLunchRecipes": 128,
+  "previouslyValidOriginalRecipes": 69,
+  "recipe361AlreadyValid": 1,
+  "newlyIntegratedRecipes": 58,
+  "totalValidOnDiskNow": 128,
+  "totalMissingNow": 0,
+  "missingDetails": [],
+  "integratedDetails": [
+    {
+      "recipeId": 324,
+      "recipeName": "Paneer Tikka Masala Rice Bowl",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "Broccoli Paneer Baked Rice.jpg",
+      "targetFile": "recipe_324.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_324.jpg",
+      "fileSizeBytes": 36990,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 325,
+      "recipeName": "Palak Corn Brown Rice Pulao",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "Palak Corn Cheese Rice Bowl.jpg",
+      "targetFile": "recipe_325.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_325.jpg",
+      "fileSizeBytes": 50590,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 326,
+      "recipeName": "Methi Matar Malai with Phulka",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "Mushroom Peas Whole Wheat Casserole.jpg",
+      "targetFile": "recipe_326.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_326.jpg",
+      "fileSizeBytes": 43942,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 327,
+      "recipeName": "Punjabi Kadhi Pakora with Steamed Rice",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "Vegetable Cheese Millet Patties with Curry.jpg",
+      "targetFile": "recipe_327.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_327.jpg",
+      "fileSizeBytes": 55639,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 328,
+      "recipeName": "Dal Makhani with Jeera Rice",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "Paneer Lentil Whole Wheat Bowl.jpg",
+      "targetFile": "recipe_328.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_328.jpg",
+      "fileSizeBytes": 32587,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 329,
+      "recipeName": "Kashmiri Dum Aloo with Roti",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "Lentil Sweet Potato Rice Bowl.jpg",
+      "targetFile": "recipe_329.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_329.jpg",
+      "fileSizeBytes": 101408,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 330,
+      "recipeName": "Bhindi Do Pyaza with Multigrain Roti",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "Crispy Baked Okra Chips.jpg",
+      "targetFile": "recipe_330.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_330.jpg",
+      "fileSizeBytes": 103084,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 331,
+      "recipeName": "Aloo Gobi Matar with Whole Wheat Roti",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "mushroom n pea risotto.jpg",
+      "targetFile": "recipe_331.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_331.jpg",
+      "fileSizeBytes": 60925,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 332,
+      "recipeName": "Baingan Bharta with Bajra Roti",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "Stuffed Eggplant with Lentil Filling.jpg",
+      "targetFile": "recipe_332.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_332.jpg",
+      "fileSizeBytes": 72366,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 333,
+      "recipeName": "Lauki Chana Dal with Steamed Rice",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "Chickpea Sweet Potato Coconut Stew.jpg",
+      "targetFile": "recipe_333.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_333.jpg",
+      "fileSizeBytes": 144149,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 334,
+      "recipeName": "Vegetable Kolhapuri with Chapati",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "Vegetable Paneer Coconut Stew.jpg",
+      "targetFile": "recipe_334.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_334.jpg",
+      "fileSizeBytes": 51859,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 335,
+      "recipeName": "Kadhai Paneer with Tandoori Roti",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "mushroom paneer pulao.jpg",
+      "targetFile": "recipe_335.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_335.jpg",
+      "fileSizeBytes": 107328,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 336,
+      "recipeName": "Rajma Masala Bowl with Cucumber Salad",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "Black Bean Quinoa Stuffed Zucchini.jpg",
+      "targetFile": "recipe_336.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_336.jpg",
+      "fileSizeBytes": 45583,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 337,
+      "recipeName": "Gujarati Kadhi with Khichdi",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "veg millet curd rice.jpg",
+      "targetFile": "recipe_337.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_337.jpg",
+      "fileSizeBytes": 29353,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 338,
+      "recipeName": "Rajasthani Gatta Curry with Rice",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "Vegetable Red Lentil Curry with Quinoa.jpg",
+      "targetFile": "recipe_338.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_338.jpg",
+      "fileSizeBytes": 1184240,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 339,
+      "recipeName": "Sarson Ka Saag with Makki Roti",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "Baked Spinach Cheese Croquettes.png",
+      "targetFile": "recipe_339.png",
+      "targetUrl": "/images/recipes/lunch/recipe_339.png",
+      "fileSizeBytes": 183344,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 340,
+      "recipeName": "Sindhi Sai Bhaji with Steamed Rice",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "Paneer Spinach Millet Casserole.jpg",
+      "targetFile": "recipe_340.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_340.jpg",
+      "fileSizeBytes": 15101,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 341,
+      "recipeName": "Chana Saag Curry with Brown Rice",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "Chickpea Spinach Millet Pilaf.jpg",
+      "targetFile": "recipe_341.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_341.jpg",
+      "fileSizeBytes": 93751,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 342,
+      "recipeName": "Vegetable Biryani with Mint Raita",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "Vegetable Halloumi Grain Bowl.jpg",
+      "targetFile": "recipe_342.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_342.jpg",
+      "fileSizeBytes": 124757,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 343,
+      "recipeName": "Mor Kuzhambu with Red Rice",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "Mushroom Peas Yogurt Curry.jpg",
+      "targetFile": "recipe_343.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_343.jpg",
+      "fileSizeBytes": 58422,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 344,
+      "recipeName": "Avial with Brown Rice",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "Vegetable Cottage Cheese Stuffed Zucchini.jpg",
+      "targetFile": "recipe_344.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_344.jpg",
+      "fileSizeBytes": 60744,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 345,
+      "recipeName": "Kootu Curry with Steamed Rice",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "Vegan Lentil Stuffed Bell Peppers.jpg",
+      "targetFile": "recipe_345.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_345.jpg",
+      "fileSizeBytes": 36015,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 346,
+      "recipeName": "Paneer Bhurji Wrap with Salad",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "veg  cheese wrap.jpg",
+      "targetFile": "recipe_346.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_346.jpg",
+      "fileSizeBytes": 53335,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 347,
+      "recipeName": "Vegetable Jalfrezi with Quinoa",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "Vegetable Buckwheat Noodle Stir Fry.jpg",
+      "targetFile": "recipe_347.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_347.jpg",
+      "fileSizeBytes": 122134,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 348,
+      "recipeName": "Beetroot Paneer Curry with Roti",
+      "dietaryType": "Vegetarian",
+      "sourceFile": "Vegan Beetroot Lentil Patties.jpg",
+      "targetFile": "recipe_348.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_348.jpg",
+      "fileSizeBytes": 69389,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 349,
+      "recipeName": "Spiced Chickpea Quinoa Salad Bowl",
+      "dietaryType": "Vegan",
+      "sourceFile": "Roasted Pumpkin Chickpea Salad.jpg",
+      "targetFile": "recipe_349.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_349.jpg",
+      "fileSizeBytes": 56096,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 350,
+      "recipeName": "Tofu Broccoli Brown Rice Stir-Fry",
+      "dietaryType": "Vegan",
+      "sourceFile": "Tofu Broccoli Brown Rice Bowl.jpg",
+      "targetFile": "recipe_350.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_350.jpg",
+      "fileSizeBytes": 44740,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 351,
+      "recipeName": "Yellow Pumpkin Sambar with Red Rice",
+      "dietaryType": "Vegan",
+      "sourceFile": "Vegan Pumpkin Chickpea Curry.jpg",
+      "targetFile": "recipe_351.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_351.jpg",
+      "fileSizeBytes": 73025,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 352,
+      "recipeName": "Black Bean Burrito Bowl with Guacamole",
+      "dietaryType": "Vegan",
+      "sourceFile": "Quinoa Black Bean Vegetable Bowl.jpg",
+      "targetFile": "recipe_352.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_352.jpg",
+      "fileSizeBytes": 159733,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 353,
+      "recipeName": "Thai Green Vegetable Curry with Jasmine Rice",
+      "dietaryType": "Vegan",
+      "sourceFile": "Tofu Coconut Vegetable Stew.jpg",
+      "targetFile": "recipe_353.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_353.jpg",
+      "fileSizeBytes": 14226,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 354,
+      "recipeName": "Lemon Coriander Quinoa Bowl",
+      "dietaryType": "Vegan",
+      "sourceFile": "Edamame Vegetable Quinoa Salad.jpg",
+      "targetFile": "recipe_354.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_354.jpg",
+      "fileSizeBytes": 176719,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 355,
+      "recipeName": "Vegetable Dalia Pulao",
+      "dietaryType": "Vegan",
+      "sourceFile": "Vegan Cauliflower Peas Pulao.jpg",
+      "targetFile": "recipe_355.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_355.jpg",
+      "fileSizeBytes": 68117,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 356,
+      "recipeName": "Red Kidney Bean Lentil Bowl",
+      "dietaryType": "Vegan",
+      "sourceFile": "Red Kidney Bean Millet Casserole.jpg",
+      "targetFile": "recipe_356.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_356.jpg",
+      "fileSizeBytes": 81095,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 357,
+      "recipeName": "Lentil Vegetable Shepherd's Pie",
+      "dietaryType": "Vegan",
+      "sourceFile": "Lentil Mushroom Shepherd's Pie.jpg",
+      "targetFile": "recipe_357.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_357.jpg",
+      "fileSizeBytes": 69747,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 358,
+      "recipeName": "Sweet Potato Black Bean Skillet",
+      "dietaryType": "Vegan",
+      "sourceFile": "Black Bean Sweet Potato Wrap.jpg",
+      "targetFile": "recipe_358.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_358.jpg",
+      "fileSizeBytes": 42379,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 359,
+      "recipeName": "Chickpea Spinach Coconut Curry",
+      "dietaryType": "Vegan",
+      "sourceFile": "Coconut Chickpea Millet Curry.jpg",
+      "targetFile": "recipe_359.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_359.jpg",
+      "fileSizeBytes": 52597,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 360,
+      "recipeName": "Soya Chunk Peas Curry with Brown Rice",
+      "dietaryType": "Vegan",
+      "sourceFile": "Tempeh Brown Rice Vegetable Bowl.jpg",
+      "targetFile": "recipe_360.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_360.jpg",
+      "fileSizeBytes": 60747,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 362,
+      "recipeName": "Mediterranean Falafel Grain Bowl",
+      "dietaryType": "Vegan",
+      "sourceFile": "Mediterranean Lentil Rice Bowl.jpg",
+      "targetFile": "recipe_362.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_362.jpg",
+      "fileSizeBytes": 55062,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 363,
+      "recipeName": "Zucchini Mushroom Whole Wheat Pasta",
+      "dietaryType": "Vegan",
+      "sourceFile": "Tofu Vegetable Buckwheat Noodles.jpg",
+      "targetFile": "recipe_363.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_363.jpg",
+      "fileSizeBytes": 185392,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 364,
+      "recipeName": "Egg Curry with Steamed Basmati Rice",
+      "dietaryType": "Eggetarian",
+      "sourceFile": "Masala Egg Curry with Brown Rice.jpg",
+      "targetFile": "recipe_364.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_364.jpg",
+      "fileSizeBytes": 42928,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 365,
+      "recipeName": "Egg Pepper Fry with Paratha",
+      "dietaryType": "Eggetarian",
+      "sourceFile": "Egg Shakshuka with Whole Wheat Pita.jpg",
+      "targetFile": "recipe_365.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_365.jpg",
+      "fileSizeBytes": 66233,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 366,
+      "recipeName": "Boiled Egg Biryani with Onion Raita",
+      "dietaryType": "Eggetarian",
+      "sourceFile": "Masala Egg Millet Pulao.jpg",
+      "targetFile": "recipe_366.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_366.jpg",
+      "fileSizeBytes": 90470,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 367,
+      "recipeName": "Egg Spinach Fried Rice",
+      "dietaryType": "Eggetarian",
+      "sourceFile": "Egg Fried Brown Rice with Vegetables.jpg",
+      "targetFile": "recipe_367.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_367.jpg",
+      "fileSizeBytes": 36048,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 368,
+      "recipeName": "Scrambled Egg Quinoa Bowl",
+      "dietaryType": "Eggetarian",
+      "sourceFile": "Broccoli Egg Brown Rice Bowl.jpg",
+      "targetFile": "recipe_368.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_368.jpg",
+      "fileSizeBytes": 58550,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 369,
+      "recipeName": "Chettinad Egg Masala with Chapati",
+      "dietaryType": "Eggetarian",
+      "sourceFile": "Tomato Egg Curry with Millet.jpg",
+      "targetFile": "recipe_369.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_369.jpg",
+      "fileSizeBytes": 39854,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 370,
+      "recipeName": "Spanish Potato Egg Frittata",
+      "dietaryType": "Eggetarian",
+      "sourceFile": "Vegetable Eggplant Frittata.jpg",
+      "targetFile": "recipe_370.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_370.jpg",
+      "fileSizeBytes": 73471,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 371,
+      "recipeName": "Chicken Keema Matar with Phulka",
+      "dietaryType": "Non-Vegetarian",
+      "sourceFile": "chicken  lentil stew.jpg",
+      "targetFile": "recipe_371.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_371.jpg",
+      "fileSizeBytes": 142586,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 372,
+      "recipeName": "Grilled Chicken Salad Bowl",
+      "dietaryType": "Non-Vegetarian",
+      "sourceFile": "Grilled Chicken Quinoa Lunch Bowl.jpg",
+      "targetFile": "recipe_372.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_372.jpg",
+      "fileSizeBytes": 374362,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 373,
+      "recipeName": "Lemon Herb Grilled Chicken with Brown Rice",
+      "dietaryType": "Non-Vegetarian",
+      "sourceFile": "Chicken Mushroom Brown Rice Casserole.webp",
+      "targetFile": "recipe_373.webp",
+      "targetUrl": "/images/recipes/lunch/recipe_373.webp",
+      "fileSizeBytes": 630612,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 374,
+      "recipeName": "Chicken Tikka Rice Bowl with Mint Yogurt",
+      "dietaryType": "Non-Vegetarian",
+      "sourceFile": "chicken sweet corn brown rice bowl.jpg",
+      "targetFile": "recipe_374.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_374.jpg",
+      "fileSizeBytes": 40202,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 375,
+      "recipeName": "Fish Curry with Brown Rice",
+      "dietaryType": "Non-Vegetarian",
+      "sourceFile": "Fish Brown Rice Vegetable Plate.jpg",
+      "targetFile": "recipe_375.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_375.jpg",
+      "fileSizeBytes": 51402,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 376,
+      "recipeName": "Bengali Macher Jhol with Steamed Rice",
+      "dietaryType": "Non-Vegetarian",
+      "sourceFile": "Fish Tomato Vegetable Stew.jpg",
+      "targetFile": "recipe_376.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_376.jpg",
+      "fileSizeBytes": 100782,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 377,
+      "recipeName": "Malabar Fish Curry with Red Rice",
+      "dietaryType": "Non-Vegetarian",
+      "sourceFile": "Fish Coconut Curry with Red Rice.jpg",
+      "targetFile": "recipe_377.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_377.jpg",
+      "fileSizeBytes": 69180,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 378,
+      "recipeName": "Chicken Korma with Whole Wheat Naan",
+      "dietaryType": "Non-Vegetarian",
+      "sourceFile": "Chicken and Vegetable Millet Casserole.jpg",
+      "targetFile": "recipe_378.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_378.jpg",
+      "fileSizeBytes": 54984,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 379,
+      "recipeName": "Chicken Stir-Fry with Broccoli and Bell Peppers",
+      "dietaryType": "Non-Vegetarian",
+      "sourceFile": "Chicken Broccoli Millet Bowl.jpg",
+      "targetFile": "recipe_379.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_379.jpg",
+      "fileSizeBytes": 51608,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 380,
+      "recipeName": "Tawa Fish Fry with Cucumber Koshimbir",
+      "dietaryType": "Non-Vegetarian",
+      "sourceFile": "Baked Fish with Sweet Potato Mash.jpg",
+      "targetFile": "recipe_380.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_380.jpg",
+      "fileSizeBytes": 32115,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 381,
+      "recipeName": "Chicken Pepper Sukka with Chapati",
+      "dietaryType": "Non-Vegetarian",
+      "sourceFile": "Baked Chicken Sesame Strips.jpg",
+      "targetFile": "recipe_381.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_381.jpg",
+      "fileSizeBytes": 53026,
+      "dbUpdated": true
+    },
+    {
+      "recipeId": 382,
+      "recipeName": "Prawn Moilee with Steamed Rice",
+      "dietaryType": "Non-Vegetarian",
+      "sourceFile": "Prawn Coconut Vegetable Curry.jpg",
+      "targetFile": "recipe_382.jpg",
+      "targetUrl": "/images/recipes/lunch/recipe_382.jpg",
+      "fileSizeBytes": 65662,
+      "dbUpdated": true
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "info": {
+    "_postman_id": "mealmate-day5-collection",
+    "name": "MealMate - Day 5: Hybrid Smart Cooking Assistant & Interactive Guidance",
+    "description": "API collection for Day 5: Hybrid Smart Cooking Assistant and Interactive Cooking Guidance. Covers smart preparation guidance, allergy-aware ingredient substitutions, core cooking methods explanations, healthy recommendations, and hybrid AI/rule-based cooking chat with persistent history.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Auth - Login (Acquire Cookie)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"day4test@mealmate.app\",\n  \"password\": \"TestPass2026!\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/auth/login",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "auth", "login"]
+        }
+      }
+    },
+    {
+      "name": "1. Module A: Get Recipe Preparation Guidance",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/cooking/recipe/1/guidance",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "cooking", "recipe", "1", "guidance"]
+        }
+      }
+    },
+    {
+      "name": "2. Module B: Get Ingredient Substitutions (Butter)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"ingredient_name\": \"Butter\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/cooking/substitutions",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "cooking", "substitutions"]
+        }
+      }
+    },
+    {
+      "name": "3. Module B: Get Substitutions for Recipe Ingredients (Recipe 2)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"recipe_id\": 2\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/cooking/substitutions",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "cooking", "substitutions"]
+        }
+      }
+    },
+    {
+      "name": "4. Module C: Get Tailored Healthy Cooking Tips",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/cooking/tips/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "cooking", "tips", "1"]
+        }
+      }
+    },
+    {
+      "name": "5. Module D: Get 7 Core Cooking Methods",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/cooking/methods",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "cooking", "methods"]
+        }
+      }
+    },
+    {
+      "name": "6. Module E: Send Cooking Assistant Message (Healthier)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"message\": \"How can I make this recipe healthier?\",\n  \"recipe_id\": 1\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/cooking/chat",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "cooking", "chat"]
+        }
+      }
+    },
+    {
+      "name": "7. Module E: Send Cooking Assistant Message (Oil-Free)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"message\": \"Can I prepare this recipe without oil?\",\n  \"recipe_id\": 1\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/cooking/chat",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "cooking", "chat"]
+        }
+      }
+    },
+    {
+      "name": "8. Module E: Send Cooking Assistant Message (Protein Boost)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"message\": \"How can I increase protein in this meal?\",\n  \"recipe_id\": 1\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/cooking/chat",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "cooking", "chat"]
+        }
+      }
+    },
+    {
+      "name": "9. Module E: Get Persistent Chat History",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/cooking/chat/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "cooking", "chat", "1"]
+        }
+      }
+    },
+    {
+      "name": "10. Error Case: Invalid Recipe Guidance ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/cooking/recipe/invalid/guidance",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "cooking", "recipe", "invalid", "guidance"]
+        }
+      }
+    },
+    {
+      "name": "11. Error Case: Empty Chat Message",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"message\": \"   \"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/cooking/chat",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "cooking", "chat"]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000"
+    }
+  ]
+}

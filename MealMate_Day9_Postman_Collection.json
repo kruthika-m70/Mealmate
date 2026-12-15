@@ -1,0 +1,360 @@
+{
+  "info": {
+    "_postman_id": "mealmate-day9-collection-2026",
+    "name": "MealMate - Day 9 Health Dashboard & Activity Tracking API",
+    "description": "Comprehensive Postman collection for Day 9 Health Dashboard, Nutrition Tracking, Water Logging, Manual Steps, Weight History, and Daily/Weekly Reports.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Authentication",
+      "item": [
+        {
+          "name": "Login Test User",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"day4test@mealmate.app\",\n  \"password\": \"TestPass2026!\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/auth/login",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "auth", "login"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "1. Dashboard & Targets",
+      "item": [
+        {
+          "name": "Get Consolidated Health Dashboard",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health/dashboard?date=2026-11-10",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health", "dashboard"],
+              "query": [
+                {
+                  "key": "date",
+                  "value": "2026-11-10"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Estimated Nutritional Targets",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health/targets",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health", "targets"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "2. Health Goals",
+      "item": [
+        {
+          "name": "Get User Health Goals",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health/goals",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health", "goals"]
+            }
+          }
+        },
+        {
+          "name": "Update Configurable Goals",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"water_goal_ml\": 3000,\n  \"step_goal\": 10000,\n  \"custom_calorie_target\": 2200\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/health/goals",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health", "goals"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "3. Meal Consumption & Nutrition",
+      "item": [
+        {
+          "name": "Get Meals & Nutrition for Date",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health/meals?date=2026-11-10",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health", "meals"],
+              "query": [
+                {
+                  "key": "date",
+                  "value": "2026-11-10"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Mark Meal as Consumed / Skipped",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"recipe_id\": 1,\n  \"consumed_date\": \"2026-11-10\",\n  \"consumption_status\": \"consumed\",\n  \"meal_type\": \"Breakfast\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/health/meals/consume",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health", "meals", "consume"]
+            }
+          }
+        },
+        {
+          "name": "Update Existing Meal Status",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"consumption_status\": \"skipped\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/health/meals/1/status",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health", "meals", "1", "status"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "4. Water Tracking",
+      "item": [
+        {
+          "name": "Log Water Intake",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"quantity_ml\": 500,\n  \"recorded_date\": \"2026-11-10\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/health/water",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health", "water"]
+            }
+          }
+        },
+        {
+          "name": "Get Water Intake for Date",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health/water?date=2026-11-10",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health", "water"],
+              "query": [
+                {
+                  "key": "date",
+                  "value": "2026-11-10"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Delete Water Record",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health/water/1",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health", "water", "1"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "5. Step Tracking",
+      "item": [
+        {
+          "name": "Record Daily Steps (Manual)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"step_count\": 8500,\n  \"recorded_date\": \"2026-11-10\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/health/steps",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health", "steps"]
+            }
+          }
+        },
+        {
+          "name": "Get Daily Steps for Date",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health/steps?date=2026-11-10",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health", "steps"],
+              "query": [
+                {
+                  "key": "date",
+                  "value": "2026-11-10"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "6. Weight Tracking",
+      "item": [
+        {
+          "name": "Log Weight Entry",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"weight\": 68.2,\n  \"recorded_date\": \"2026-11-10\",\n  \"notes\": \"Morning post-run weigh in\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/health/weight",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health", "weight"]
+            }
+          }
+        },
+        {
+          "name": "Get Weight History",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health/weight",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health", "weight"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "7. Reports",
+      "item": [
+        {
+          "name": "Get Daily Health Report",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health/reports/daily?date=2026-11-10",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health", "reports", "daily"],
+              "query": [
+                {
+                  "key": "date",
+                  "value": "2026-11-10"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Weekly Health Report",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health/reports/weekly?end_date=2026-11-10",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health", "reports", "weekly"],
+              "query": [
+                {
+                  "key": "end_date",
+                  "value": "2026-11-10"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000",
+      "type": "string"
+    }
+  ]
+}

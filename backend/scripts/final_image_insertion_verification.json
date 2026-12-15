@@ -1,0 +1,52 @@
+{
+  "timestamp": "2026-11-21T14:34:45.477Z",
+  "backupFile": "D:\\MealMate\\backend\\scripts\\backup_recipes_final_2026-11-21T14-34-45-188Z.json",
+  "sqlScriptLocation": "D:\\MealMate\\backend\\scripts\\execute_safe_image_url_updates.js",
+  "executionScript": "D:\\MealMate\\backend\\scripts\\execute_final_image_insertion.js",
+  "totalRecipes": 500,
+  "totalUpdated": 5,
+  "totalAlreadyCorrect": 495,
+  "totalRecordsSkipped": 0,
+  "categorySummary": {
+    "Breakfast": {
+      "total": 125,
+      "correctPaths": 125,
+      "updatedRecords": 0,
+      "missingImages": 0
+    },
+    "Lunch": {
+      "total": 128,
+      "correctPaths": 128,
+      "updatedRecords": 0,
+      "missingImages": 0
+    },
+    "Dinner": {
+      "total": 134,
+      "correctPaths": 134,
+      "updatedRecords": 0,
+      "missingImages": 0
+    },
+    "Snacks": {
+      "total": 113,
+      "correctPaths": 111,
+      "updatedRecords": 5,
+      "missingImages": 2
+    }
+  },
+  "unresolvedRecipes": [
+    {
+      "id": 443,
+      "name": "Masala Makhana Roasted Lotus Seeds",
+      "category": "Snacks",
+      "reason": "File does not exist on disk",
+      "url": "/images/recipes/snacks/Masala Makhana Roasted Lotus Seeds.jpg"
+    },
+    {
+      "id": 469,
+      "name": "Boiled Peanut Chaat with Raw Mango",
+      "category": "Snacks",
+      "reason": "File does not exist on disk",
+      "url": "/images/recipes/snacks/Boiled Peanut Chaat with Raw Mango.jpg"
+    }
+  ]
+}

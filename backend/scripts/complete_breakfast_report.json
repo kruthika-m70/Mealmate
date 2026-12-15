@@ -1,0 +1,394 @@
+{
+  "timestamp": "2026-11-21T10:21:18.868Z",
+  "totalBreakfastRecipes": 125,
+  "sourceImagesFound": 59,
+  "correctlyMatchedImages": 37,
+  "newlyCopied": 35,
+  "skippedExistingDestFiles": 0,
+  "mysqlRecordsUpdated": 35,
+  "verifiedValidOnDisk": 103,
+  "stillMissingCount": 22,
+  "stillMissingList": [
+    {
+      "id": 266,
+      "name": "Barnyard Millet Upma",
+      "dietary": "Vegan"
+    },
+    {
+      "id": 267,
+      "name": "Foxtail Millet Khichdi",
+      "dietary": "Vegan"
+    },
+    {
+      "id": 269,
+      "name": "Ragi Vermicelli Upma",
+      "dietary": "Vegan"
+    },
+    {
+      "id": 270,
+      "name": "Oats Moong Dal Idli",
+      "dietary": "Vegan"
+    },
+    {
+      "id": 272,
+      "name": "Jowar Vegetable Roti",
+      "dietary": "Vegan"
+    },
+    {
+      "id": 275,
+      "name": "Amaranth Almond Porridge",
+      "dietary": "Vegan"
+    },
+    {
+      "id": 277,
+      "name": "Sprouted Horsegram Sundal",
+      "dietary": "Vegan"
+    },
+    {
+      "id": 278,
+      "name": "Green Pea Poha",
+      "dietary": "Vegan"
+    },
+    {
+      "id": 280,
+      "name": "Kodo Millet Pongal",
+      "dietary": "Vegan"
+    },
+    {
+      "id": 282,
+      "name": "Beetroot Ragi Dosa",
+      "dietary": "Vegan"
+    },
+    {
+      "id": 283,
+      "name": "Carrot Moong Dal Idli",
+      "dietary": "Vegan"
+    },
+    {
+      "id": 284,
+      "name": "Zucchini Tomato Toast",
+      "dietary": "Vegan"
+    },
+    {
+      "id": 286,
+      "name": "Avocado Flaxseed Toast",
+      "dietary": "Vegan"
+    },
+    {
+      "id": 287,
+      "name": "Buckwheat Vegetable Pancakes",
+      "dietary": "Vegan"
+    },
+    {
+      "id": 288,
+      "name": "Little Millet Lemon Rice",
+      "dietary": "Vegan"
+    },
+    {
+      "id": 292,
+      "name": "Steamed Corn Methi Dumplings",
+      "dietary": "Vegan"
+    },
+    {
+      "id": 293,
+      "name": "Tomato Basil Bruschetta Toast",
+      "dietary": "Vegan"
+    },
+    {
+      "id": 294,
+      "name": "Coconut Rice Porridge with Nuts",
+      "dietary": "Vegan"
+    },
+    {
+      "id": 295,
+      "name": "Apple Walnut Steel Cut Oats",
+      "dietary": "Vegan"
+    },
+    {
+      "id": 297,
+      "name": "Blueberry Almond Porridge",
+      "dietary": "Vegan"
+    },
+    {
+      "id": 301,
+      "name": "Spinach Moong Dal Pancakes",
+      "dietary": "Vegan"
+    },
+    {
+      "id": 303,
+      "name": "Mushroom Bell Pepper Sauté on Toast",
+      "dietary": "Vegan"
+    }
+  ],
+  "unmatchedSourceFiles": [
+    "Broccoli Cheese Breakfast Muffins.jpeg",
+    "Cheese Mushroom Egg Crepes.jpeg",
+    "Chicken and Vegetable Breakfast Bowl.jpeg",
+    "Chicken Millet Breakfast Bowl.jpeg",
+    "Chicken Mushroom Breakfast Quesadilla.jpeg",
+    "Chicken Oat Breakfast Pancakes.jpeg",
+    "Chicken Vegetable Savory Muffins.jpeg",
+    "Corn Spinach Cheese Toast.jpeg",
+    "Cottage Cheese Herb Toast.jpeg",
+    "Fish and Vegetable Breakfast Patties.jpeg",
+    "Greek Yogurt Berry Breakfast Bowl.jpeg",
+    "Grilled Chicken Egg Breakfast Sandwich.jpeg",
+    "Masala Boiled Egg Millet Bowl.jpeg",
+    "Masala Egg White Omelette.jpeg",
+    "Mushroom Paneer Breakfast Quesadilla.jpeg",
+    "Mushroom Peas Cheese Toast.jpeg",
+    "Paneer Stuffed Breakfast Pita.jpeg",
+    "Prawn Vegetable Breakfast Fried Rice.jpeg",
+    "Spinach Cheese Whole Wheat Toast.jpeg",
+    "Sweet Potato Yogurt Breakfast Bowl.jpeg",
+    "Tuna Corn Breakfast Wrap.jpeg",
+    "Vegetable Ricotta Breakfast Tart.jpeg"
+  ],
+  "copiedItems": [
+    {
+      "id": 323,
+      "name": "Masala Chicken Omelette",
+      "srcFile": "Chicken Spinach Breakfast Omelette.jpeg",
+      "destFile": "recipe_323.jpeg",
+      "url": "/images/recipes/breakfast/recipe_323.jpeg"
+    },
+    {
+      "id": 317,
+      "name": "Smoked Salmon Whole Wheat Bagel",
+      "srcFile": "Salmon Spinach Breakfast Toast.jpeg",
+      "destFile": "recipe_317.jpeg",
+      "url": "/images/recipes/breakfast/recipe_317.jpeg"
+    },
+    {
+      "id": 318,
+      "name": "Shredded Chicken Toast with Herbs",
+      "srcFile": "Chicken Cheese Breakfast Pita.jpeg",
+      "destFile": "recipe_318.jpeg",
+      "url": "/images/recipes/breakfast/recipe_318.jpeg"
+    },
+    {
+      "id": 319,
+      "name": "Chicken Ham and Cheese Roll",
+      "srcFile": "Chicken Vegetable Breakfast Wrap.jpeg",
+      "destFile": "recipe_319.jpeg",
+      "url": "/images/recipes/breakfast/recipe_319.jpeg"
+    },
+    {
+      "id": 320,
+      "name": "Chicken Keema Toast",
+      "srcFile": "Chicken Sweet Potato Breakfast Hash.jpeg",
+      "destFile": "recipe_320.jpeg",
+      "url": "/images/recipes/breakfast/recipe_320.jpeg"
+    },
+    {
+      "id": 321,
+      "name": "Turkey Breast Spinach Wrap",
+      "srcFile": "Turkey Vegetable Breakfast Muffins.jpeg",
+      "destFile": "recipe_321.jpeg",
+      "url": "/images/recipes/breakfast/recipe_321.jpeg"
+    },
+    {
+      "id": 322,
+      "name": "Scrambled Egg with Smoked Salmon",
+      "srcFile": "Tuna Avocado Breakfast Toast.jpeg",
+      "destFile": "recipe_322.jpeg",
+      "url": "/images/recipes/breakfast/recipe_322.jpeg"
+    },
+    {
+      "id": 308,
+      "name": "Egg White Vegetable Frittata",
+      "srcFile": "Broccoli Egg Cheese Frittata.jpeg",
+      "destFile": "recipe_308.jpeg",
+      "url": "/images/recipes/breakfast/recipe_308.jpeg"
+    },
+    {
+      "id": 307,
+      "name": "Boiled Egg Avocado Toast",
+      "srcFile": "Egg and Avocado Breakfast Pita.jpeg",
+      "destFile": "recipe_307.jpeg",
+      "url": "/images/recipes/breakfast/recipe_307.jpeg"
+    },
+    {
+      "id": 309,
+      "name": "Poached Egg over Sautéed Spinach",
+      "srcFile": "Spinach Egg Breakfast Muffins.jpeg",
+      "destFile": "recipe_309.jpeg",
+      "url": "/images/recipes/breakfast/recipe_309.jpeg"
+    },
+    {
+      "id": 310,
+      "name": "Scrambled Egg Wrap with Capsicum",
+      "srcFile": "Vegetable Egg Breakfast Burrito.jpeg",
+      "destFile": "recipe_310.jpeg",
+      "url": "/images/recipes/breakfast/recipe_310.jpeg"
+    },
+    {
+      "id": 311,
+      "name": "Tomato Bell Pepper Shakshuka",
+      "srcFile": "Tomato Basil Egg Toast.jpeg",
+      "destFile": "recipe_311.jpeg",
+      "url": "/images/recipes/breakfast/recipe_311.jpeg"
+    },
+    {
+      "id": 312,
+      "name": "Sunny Side Up Egg on Rye Toast",
+      "srcFile": "Mushroom Scrambled Egg Toast.jpeg",
+      "destFile": "recipe_312.jpeg",
+      "url": "/images/recipes/breakfast/recipe_312.jpeg"
+    },
+    {
+      "id": 313,
+      "name": "Egg Onion Uttapam",
+      "srcFile": "Vegetable Egg Rice Pancakes.jpeg",
+      "destFile": "recipe_313.jpeg",
+      "url": "/images/recipes/breakfast/recipe_313.jpeg"
+    },
+    {
+      "id": 314,
+      "name": "Egg Methi Paratha",
+      "srcFile": "Carrot Spinach Egg Pancakes.jpeg",
+      "destFile": "recipe_314.jpeg",
+      "url": "/images/recipes/breakfast/recipe_314.jpeg"
+    },
+    {
+      "id": 315,
+      "name": "Baked Egg in Avocado Cup",
+      "srcFile": "Sweet Potato Egg Breakfast Bowl.jpeg",
+      "destFile": "recipe_315.jpeg",
+      "url": "/images/recipes/breakfast/recipe_315.jpeg"
+    },
+    {
+      "id": 271,
+      "name": "Bajra Methi Khakhra with Curd",
+      "srcFile": "Ragi Yogurt Breakfast Bowl.jpeg",
+      "destFile": "recipe_271.jpeg",
+      "url": "/images/recipes/breakfast/recipe_271.jpeg"
+    },
+    {
+      "id": 273,
+      "name": "Methi Thepla with Green Chutney",
+      "srcFile": "Paneer Stuffed Millet Paratha.jpeg",
+      "destFile": "recipe_273.jpeg",
+      "url": "/images/recipes/breakfast/recipe_273.jpeg"
+    },
+    {
+      "id": 279,
+      "name": "Mixed Sprouts Thepla",
+      "srcFile": "Masala Paneer Breakfast Sandwich.jpeg",
+      "destFile": "recipe_279.jpeg",
+      "url": "/images/recipes/breakfast/recipe_279.jpeg"
+    },
+    {
+      "id": 289,
+      "name": "Spinach Oats Waffles",
+      "srcFile": "Vegetable Lentil Cheese Pancakes.jpeg",
+      "destFile": "recipe_289.jpeg",
+      "url": "/images/recipes/breakfast/recipe_289.jpeg"
+    },
+    {
+      "id": 299,
+      "name": "Vegetable Rava Idli with Sambar",
+      "srcFile": "Vegetable Cheese Semolina Bake.jpeg",
+      "destFile": "recipe_299.jpeg",
+      "url": "/images/recipes/breakfast/recipe_299.jpeg"
+    },
+    {
+      "id": 306,
+      "name": "Warm Millet Milk Porridge",
+      "srcFile": "Millet Almond Breakfast Porridge.jpeg",
+      "destFile": "recipe_306.jpeg",
+      "url": "/images/recipes/breakfast/recipe_306.jpeg"
+    },
+    {
+      "id": 265,
+      "name": "Moong Dal Palak Cheela",
+      "srcFile": "Vegetable Lentil Breakfast Crepes.jpeg",
+      "destFile": "recipe_265.jpeg",
+      "url": "/images/recipes/breakfast/recipe_265.jpeg"
+    },
+    {
+      "id": 268,
+      "name": "Quinoa Vegetable Upma",
+      "srcFile": "Vegetable Quinoa Breakfast Bowl.jpeg",
+      "destFile": "recipe_268.jpeg",
+      "url": "/images/recipes/breakfast/recipe_268.jpeg"
+    },
+    {
+      "id": 274,
+      "name": "Vegetable Poha Cutlet",
+      "srcFile": "Quinoa Vegetable Breakfast Patties.jpeg",
+      "destFile": "recipe_274.jpeg",
+      "url": "/images/recipes/breakfast/recipe_274.jpeg"
+    },
+    {
+      "id": 276,
+      "name": "Sweet Corn Dalia",
+      "srcFile": "Sweet Corn Tofu Breakfast Wrap.jpeg",
+      "destFile": "recipe_276.jpeg",
+      "url": "/images/recipes/breakfast/recipe_276.jpeg"
+    },
+    {
+      "id": 281,
+      "name": "Brown Rice Idli with Sambar",
+      "srcFile": "Ragi Coconut Idli.jpeg",
+      "destFile": "recipe_281.jpeg",
+      "url": "/images/recipes/breakfast/recipe_281.jpeg"
+    },
+    {
+      "id": 290,
+      "name": "Spiced Tofu Paratha",
+      "srcFile": "Tofu Scramble Breakfast Sandwich.jpeg",
+      "destFile": "recipe_290.jpeg",
+      "url": "/images/recipes/breakfast/recipe_290.jpeg"
+    },
+    {
+      "id": 291,
+      "name": "Chickpea Flour Scramble",
+      "srcFile": "Savory Chickpea Breakfast Bowl.jpeg",
+      "destFile": "recipe_291.jpeg",
+      "url": "/images/recipes/breakfast/recipe_291.jpeg"
+    },
+    {
+      "id": 296,
+      "name": "Banana Chia Overnight Oats",
+      "srcFile": "Ragi Banana Breakfast Muffins.jpeg",
+      "destFile": "recipe_296.jpeg",
+      "url": "/images/recipes/breakfast/recipe_296.jpeg"
+    },
+    {
+      "id": 298,
+      "name": "Mixed Seed Fruit Bowl",
+      "srcFile": "Pumpkin Seed Oat Breakfast Bars.jpeg",
+      "destFile": "recipe_298.jpeg",
+      "url": "/images/recipes/breakfast/recipe_298.jpeg"
+    },
+    {
+      "id": 300,
+      "name": "Peanut Butter Banana Toast",
+      "srcFile": "Peanut Butter Buckwheat Pancakes.jpeg",
+      "destFile": "recipe_300.jpeg",
+      "url": "/images/recipes/breakfast/recipe_300.jpeg"
+    },
+    {
+      "id": 302,
+      "name": "Roasted Vegetable Breakfast Wrap",
+      "srcFile": "Spinach Mushroom Tofu Wrap.jpeg",
+      "destFile": "recipe_302.jpeg",
+      "url": "/images/recipes/breakfast/recipe_302.jpeg"
+    },
+    {
+      "id": 304,
+      "name": "Spiced Oatmeal with Dates and Flax",
+      "srcFile": "Apple Flaxseed Breakfast Smoothie Bowl.jpeg",
+      "destFile": "recipe_304.jpeg",
+      "url": "/images/recipes/breakfast/recipe_304.jpeg"
+    },
+    {
+      "id": 305,
+      "name": "Sweet Potato Roti with Mint Dip",
+      "srcFile": "Sweet Potato Chickpea Breakfast Hash.jpeg",
+      "destFile": "recipe_305.jpeg",
+      "url": "/images/recipes/breakfast/recipe_305.jpeg"
+    }
+  ]
+}

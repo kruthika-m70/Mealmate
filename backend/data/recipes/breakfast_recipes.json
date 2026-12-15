@@ -1,0 +1,5169 @@
+[
+  {
+    "name": "Ragi Vegetable Dosa",
+    "description": "A nutritious millet-based dosa prepared with ragi flour and vegetables.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/ragi-vegetable-dosa.jpg",
+    "preparation_time": 15,
+    "cooking_time": 20,
+    "servings": 2,
+    "calories": 180,
+    "protein": 6.5,
+    "carbohydrates": 28,
+    "fiber": 4.5,
+    "fat": 5,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Combine ragi flour, chopped vegetables, cumin seeds and salt in a bowl.",
+      "Add water gradually and mix into a pourable batter.",
+      "Heat a non-stick pan and lightly grease it with oil.",
+      "Pour the batter and spread it into a thin dosa.",
+      "Cook both sides until fully cooked and serve warm."
+    ],
+    "cooking_tips": [
+      "Adjust water gradually to achieve the desired batter consistency.",
+      "Serve with coconut chutney for a balanced breakfast."
+    ],
+    "ingredients": [
+      {
+        "name": "Ragi Flour",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "medium",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Seeds",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "150",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Pesarattu",
+    "description": "A protein-rich Andhra-style green gram dosa served as a wholesome breakfast.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/pesarattu.jpg",
+    "preparation_time": 20,
+    "cooking_time": 15,
+    "servings": 2,
+    "calories": 210,
+    "protein": 12,
+    "carbohydrates": 32,
+    "fiber": 6,
+    "fat": 4,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Wash and soak green gram for at least 4 hours.",
+      "Drain the water and blend the green gram with green chilli, ginger and water into a smooth batter.",
+      "Add chopped onion, cumin seeds and salt.",
+      "Heat a dosa pan and spread a ladle of batter into a thin circle.",
+      "Cook both sides with a little oil until crisp and fully cooked."
+    ],
+    "cooking_tips": [
+      "Soaking the green gram helps it blend smoothly.",
+      "Serve with coconut chutney or ginger chutney."
+    ],
+    "ingredients": [
+      {
+        "name": "Whole Green Gram",
+        "quantity": "150",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "medium",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Green Chilli",
+        "quantity": "2",
+        "unit": "pieces",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Ginger",
+        "quantity": "10",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Seeds",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "100",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Uthappam",
+    "description": "A soft South Indian rice and lentil pancake topped with fresh vegetables.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/vegetable-uthappam.jpg",
+    "preparation_time": 10,
+    "cooking_time": 15,
+    "servings": 2,
+    "calories": 220,
+    "protein": 7,
+    "carbohydrates": 38,
+    "fiber": 3,
+    "fat": 5,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Place prepared fermented dosa batter in a bowl.",
+      "Finely chop onion, tomato, carrot and coriander leaves.",
+      "Heat a lightly greased dosa pan.",
+      "Pour a thick circle of batter onto the pan.",
+      "Sprinkle the chopped vegetables evenly over the batter.",
+      "Cook on low heat, flip carefully and cook the other side."
+    ],
+    "cooking_tips": [
+      "Keep the uthappam thick for a soft texture.",
+      "Use finely chopped vegetables so they cook evenly."
+    ],
+    "ingredients": [
+      {
+        "name": "Dosa Batter",
+        "quantity": "300",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "medium",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "1",
+        "unit": "medium",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Coriander Leaves",
+        "quantity": "10",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Besan Chilla",
+    "description": "A savory chickpea flour pancake mixed with vegetables and mild spices.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/vegetable-besan-chilla.jpg",
+    "preparation_time": 15,
+    "cooking_time": 15,
+    "servings": 2,
+    "calories": 190,
+    "protein": 9,
+    "carbohydrates": 25,
+    "fiber": 5,
+    "fat": 6,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Add besan flour, turmeric and salt to a mixing bowl.",
+      "Gradually add water and whisk into a smooth batter.",
+      "Mix in chopped onion, tomato, carrot and coriander leaves.",
+      "Heat a non-stick pan and lightly grease it.",
+      "Pour the batter and spread into a medium-thick pancake.",
+      "Cook both sides until golden and fully cooked."
+    ],
+    "cooking_tips": [
+      "Avoid adding too much water at once.",
+      "Serve with mint or tomato chutney."
+    ],
+    "ingredients": [
+      {
+        "name": "Besan Flour",
+        "quantity": "120",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "medium",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Turmeric Powder",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Coriander Leaves",
+        "quantity": "10",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "120",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Dalia",
+    "description": "A filling broken wheat breakfast cooked with mixed vegetables and spices.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/vegetable-dalia.jpg",
+    "preparation_time": 10,
+    "cooking_time": 20,
+    "servings": 2,
+    "calories": 210,
+    "protein": 7,
+    "carbohydrates": 38,
+    "fiber": 6,
+    "fat": 4,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ],
+    "instructions": [
+      "Rinse the broken wheat and drain.",
+      "Heat oil in a pressure cooker and add cumin seeds.",
+      "Add chopped onion, carrot, beans and green peas.",
+      "Sauté the vegetables for a few minutes.",
+      "Add broken wheat, water and salt.",
+      "Pressure cook until the wheat and vegetables are soft."
+    ],
+    "cooking_tips": [
+      "Dry roast broken wheat briefly for a nuttier flavor.",
+      "Adjust water according to the desired consistency."
+    ],
+    "ingredients": [
+      {
+        "name": "Broken Wheat",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [
+          "Wheat"
+        ],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Green Peas",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Beans",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Seeds",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "300",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Ragi Idli",
+    "description": "Soft steamed idlis prepared with finger millet and fermented rice-lentil batter.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/ragi-idli.jpg",
+    "preparation_time": 15,
+    "cooking_time": 15,
+    "servings": 2,
+    "calories": 190,
+    "protein": 6,
+    "carbohydrates": 36,
+    "fiber": 4,
+    "fat": 2,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Combine ragi flour with prepared fermented idli batter.",
+      "Add water if required to achieve a thick pouring consistency.",
+      "Rest the mixture for 15 minutes.",
+      "Grease idli moulds lightly and pour in the batter.",
+      "Steam for approximately 12 to 15 minutes until cooked.",
+      "Cool slightly before removing the idlis."
+    ],
+    "cooking_tips": [
+      "Do not overfill the idli moulds.",
+      "Check doneness with a clean toothpick."
+    ],
+    "ingredients": [
+      {
+        "name": "Ragi Flour",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Idli Batter",
+        "quantity": "200",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "50",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Millet Vegetable Pongal",
+    "description": "A comforting one-pot millet breakfast cooked with moong dal and vegetables.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/millet-vegetable-pongal.jpg",
+    "preparation_time": 10,
+    "cooking_time": 25,
+    "servings": 2,
+    "calories": 230,
+    "protein": 9,
+    "carbohydrates": 39,
+    "fiber": 5,
+    "fat": 5,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Wash the millet and yellow moong dal.",
+      "Heat oil in a pressure cooker and add cumin seeds and ginger.",
+      "Add chopped carrot and green peas.",
+      "Add millet, moong dal, water and salt.",
+      "Pressure cook until the millet and dal become soft.",
+      "Mix gently and serve warm."
+    ],
+    "cooking_tips": [
+      "Add extra hot water for a softer pongal.",
+      "Use foxtail millet or little millet."
+    ],
+    "ingredients": [
+      {
+        "name": "Foxtail Millet",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Yellow Moong Dal",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Green Peas",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Ginger",
+        "quantity": "10",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Seeds",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "400",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Poha with Peanuts",
+    "description": "A traditional flattened rice breakfast with vegetables, peanuts and mild spices.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/vegetable-poha-with-peanuts.jpg",
+    "preparation_time": 10,
+    "cooking_time": 12,
+    "servings": 2,
+    "calories": 250,
+    "protein": 7,
+    "carbohydrates": 39,
+    "fiber": 4,
+    "fat": 8,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Rinse flattened rice briefly and allow it to soften.",
+      "Heat oil in a pan and add mustard seeds and peanuts.",
+      "Add chopped onion, carrot and green peas.",
+      "Sauté until the vegetables are tender.",
+      "Add turmeric, salt and softened flattened rice.",
+      "Mix gently and cook for a few minutes."
+    ],
+    "cooking_tips": [
+      "Do not soak thin poha for too long.",
+      "Peanuts are an allergen and must be clearly identified."
+    ],
+    "ingredients": [
+      {
+        "name": "Flattened Rice",
+        "quantity": "150",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Peanuts",
+        "quantity": "20",
+        "unit": "g",
+        "allergen_tags": [
+          "Peanuts"
+        ],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Green Peas",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Turmeric Powder",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "30",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Rava Upma",
+    "description": "A savory semolina breakfast cooked with vegetables and aromatic seasonings.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/vegetable-rava-upma.jpg",
+    "preparation_time": 10,
+    "cooking_time": 15,
+    "servings": 2,
+    "calories": 240,
+    "protein": 7,
+    "carbohydrates": 40,
+    "fiber": 3,
+    "fat": 6,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ],
+    "instructions": [
+      "Dry roast semolina in a pan until fragrant and set aside.",
+      "Heat oil and add mustard seeds and cumin seeds.",
+      "Add chopped onion, carrot and green peas.",
+      "Sauté until the vegetables soften.",
+      "Add water and salt and bring to a boil.",
+      "Gradually add roasted semolina while stirring continuously.",
+      "Cook until the mixture thickens and the semolina is soft."
+    ],
+    "cooking_tips": [
+      "Stir continuously while adding semolina to prevent lumps.",
+      "Use hot water for a smoother consistency."
+    ],
+    "ingredients": [
+      {
+        "name": "Semolina",
+        "quantity": "120",
+        "unit": "g",
+        "allergen_tags": [
+          "Wheat"
+        ],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Green Peas",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Seeds",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "300",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Oats Chilla",
+    "description": "A fiber-rich savory pancake prepared with oats and fresh vegetables.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/vegetable-oats-chilla.jpg",
+    "preparation_time": 15,
+    "cooking_time": 15,
+    "servings": 2,
+    "calories": 200,
+    "protein": 8,
+    "carbohydrates": 31,
+    "fiber": 5,
+    "fat": 6,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Grind oats into a coarse flour.",
+      "Mix oats flour with chopped onion, carrot, cumin and salt.",
+      "Add water gradually to make a thick batter.",
+      "Heat a non-stick pan and lightly grease it.",
+      "Spread the batter into small pancakes.",
+      "Cook both sides until golden and cooked through."
+    ],
+    "cooking_tips": [
+      "Allow the batter to rest for five minutes before cooking.",
+      "Add coriander leaves for freshness."
+    ],
+    "ingredients": [
+      {
+        "name": "Rolled Oats",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Seeds",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Coriander Leaves",
+        "quantity": "10",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "100",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Sprouted Moong Breakfast Salad",
+    "description": "A fresh protein-rich salad made with sprouted green gram and vegetables.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/sprouted-moong-breakfast-salad.jpg",
+    "preparation_time": 15,
+    "cooking_time": 5,
+    "servings": 2,
+    "calories": 170,
+    "protein": 11,
+    "carbohydrates": 27,
+    "fiber": 7,
+    "fat": 2,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Steam the sprouted green gram until tender and safe to eat.",
+      "Allow the sprouts to cool.",
+      "Chop cucumber, tomato and onion.",
+      "Combine the sprouts and vegetables in a bowl.",
+      "Add lemon juice and salt.",
+      "Mix gently and serve fresh."
+    ],
+    "cooking_tips": [
+      "Use clean, properly stored sprouts.",
+      "Steam sprouts instead of eating them raw when food safety is a concern."
+    ],
+    "ingredients": [
+      {
+        "name": "Sprouted Green Gram",
+        "quantity": "150",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cucumber",
+        "quantity": "80",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "1",
+        "unit": "medium",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": "15",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Millet Khichdi",
+    "description": "A wholesome one-pot breakfast combining millet, lentils and vegetables.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/vegetable-millet-khichdi.jpg",
+    "preparation_time": 10,
+    "cooking_time": 25,
+    "servings": 2,
+    "calories": 220,
+    "protein": 9,
+    "carbohydrates": 38,
+    "fiber": 5,
+    "fat": 4,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Wash millet and yellow moong dal.",
+      "Heat oil in a cooker and add cumin seeds.",
+      "Add chopped carrot, beans and green peas.",
+      "Add millet, dal, turmeric, salt and water.",
+      "Pressure cook until all ingredients are soft.",
+      "Stir gently and serve warm."
+    ],
+    "cooking_tips": [
+      "Use foxtail or little millet.",
+      "Adjust water to make the khichdi softer."
+    ],
+    "ingredients": [
+      {
+        "name": "Foxtail Millet",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Yellow Moong Dal",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Beans",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Green Peas",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Turmeric Powder",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Seeds",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "8",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "350",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Paneer Vegetable Sandwich",
+    "description": "A filling whole-wheat sandwich with paneer, vegetables and mild seasoning.",
+    "category": "Breakfast",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/breakfast/paneer-vegetable-sandwich.jpg",
+    "preparation_time": 12,
+    "cooking_time": 8,
+    "servings": 2,
+    "calories": 290,
+    "protein": 15,
+    "carbohydrates": 34,
+    "fiber": 5,
+    "fat": 10,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Gluten-containing foods",
+      "Dairy products"
+    ],
+    "instructions": [
+      "Crumble paneer into a bowl.",
+      "Add chopped onion, tomato, capsicum and salt.",
+      "Mix the filling thoroughly.",
+      "Spread the mixture over whole-wheat bread slices.",
+      "Place another bread slice on top.",
+      "Toast both sides until crisp and serve."
+    ],
+    "cooking_tips": [
+      "Use fresh paneer and refrigerate it until preparation.",
+      "Add black pepper for extra flavor."
+    ],
+    "ingredients": [
+      {
+        "name": "Whole Wheat Brown Bread",
+        "quantity": "4",
+        "unit": "slices",
+        "allergen_tags": [
+          "Wheat"
+        ],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Paneer",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [
+          "Milk"
+        ],
+        "restriction_tags": [
+          "Dairy products"
+        ]
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Capsicum",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Tofu Vegetable Scramble",
+    "description": "A plant-based breakfast scramble with tofu and colorful vegetables.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/tofu-vegetable-scramble.jpg",
+    "preparation_time": 10,
+    "cooking_time": 12,
+    "servings": 2,
+    "calories": 190,
+    "protein": 15,
+    "carbohydrates": 12,
+    "fiber": 4,
+    "fat": 10,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Drain the tofu and crumble it into small pieces.",
+      "Heat oil in a pan and sauté chopped onion.",
+      "Add chopped capsicum and tomato.",
+      "Add crumbled tofu, turmeric and salt.",
+      "Cook for 5 to 7 minutes while stirring gently.",
+      "Serve hot."
+    ],
+    "cooking_tips": [
+      "Press tofu to remove excess water before cooking.",
+      "Check the tofu package for soy allergen information."
+    ],
+    "ingredients": [
+      {
+        "name": "Tofu",
+        "quantity": "200",
+        "unit": "g",
+        "allergen_tags": [
+          "Soy"
+        ],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Capsicum",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Turmeric Powder",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "8",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Ragi Roti",
+    "description": "A traditional finger millet flatbread mixed with onions and fresh herbs.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/vegetable-ragi-roti.jpg",
+    "preparation_time": 15,
+    "cooking_time": 15,
+    "servings": 2,
+    "calories": 210,
+    "protein": 6,
+    "carbohydrates": 35,
+    "fiber": 5,
+    "fat": 6,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Place ragi flour in a mixing bowl.",
+      "Add chopped onion, green chilli, coriander leaves and salt.",
+      "Add warm water gradually and knead into a soft dough.",
+      "Divide into equal portions and flatten each portion.",
+      "Cook on a hot pan on both sides until fully cooked.",
+      "Serve warm."
+    ],
+    "cooking_tips": [
+      "Use warm water to make the dough easier to handle.",
+      "Flatten the dough gently between greased sheets."
+    ],
+    "ingredients": [
+      {
+        "name": "Ragi Flour",
+        "quantity": "150",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Green Chilli",
+        "quantity": "1",
+        "unit": "piece",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Coriander Leaves",
+        "quantity": "10",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "120",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Handvo",
+    "description": "A savory Gujarati steamed and pan-cooked lentil and rice cake with vegetables.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/vegetable-handvo.jpg",
+    "preparation_time": 20,
+    "cooking_time": 30,
+    "servings": 2,
+    "calories": 260,
+    "protein": 11,
+    "carbohydrates": 39,
+    "fiber": 5,
+    "fat": 7,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Soak rice and mixed lentils separately for 4 hours.",
+      "Drain and grind them into a coarse batter.",
+      "Mix in grated bottle gourd, carrot, turmeric and salt.",
+      "Allow the batter to ferment in a warm place until slightly risen.",
+      "Heat a little oil in a covered pan and pour in the batter.",
+      "Cook on low heat until the center is cooked, turning carefully if needed."
+    ],
+    "cooking_tips": [
+      "Use a thick-bottomed pan to prevent burning.",
+      "Check the center with a toothpick before serving."
+    ],
+    "ingredients": [
+      {
+        "name": "Rice",
+        "quantity": "60",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Mixed Lentils",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Bottle Gourd",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Turmeric Powder",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "100",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Masala Egg Bhurji Toast",
+    "description": "Scrambled eggs with onions, tomatoes and spices served on toasted bread.",
+    "category": "Breakfast",
+    "dietary_type": "Eggetarian",
+    "image_url": "/images/recipes/breakfast/masala-egg-bhurji-toast.jpg",
+    "preparation_time": 10,
+    "cooking_time": 10,
+    "servings": 2,
+    "calories": 290,
+    "protein": 17,
+    "carbohydrates": 28,
+    "fiber": 3,
+    "fat": 12,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Eggs",
+      "Gluten-containing foods"
+    ],
+    "instructions": [
+      "Beat the eggs in a bowl with salt and turmeric.",
+      "Heat oil in a pan and sauté chopped onion and tomato.",
+      "Add the beaten eggs and stir continuously until fully cooked.",
+      "Toast the whole-wheat bread slices.",
+      "Place the egg bhurji over the toast and serve hot."
+    ],
+    "cooking_tips": [
+      "Cook eggs until both the white and yolk are fully set.",
+      "Add coriander leaves before serving."
+    ],
+    "ingredients": [
+      {
+        "name": "Eggs",
+        "quantity": "4",
+        "unit": "pieces",
+        "allergen_tags": [
+          "Eggs"
+        ],
+        "restriction_tags": []
+      },
+      {
+        "name": "Whole Wheat Brown Bread",
+        "quantity": "4",
+        "unit": "slices",
+        "allergen_tags": [
+          "Wheat"
+        ],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Turmeric Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "8",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Spinach Corn Omelette",
+    "description": "A protein-rich egg omelette filled with spinach and sweet corn.",
+    "category": "Breakfast",
+    "dietary_type": "Eggetarian",
+    "image_url": "/images/recipes/breakfast/spinach-corn-omelette.jpg",
+    "preparation_time": 10,
+    "cooking_time": 10,
+    "servings": 2,
+    "calories": 210,
+    "protein": 14,
+    "carbohydrates": 9,
+    "fiber": 2,
+    "fat": 13,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Eggs"
+    ],
+    "instructions": [
+      "Wash and finely chop the spinach.",
+      "Whisk eggs with salt and black pepper.",
+      "Heat oil in a pan and lightly sauté spinach and sweet corn.",
+      "Pour in the beaten eggs.",
+      "Cook over low heat until the bottom is set.",
+      "Fold the omelette and cook until the eggs are fully set."
+    ],
+    "cooking_tips": [
+      "Remove excess water from washed spinach.",
+      "Cook eggs thoroughly before serving."
+    ],
+    "ingredients": [
+      {
+        "name": "Eggs",
+        "quantity": "4",
+        "unit": "pieces",
+        "allergen_tags": [
+          "Eggs"
+        ],
+        "restriction_tags": []
+      },
+      {
+        "name": "Spinach",
+        "quantity": "60",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sweet Corn",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "8",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Greek Yogurt Fruit Oat Bowl",
+    "description": "A quick breakfast bowl with yogurt, oats and fresh seasonal fruit.",
+    "category": "Breakfast",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/breakfast/greek-yogurt-fruit-oat-bowl.jpg",
+    "preparation_time": 10,
+    "cooking_time": 0,
+    "servings": 2,
+    "calories": 250,
+    "protein": 14,
+    "carbohydrates": 35,
+    "fiber": 5,
+    "fat": 6,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Dairy products"
+    ],
+    "instructions": [
+      "Divide the Greek yogurt between two bowls.",
+      "Add rolled oats and mix gently.",
+      "Wash and chop the banana and apple.",
+      "Arrange the fruit over the yogurt and oats.",
+      "Sprinkle chia seeds on top and serve."
+    ],
+    "cooking_tips": [
+      "Use plain unsweetened yogurt to control added sugar.",
+      "Refrigerate briefly for a cooler breakfast."
+    ],
+    "ingredients": [
+      {
+        "name": "Greek Yogurt",
+        "quantity": "200",
+        "unit": "g",
+        "allergen_tags": [
+          "Milk"
+        ],
+        "restriction_tags": [
+          "Dairy products"
+        ]
+      },
+      {
+        "name": "Rolled Oats",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Banana",
+        "quantity": "1",
+        "unit": "medium",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Apple",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Chia Seeds",
+        "quantity": "10",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Banana Peanut Butter Oatmeal",
+    "description": "A creamy oat breakfast topped with banana and peanut butter.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/banana-peanut-butter-oatmeal.jpg",
+    "preparation_time": 5,
+    "cooking_time": 10,
+    "servings": 2,
+    "calories": 290,
+    "protein": 9,
+    "carbohydrates": 42,
+    "fiber": 6,
+    "fat": 11,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Add rolled oats and water to a saucepan.",
+      "Cook over medium heat while stirring until the oats soften.",
+      "Slice the banana.",
+      "Divide the oatmeal into two bowls.",
+      "Top with banana and peanut butter.",
+      "Mix gently and serve warm."
+    ],
+    "cooking_tips": [
+      "Use unsweetened peanut butter.",
+      "Peanut butter contains peanuts and must be excluded for people with peanut allergies."
+    ],
+    "ingredients": [
+      {
+        "name": "Rolled Oats",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Banana",
+        "quantity": "1",
+        "unit": "medium",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Peanut Butter",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [
+          "Peanuts"
+        ],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "300",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Apple Cinnamon Overnight Oats",
+    "description": "A no-cook breakfast made with oats, apple, chia seeds and cinnamon.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/apple-cinnamon-overnight-oats.jpg",
+    "preparation_time": 10,
+    "cooking_time": 0,
+    "servings": 2,
+    "calories": 240,
+    "protein": 7,
+    "carbohydrates": 40,
+    "fiber": 7,
+    "fat": 6,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Place rolled oats and chia seeds in a clean container.",
+      "Add unsweetened plant-based milk and cinnamon.",
+      "Mix thoroughly and fold in chopped apple.",
+      "Cover and refrigerate for at least 6 hours.",
+      "Stir before serving and add a little more milk if needed."
+    ],
+    "cooking_tips": [
+      "Prepare the oats the previous evening.",
+      "Keep refrigerated and consume within a safe storage period."
+    ],
+    "ingredients": [
+      {
+        "name": "Rolled Oats",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Apple",
+        "quantity": "1",
+        "unit": "medium",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Chia Seeds",
+        "quantity": "15",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Unsweetened Almond Milk",
+        "quantity": "250",
+        "unit": "ml",
+        "allergen_tags": [
+          "Tree Nuts"
+        ],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cinnamon Powder",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Sweet Potato Breakfast Hash",
+    "description": "A savory breakfast of pan-cooked sweet potato, capsicum and onion.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/sweet-potato-breakfast-hash.jpg",
+    "preparation_time": 10,
+    "cooking_time": 20,
+    "servings": 2,
+    "calories": 210,
+    "protein": 4,
+    "carbohydrates": 38,
+    "fiber": 6,
+    "fat": 6,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Peel and dice the sweet potato into small cubes.",
+      "Heat oil in a pan and add the sweet potato.",
+      "Cover and cook until partly tender, stirring occasionally.",
+      "Add chopped onion and capsicum.",
+      "Season with salt and black pepper.",
+      "Cook until the vegetables are tender and serve."
+    ],
+    "cooking_tips": [
+      "Cut sweet potato into evenly sized cubes.",
+      "Use a covered pan to help the sweet potato cook evenly."
+    ],
+    "ingredients": [
+      {
+        "name": "Sweet Potato",
+        "quantity": "250",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Capsicum",
+        "quantity": "60",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Moong Dal Vegetable Cheela",
+    "description": "A savory lentil pancake with vegetables, offering plant-based protein and fiber.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/moong-dal-vegetable-cheela.jpg",
+    "preparation_time": 15,
+    "cooking_time": 15,
+    "servings": 2,
+    "calories": 220,
+    "protein": 13,
+    "carbohydrates": 32,
+    "fiber": 6,
+    "fat": 5,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Soak yellow moong dal for at least 2 hours.",
+      "Drain and blend with ginger and water into a smooth batter.",
+      "Add chopped onion, carrot and salt.",
+      "Heat a lightly greased pan.",
+      "Spread the batter into small pancakes.",
+      "Cook both sides until golden and fully cooked."
+    ],
+    "cooking_tips": [
+      "Rest the batter briefly before cooking.",
+      "Add water gradually to maintain a spreadable consistency."
+    ],
+    "ingredients": [
+      {
+        "name": "Yellow Moong Dal",
+        "quantity": "150",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Ginger",
+        "quantity": "10",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "100",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Semiya Upma",
+    "description": "A light vermicelli breakfast prepared with vegetables and simple spices.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/vegetable-semiya-upma.jpg",
+    "preparation_time": 10,
+    "cooking_time": 15,
+    "servings": 2,
+    "calories": 240,
+    "protein": 7,
+    "carbohydrates": 40,
+    "fiber": 3,
+    "fat": 6,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ],
+    "instructions": [
+      "Dry roast vermicelli until lightly golden and set aside.",
+      "Heat oil in a pan and add cumin seeds.",
+      "Add chopped onion, carrot and green peas.",
+      "Sauté the vegetables until partly tender.",
+      "Add water and salt and bring to a boil.",
+      "Add roasted vermicelli and cook until soft and water is absorbed."
+    ],
+    "cooking_tips": [
+      "Use roasted vermicelli to reduce preparation time.",
+      "Check the vermicelli label because some varieties contain wheat."
+    ],
+    "ingredients": [
+      {
+        "name": "Wheat Vermicelli",
+        "quantity": "120",
+        "unit": "g",
+        "allergen_tags": [
+          "Wheat"
+        ],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Green Peas",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Seeds",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "250",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Chickpea Flour Vegetable Pancake",
+    "description": "A simple savory pancake made with chickpea flour, spinach and mild spices.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/chickpea-flour-vegetable-pancake.jpg",
+    "preparation_time": 12,
+    "cooking_time": 12,
+    "servings": 2,
+    "calories": 200,
+    "protein": 10,
+    "carbohydrates": 28,
+    "fiber": 5,
+    "fat": 6,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Mix chickpea flour, salt and turmeric in a bowl.",
+      "Add water gradually to form a smooth batter.",
+      "Stir in chopped spinach and onion.",
+      "Heat a non-stick pan and lightly grease it.",
+      "Pour the batter and spread into a pancake.",
+      "Cook both sides until firm and fully cooked."
+    ],
+    "cooking_tips": [
+      "Chop spinach finely for even cooking.",
+      "Serve with fresh tomato chutney."
+    ],
+    "ingredients": [
+      {
+        "name": "Besan Flour",
+        "quantity": "120",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Spinach",
+        "quantity": "60",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Turmeric Powder",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "120",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Mushroom Spinach Omelette",
+    "description": "An egg-based breakfast filled with mushrooms and spinach.",
+    "category": "Breakfast",
+    "dietary_type": "Eggetarian",
+    "image_url": "/images/recipes/breakfast/mushroom-spinach-omelette.jpg",
+    "preparation_time": 10,
+    "cooking_time": 12,
+    "servings": 2,
+    "calories": 220,
+    "protein": 16,
+    "carbohydrates": 6,
+    "fiber": 2,
+    "fat": 14,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Eggs"
+    ],
+    "instructions": [
+      "Clean and slice the mushrooms.",
+      "Wash and chop the spinach.",
+      "Whisk eggs with salt and black pepper.",
+      "Heat oil in a pan and cook mushrooms until softened.",
+      "Add spinach and cook briefly.",
+      "Pour in the eggs and cook until completely set."
+    ],
+    "cooking_tips": [
+      "Cook mushrooms until their released moisture evaporates.",
+      "Avoid serving partially cooked eggs."
+    ],
+    "ingredients": [
+      {
+        "name": "Eggs",
+        "quantity": "4",
+        "unit": "pieces",
+        "allergen_tags": [
+          "Eggs"
+        ],
+        "restriction_tags": []
+      },
+      {
+        "name": "Mushrooms",
+        "quantity": "80",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Spinach",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "8",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Quinoa Vegetable Breakfast Bowl",
+    "description": "A balanced savory bowl combining quinoa, vegetables and lemon seasoning.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/quinoa-vegetable-breakfast-bowl.jpg",
+    "preparation_time": 10,
+    "cooking_time": 20,
+    "servings": 2,
+    "calories": 250,
+    "protein": 9,
+    "carbohydrates": 40,
+    "fiber": 5,
+    "fat": 6,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Rinse quinoa thoroughly under running water.",
+      "Add quinoa and water to a saucepan and bring to a boil.",
+      "Reduce heat, cover and simmer until the grains are tender.",
+      "Steam or lightly sauté carrot, capsicum and green peas.",
+      "Combine the cooked quinoa and vegetables.",
+      "Add lemon juice and salt, mix and serve."
+    ],
+    "cooking_tips": [
+      "Rinse quinoa to remove its natural bitter coating.",
+      "Fluff cooked quinoa with a fork before mixing."
+    ],
+    "ingredients": [
+      {
+        "name": "Quinoa",
+        "quantity": "120",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Capsicum",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Green Peas",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": "15",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "250",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Stuffed Whole Wheat Paratha",
+    "description": "A whole-wheat flatbread stuffed with seasoned vegetables and cooked on a pan.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/vegetable-stuffed-whole-wheat-paratha.jpg",
+    "preparation_time": 20,
+    "cooking_time": 15,
+    "servings": 2,
+    "calories": 280,
+    "protein": 8,
+    "carbohydrates": 43,
+    "fiber": 6,
+    "fat": 8,
+    "saturated_fat": null,
+    "sugar": null,
+    "sodium": null,
+    "calcium": null,
+    "iron": null,
+    "potassium": null,
+    "vitamin_a": null,
+    "vitamin_c": null,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ],
+    "instructions": [
+      "Mix whole-wheat atta with water and a little salt to make a soft dough.",
+      "Grate carrot and finely chop cabbage and onion.",
+      "Season the vegetables with cumin and salt.",
+      "Divide the dough into portions and roll each into a small circle.",
+      "Place vegetable filling in the center, seal and roll gently.",
+      "Cook on a hot pan on both sides until cooked, using a little oil."
+    ],
+    "cooking_tips": [
+      "Remove excess moisture from the vegetable filling.",
+      "Roll gently to prevent the filling from breaking through."
+    ],
+    "ingredients": [
+      {
+        "name": "Whole Wheat Atta",
+        "quantity": "150",
+        "unit": "g",
+        "allergen_tags": [
+          "Wheat"
+        ],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Carrot",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cabbage",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "1",
+        "unit": "small",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Seeds",
+        "quantity": "2",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "10",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "90",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Ragi Vegetable Porridge",
+    "description": "A warm breakfast porridge made with finger millet flour and vegetables.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/ragi_vegetable_porridge.jpg",
+    "preparation_time": 10,
+    "cooking_time": 15,
+    "servings": 1,
+    "calories": 220,
+    "protein": 6,
+    "carbohydrates": 40,
+    "fiber": 5,
+    "fat": 4,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Mix ragi flour with a little water to make a smooth paste.",
+      "Heat the remaining water in a saucepan.",
+      "Add finely chopped carrot and beans.",
+      "Cook the vegetables until slightly tender.",
+      "Pour in the ragi mixture while stirring continuously.",
+      "Add salt and cumin powder.",
+      "Cook on low heat until the porridge thickens and the flour is fully cooked.",
+      "Serve warm."
+    ],
+    "cooking_tips": [
+      "Stir continuously while adding ragi to prevent lumps.",
+      "Adjust water depending on your preferred consistency."
+    ],
+    "ingredients": [
+      {
+        "name": "Ragi Flour (Finger Millet Flour)",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Green Beans",
+        "quantity": "25",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "250",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Spinach Corn Oats Pancakes",
+    "description": "Savory oat pancakes with spinach and sweet corn for a filling breakfast.",
+    "category": "Breakfast",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/breakfast/spinach_corn_oats_pancakes.jpg",
+    "preparation_time": 12,
+    "cooking_time": 15,
+    "servings": 1,
+    "calories": 260,
+    "protein": 10,
+    "carbohydrates": 36,
+    "fiber": 6,
+    "fat": 8,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Dairy products"
+    ],
+    "instructions": [
+      "Grind oats into a coarse flour.",
+      "Place the oat flour in a bowl.",
+      "Add chopped spinach and boiled sweet corn.",
+      "Add plain yogurt, cumin powder, salt and water.",
+      "Mix to form a thick pancake batter.",
+      "Heat a non-stick pan and lightly grease it with oil.",
+      "Pour a portion of batter and spread gently.",
+      "Cook both sides until golden and cooked through.",
+      "Serve warm."
+    ],
+    "cooking_tips": [
+      "Use certified gluten-free oats if gluten avoidance is required.",
+      "Add a little water if the batter becomes too thick."
+    ],
+    "ingredients": [
+      {
+        "name": "Rolled Oats",
+        "quantity": "45",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Spinach",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sweet Corn",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Plain Yogurt",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [
+          "Milk"
+        ],
+        "restriction_tags": [
+          "Dairy products"
+        ]
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "40",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Paneer Stuffed Multigrain Paratha",
+    "description": "A filling Indian flatbread stuffed with seasoned paneer.",
+    "category": "Breakfast",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/breakfast/paneer_stuffed_multigrain_paratha.jpg",
+    "preparation_time": 15,
+    "cooking_time": 15,
+    "servings": 1,
+    "calories": 340,
+    "protein": 16,
+    "carbohydrates": 40,
+    "fiber": 5,
+    "fat": 13,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Dairy products",
+      "Gluten-containing foods"
+    ],
+    "instructions": [
+      "Place multigrain flour in a bowl and add water gradually.",
+      "Knead into a soft dough and rest for ten minutes.",
+      "Crumble paneer in another bowl.",
+      "Add chopped coriander, cumin powder, chilli powder and salt.",
+      "Mix the stuffing evenly.",
+      "Divide the dough and roll one portion into a small circle.",
+      "Place the paneer stuffing in the center and seal the edges.",
+      "Roll gently into a paratha.",
+      "Cook on a hot pan using a little oil until both sides are golden.",
+      "Serve with plain yogurt."
+    ],
+    "cooking_tips": [
+      "Use a soft dough so the paratha does not crack.",
+      "Do not overfill the paratha."
+    ],
+    "ingredients": [
+      {
+        "name": "Multigrain Flour",
+        "quantity": "60",
+        "unit": "g",
+        "allergen_tags": [
+          "Wheat"
+        ],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Paneer",
+        "quantity": "60",
+        "unit": "g",
+        "allergen_tags": [
+          "Milk"
+        ],
+        "restriction_tags": [
+          "Dairy products"
+        ]
+      },
+      {
+        "name": "Coriander Leaves",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Chilli Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "40",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Moong Dal Spinach Pancakes",
+    "description": "Savory pancakes made from soaked yellow moong dal and fresh spinach.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/moong_dal_spinach_pancakes.jpg",
+    "preparation_time": 20,
+    "cooking_time": 15,
+    "servings": 1,
+    "calories": 250,
+    "protein": 14,
+    "carbohydrates": 35,
+    "fiber": 7,
+    "fat": 6,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Wash yellow moong dal and soak it for at least two hours.",
+      "Drain the soaked dal.",
+      "Grind the dal with a little water into a smooth batter.",
+      "Add chopped spinach, ginger, cumin and salt.",
+      "Mix the batter thoroughly.",
+      "Heat a non-stick pan and lightly grease it.",
+      "Pour a ladle of batter and spread into a pancake.",
+      "Cook until the bottom is golden.",
+      "Flip and cook the other side completely.",
+      "Serve warm with chutney."
+    ],
+    "cooking_tips": [
+      "Soaking helps the dal grind smoothly.",
+      "Keep the pancakes medium-sized for easier flipping."
+    ],
+    "ingredients": [
+      {
+        "name": "Yellow Moong Dal",
+        "quantity": "60",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Spinach",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Ginger",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Seeds",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "50",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Semolina Uttapam",
+    "description": "Soft semolina pancakes topped with finely chopped vegetables.",
+    "category": "Breakfast",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/breakfast/vegetable_semolina_uttapam.jpg",
+    "preparation_time": 15,
+    "cooking_time": 15,
+    "servings": 1,
+    "calories": 275,
+    "protein": 9,
+    "carbohydrates": 43,
+    "fiber": 4,
+    "fat": 8,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Gluten-containing foods",
+      "Dairy products"
+    ],
+    "instructions": [
+      "Add semolina to a mixing bowl.",
+      "Mix in plain yogurt and water.",
+      "Rest the batter for ten minutes.",
+      "Add chopped onion, tomato, carrot and coriander.",
+      "Add salt and cumin seeds, then mix.",
+      "Heat a non-stick pan and lightly grease it.",
+      "Pour a portion of batter and spread into a thick pancake.",
+      "Cook on low to medium heat until the base is golden.",
+      "Flip carefully and cook the other side.",
+      "Serve hot with chutney."
+    ],
+    "cooking_tips": [
+      "Allow the batter to rest so the semolina absorbs moisture.",
+      "Add a little water if the batter becomes too thick."
+    ],
+    "ingredients": [
+      {
+        "name": "Semolina (Rava)",
+        "quantity": "60",
+        "unit": "g",
+        "allergen_tags": [
+          "Wheat"
+        ],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Plain Yogurt",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [
+          "Milk"
+        ],
+        "restriction_tags": [
+          "Dairy products"
+        ]
+      },
+      {
+        "name": "Onion",
+        "quantity": "20",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "20",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "20",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Coriander Leaves",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "50",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Banana Peanut Butter Toast",
+    "description": "Whole wheat toast topped with banana slices and peanut butter.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/banana_peanut_butter_toast.jpg",
+    "preparation_time": 5,
+    "cooking_time": 3,
+    "servings": 1,
+    "calories": 300,
+    "protein": 10,
+    "carbohydrates": 42,
+    "fiber": 6,
+    "fat": 12,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ],
+    "instructions": [
+      "Toast the whole wheat bread until lightly crisp.",
+      "Peel the banana and slice it into thin rounds.",
+      "Spread peanut butter evenly over the toast.",
+      "Arrange the banana slices on top.",
+      "Sprinkle cinnamon powder if desired.",
+      "Serve immediately."
+    ],
+    "cooking_tips": [
+      "Choose peanut butter without added sugar where possible.",
+      "Check bread ingredients for milk or other allergens."
+    ],
+    "ingredients": [
+      {
+        "name": "Whole Wheat Brown Bread",
+        "quantity": "2",
+        "unit": "slices",
+        "allergen_tags": [
+          "Wheat"
+        ],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Banana",
+        "quantity": "80",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Peanut Butter",
+        "quantity": "20",
+        "unit": "g",
+        "allergen_tags": [
+          "Peanuts"
+        ],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cinnamon Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Tofu Scramble",
+    "description": "A plant-based breakfast scramble made with tofu and colorful vegetables.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/vegetable_tofu_scramble.jpg",
+    "preparation_time": 10,
+    "cooking_time": 12,
+    "servings": 1,
+    "calories": 230,
+    "protein": 17,
+    "carbohydrates": 15,
+    "fiber": 4,
+    "fat": 12,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Drain the tofu and crumble it into small pieces.",
+      "Chop onion, tomato and bell pepper.",
+      "Heat oil in a pan.",
+      "Add onion and cook until soft.",
+      "Add bell pepper and tomato and cook for three minutes.",
+      "Add crumbled tofu, turmeric, black pepper and salt.",
+      "Mix gently and cook for five minutes.",
+      "Garnish with coriander leaves.",
+      "Serve warm with toast or a side salad."
+    ],
+    "cooking_tips": [
+      "Drain tofu well to prevent excess moisture.",
+      "Use firm tofu for a better scramble texture."
+    ],
+    "ingredients": [
+      {
+        "name": "Tofu",
+        "quantity": "120",
+        "unit": "g",
+        "allergen_tags": [
+          "Soy"
+        ],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "25",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Turmeric Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Coriander Leaves",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Millet Upma",
+    "description": "A nutritious savory breakfast prepared with millet and fresh vegetables.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/vegetable_millet_upma.jpg",
+    "preparation_time": 10,
+    "cooking_time": 20,
+    "servings": 1,
+    "calories": 260,
+    "protein": 7,
+    "carbohydrates": 45,
+    "fiber": 6,
+    "fat": 6,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Wash the millet thoroughly and drain the water.",
+      "Chop carrot, beans and onion into small pieces.",
+      "Heat oil in a pan and add cumin seeds.",
+      "Add onion and cook until soft.",
+      "Add carrot and beans and saute for three minutes.",
+      "Add washed millet and mix gently.",
+      "Pour in water and add salt.",
+      "Cover and cook on low heat until the millet becomes soft.",
+      "Fluff gently and garnish with coriander leaves.",
+      "Serve warm."
+    ],
+    "cooking_tips": [
+      "Use the water ratio recommended for the millet variety.",
+      "Avoid stirring frequently while the millet cooks."
+    ],
+    "ingredients": [
+      {
+        "name": "Foxtail Millet",
+        "quantity": "60",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Green Beans",
+        "quantity": "25",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "25",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Seeds",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Coriander Leaves",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "150",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Mushroom Spinach Breakfast Toast",
+    "description": "Whole wheat toast topped with sauteed mushrooms and spinach.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/mushroom_spinach_breakfast_toast.jpg",
+    "preparation_time": 8,
+    "cooking_time": 10,
+    "servings": 1,
+    "calories": 230,
+    "protein": 9,
+    "carbohydrates": 34,
+    "fiber": 5,
+    "fat": 7,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ],
+    "instructions": [
+      "Wash and slice the mushrooms.",
+      "Wash and chop the spinach.",
+      "Heat oil in a pan and add chopped garlic.",
+      "Add mushrooms and cook until their moisture reduces.",
+      "Add spinach, black pepper and salt.",
+      "Cook until the spinach wilts.",
+      "Toast the whole wheat bread.",
+      "Spread the mushroom mixture over the toast.",
+      "Serve immediately."
+    ],
+    "cooking_tips": [
+      "Cook mushrooms on medium-high heat to avoid a watery topping.",
+      "Toast the bread just before serving."
+    ],
+    "ingredients": [
+      {
+        "name": "Whole Wheat Brown Bread",
+        "quantity": "2",
+        "unit": "slices",
+        "allergen_tags": [
+          "Wheat"
+        ],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Mushrooms",
+        "quantity": "70",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Spinach",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Garlic",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Carrot Peas Vegetable Poha",
+    "description": "Flattened rice cooked with carrots, peas and mild Indian spices.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/carrot_peas_vegetable_poha.jpg",
+    "preparation_time": 10,
+    "cooking_time": 12,
+    "servings": 1,
+    "calories": 245,
+    "protein": 6,
+    "carbohydrates": 44,
+    "fiber": 5,
+    "fat": 6,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Place poha in a sieve and rinse it gently.",
+      "Allow excess water to drain.",
+      "Heat oil in a pan and add cumin seeds.",
+      "Add chopped onion and cook until translucent.",
+      "Add carrot and peas and cook until tender.",
+      "Add turmeric and salt.",
+      "Add the drained poha and mix gently.",
+      "Cover and cook for two minutes.",
+      "Garnish with coriander leaves and lemon juice.",
+      "Serve warm."
+    ],
+    "cooking_tips": [
+      "Use thick poha to prevent it from becoming mushy.",
+      "Do not soak poha for too long."
+    ],
+    "ingredients": [
+      {
+        "name": "Poha (Flattened Rice)",
+        "quantity": "60",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Green Peas",
+        "quantity": "25",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "25",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Seeds",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Turmeric Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Coriander Leaves",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Chickpea Flour Vegetable Waffles",
+    "description": "Savory waffles prepared using chickpea flour and finely chopped vegetables.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/chickpea_flour_vegetable_waffles.jpg",
+    "preparation_time": 12,
+    "cooking_time": 12,
+    "servings": 1,
+    "calories": 270,
+    "protein": 12,
+    "carbohydrates": 38,
+    "fiber": 7,
+    "fat": 8,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Add besan to a mixing bowl.",
+      "Add chopped onion, carrot and coriander leaves.",
+      "Add cumin powder, turmeric and salt.",
+      "Pour water gradually and whisk into a thick batter.",
+      "Preheat and lightly grease a waffle maker.",
+      "Pour the batter into the waffle maker without overfilling.",
+      "Cook until the waffle is firm and lightly browned.",
+      "Remove carefully and serve warm."
+    ],
+    "cooking_tips": [
+      "Follow the waffle maker's cooking instructions.",
+      "Do not open the waffle maker too early."
+    ],
+    "ingredients": [
+      {
+        "name": "Besan (Gram Flour)",
+        "quantity": "60",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "20",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "25",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Coriander Leaves",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Turmeric Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "70",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Tomato Paneer Breakfast Sandwich",
+    "description": "A whole wheat sandwich filled with paneer, tomato and herbs.",
+    "category": "Breakfast",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/breakfast/tomato_paneer_breakfast_sandwich.jpg",
+    "preparation_time": 8,
+    "cooking_time": 7,
+    "servings": 1,
+    "calories": 320,
+    "protein": 17,
+    "carbohydrates": 38,
+    "fiber": 5,
+    "fat": 11,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Dairy products",
+      "Gluten-containing foods"
+    ],
+    "instructions": [
+      "Crumble paneer into a bowl.",
+      "Add chopped tomato, coriander leaves, black pepper and salt.",
+      "Mix the filling.",
+      "Spread the mixture evenly over one bread slice.",
+      "Cover with the second bread slice.",
+      "Heat a sandwich maker or pan.",
+      "Toast the sandwich until both sides are crisp and golden.",
+      "Cut into two pieces and serve."
+    ],
+    "cooking_tips": [
+      "Drain excess moisture from the tomato before mixing.",
+      "Use low heat when toasting in a pan."
+    ],
+    "ingredients": [
+      {
+        "name": "Whole Wheat Brown Bread",
+        "quantity": "2",
+        "unit": "slices",
+        "allergen_tags": [
+          "Wheat"
+        ],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Paneer",
+        "quantity": "60",
+        "unit": "g",
+        "allergen_tags": [
+          "Milk"
+        ],
+        "restriction_tags": [
+          "Dairy products"
+        ]
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Coriander Leaves",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Papaya Banana Breakfast Smoothie",
+    "description": "A refreshing fruit smoothie made with papaya, banana and yogurt.",
+    "category": "Breakfast",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/breakfast/papaya_banana_breakfast_smoothie.jpg",
+    "preparation_time": 8,
+    "cooking_time": 0,
+    "servings": 1,
+    "calories": 210,
+    "protein": 7,
+    "carbohydrates": 42,
+    "fiber": 5,
+    "fat": 3,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Dairy products"
+    ],
+    "instructions": [
+      "Wash and peel the papaya.",
+      "Remove the seeds and cut the flesh into cubes.",
+      "Peel and slice the banana.",
+      "Add papaya, banana and yogurt to a blender.",
+      "Add a little chilled water if needed.",
+      "Blend until smooth.",
+      "Pour into a glass and serve immediately."
+    ],
+    "cooking_tips": [
+      "Use ripe fruit for natural sweetness.",
+      "Avoid adding sugar unless necessary."
+    ],
+    "ingredients": [
+      {
+        "name": "Papaya",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Banana",
+        "quantity": "70",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Plain Yogurt",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [
+          "Milk"
+        ],
+        "restriction_tags": [
+          "Dairy products"
+        ]
+      },
+      {
+        "name": "Water",
+        "quantity": "30",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Green Peas Vegetable Sandwich",
+    "description": "A fiber-rich sandwich filled with mashed green peas and fresh vegetables.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/green_peas_vegetable_sandwich.jpg",
+    "preparation_time": 10,
+    "cooking_time": 6,
+    "servings": 1,
+    "calories": 265,
+    "protein": 10,
+    "carbohydrates": 43,
+    "fiber": 8,
+    "fat": 6,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ],
+    "instructions": [
+      "Boil green peas until soft and drain them.",
+      "Mash the peas coarsely with a fork.",
+      "Add chopped onion, tomato, black pepper and salt.",
+      "Mix the filling thoroughly.",
+      "Spread the filling on one slice of bread.",
+      "Cover with the second slice.",
+      "Toast in a sandwich maker or on a pan.",
+      "Serve warm."
+    ],
+    "cooking_tips": [
+      "Keep some peas whole for a pleasant texture.",
+      "Avoid adding too much filling near the edges."
+    ],
+    "ingredients": [
+      {
+        "name": "Green Peas",
+        "quantity": "70",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Whole Wheat Brown Bread",
+        "quantity": "2",
+        "unit": "slices",
+        "allergen_tags": [
+          "Wheat"
+        ],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Onion",
+        "quantity": "20",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "25",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Dalia Porridge",
+    "description": "A wholesome broken wheat porridge cooked with vegetables and mild spices.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/vegetable_dalia_porridge.jpg",
+    "preparation_time": 10,
+    "cooking_time": 20,
+    "servings": 1,
+    "calories": 250,
+    "protein": 8,
+    "carbohydrates": 45,
+    "fiber": 7,
+    "fat": 5,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ],
+    "instructions": [
+      "Wash the broken wheat and drain it.",
+      "Chop carrot, beans and onion.",
+      "Heat oil in a pressure cooker or saucepan.",
+      "Add cumin seeds and onion.",
+      "Add the chopped vegetables and saute briefly.",
+      "Add broken wheat, water and salt.",
+      "Pressure cook until soft, or simmer in a covered saucepan until tender.",
+      "Allow pressure to release naturally if using a pressure cooker.",
+      "Stir and serve warm."
+    ],
+    "cooking_tips": [
+      "Add more water for a softer porridge.",
+      "Cooking time depends on the broken wheat variety."
+    ],
+    "ingredients": [
+      {
+        "name": "Broken Wheat (Dalia)",
+        "quantity": "60",
+        "unit": "g",
+        "allergen_tags": [
+          "Wheat"
+        ],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Carrot",
+        "quantity": "25",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Green Beans",
+        "quantity": "25",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "20",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Seeds",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "200",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Masala Scrambled Egg Toast",
+    "description": "A protein-rich breakfast of spiced scrambled eggs served over toasted bread.",
+    "category": "Breakfast",
+    "dietary_type": "Eggetarian",
+    "image_url": "/images/recipes/breakfast/masala_scrambled_egg_toast.jpg",
+    "preparation_time": 7,
+    "cooking_time": 8,
+    "servings": 1,
+    "calories": 290,
+    "protein": 17,
+    "carbohydrates": 29,
+    "fiber": 4,
+    "fat": 12,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ],
+    "instructions": [
+      "Crack the eggs into a bowl.",
+      "Add a pinch of salt and black pepper and whisk.",
+      "Heat oil in a pan.",
+      "Add chopped onion and tomato and cook until soft.",
+      "Pour in the beaten eggs.",
+      "Stir gently until the eggs are fully cooked and softly scrambled.",
+      "Toast the bread.",
+      "Serve the scrambled eggs with the toast."
+    ],
+    "cooking_tips": [
+      "Cook eggs thoroughly until no liquid egg remains.",
+      "Use low heat for softer scrambled eggs."
+    ],
+    "ingredients": [
+      {
+        "name": "Eggs",
+        "quantity": "2",
+        "unit": "pieces",
+        "allergen_tags": [
+          "Eggs"
+        ],
+        "restriction_tags": []
+      },
+      {
+        "name": "Whole Wheat Brown Bread",
+        "quantity": "2",
+        "unit": "slices",
+        "allergen_tags": [
+          "Wheat"
+        ],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Onion",
+        "quantity": "20",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "25",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Coconut Rice Flour Pancakes",
+    "description": "Soft rice flour pancakes with coconut and a mild natural sweetness.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/coconut_rice_flour_pancakes.jpg",
+    "preparation_time": 10,
+    "cooking_time": 12,
+    "servings": 1,
+    "calories": 280,
+    "protein": 5,
+    "carbohydrates": 46,
+    "fiber": 3,
+    "fat": 9,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Add rice flour and grated coconut to a bowl.",
+      "Add mashed banana and a pinch of salt.",
+      "Pour in water gradually and mix into a smooth batter.",
+      "Heat a non-stick pan and lightly grease it.",
+      "Pour a small portion of batter onto the pan.",
+      "Spread gently into a small pancake.",
+      "Cook until the edges become firm.",
+      "Flip and cook the other side.",
+      "Serve warm."
+    ],
+    "cooking_tips": [
+      "Use ripe banana for natural sweetness.",
+      "Keep the pancakes small to make flipping easier."
+    ],
+    "ingredients": [
+      {
+        "name": "Rice Flour",
+        "quantity": "55",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Fresh Coconut",
+        "quantity": "20",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Banana",
+        "quantity": "60",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "60",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Beetroot Idli",
+    "description": "Soft steamed idlis colored naturally with beetroot puree.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/beetroot_idli.jpg",
+    "preparation_time": 10,
+    "cooking_time": 15,
+    "servings": 1,
+    "calories": 220,
+    "protein": 7,
+    "carbohydrates": 43,
+    "fiber": 4,
+    "fat": 2,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Wash and peel the beetroot.",
+      "Grate the beetroot and blend with a little water into a smooth puree.",
+      "Place prepared idli batter in a bowl.",
+      "Add the beetroot puree and mix evenly.",
+      "Grease the idli moulds lightly.",
+      "Pour the batter into each mould.",
+      "Steam until the idlis are cooked through.",
+      "Allow them to cool slightly before removing.",
+      "Serve with sambar or chutney."
+    ],
+    "cooking_tips": [
+      "Use fermented idli batter for a soft texture.",
+      "Do not overfill the moulds."
+    ],
+    "ingredients": [
+      {
+        "name": "Idli Batter",
+        "quantity": "150",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Beetroot",
+        "quantity": "40",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "2",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "30",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Corn Paneer Breakfast Wrap",
+    "description": "A whole wheat wrap filled with paneer, sweet corn and vegetables.",
+    "category": "Breakfast",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/breakfast/corn_paneer_breakfast_wrap.jpg",
+    "preparation_time": 12,
+    "cooking_time": 10,
+    "servings": 1,
+    "calories": 335,
+    "protein": 17,
+    "carbohydrates": 42,
+    "fiber": 6,
+    "fat": 11,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Dairy products",
+      "Gluten-containing foods"
+    ],
+    "instructions": [
+      "Crumble paneer into a bowl.",
+      "Add boiled sweet corn, chopped onion and bell pepper.",
+      "Season with cumin powder, black pepper and salt.",
+      "Heat oil in a pan and cook the filling for three to four minutes.",
+      "Warm the whole wheat roti on a pan.",
+      "Place the filling in the center of the roti.",
+      "Fold the sides and roll tightly.",
+      "Toast briefly and serve."
+    ],
+    "cooking_tips": [
+      "Avoid making the filling too wet.",
+      "Warm the roti before rolling to prevent cracking."
+    ],
+    "ingredients": [
+      {
+        "name": "Whole Wheat Atta",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [
+          "Wheat"
+        ],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Paneer",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [
+          "Milk"
+        ],
+        "restriction_tags": [
+          "Dairy products"
+        ]
+      },
+      {
+        "name": "Sweet Corn",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "20",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": "20",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "25",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Pear Almond Oatmeal",
+    "description": "Warm oatmeal topped with fresh pear and sliced almonds.",
+    "category": "Breakfast",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/breakfast/pear_almond_oatmeal.jpg",
+    "preparation_time": 5,
+    "cooking_time": 10,
+    "servings": 1,
+    "calories": 310,
+    "protein": 10,
+    "carbohydrates": 45,
+    "fiber": 7,
+    "fat": 11,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Dairy products",
+      "Tree nuts",
+      "Gluten-containing foods"
+    ],
+    "instructions": [
+      "Add oats and milk to a saucepan.",
+      "Cook over low heat while stirring.",
+      "Wash, core and dice the pear.",
+      "Add the pear to the oats and cook until soft.",
+      "Transfer to a serving bowl.",
+      "Top with sliced almonds and cinnamon.",
+      "Serve warm."
+    ],
+    "cooking_tips": [
+      "Use certified gluten-free oats if needed.",
+      "Add water or milk to adjust the consistency."
+    ],
+    "ingredients": [
+      {
+        "name": "Rolled Oats",
+        "quantity": "45",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Milk",
+        "quantity": "150",
+        "unit": "ml",
+        "allergen_tags": [
+          "Milk"
+        ],
+        "restriction_tags": [
+          "Dairy products"
+        ]
+      },
+      {
+        "name": "Pear",
+        "quantity": "80",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Almonds",
+        "quantity": "10",
+        "unit": "g",
+        "allergen_tags": [
+          "Tree Nuts"
+        ],
+        "restriction_tags": [
+          "Tree nuts"
+        ]
+      },
+      {
+        "name": "Cinnamon Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Cucumber Mint Savory Yogurt Bowl",
+    "description": "A cooling breakfast bowl with yogurt, cucumber, mint and roasted cumin.",
+    "category": "Breakfast",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/breakfast/cucumber_mint_savory_yogurt_bowl.jpg",
+    "preparation_time": 8,
+    "cooking_time": 0,
+    "servings": 1,
+    "calories": 175,
+    "protein": 9,
+    "carbohydrates": 15,
+    "fiber": 2,
+    "fat": 8,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Dairy products"
+    ],
+    "instructions": [
+      "Wash and finely chop the cucumber.",
+      "Whisk the plain yogurt until smooth.",
+      "Add cucumber and chopped mint leaves.",
+      "Add roasted cumin powder and salt.",
+      "Mix all ingredients.",
+      "Refrigerate briefly if desired.",
+      "Serve chilled."
+    ],
+    "cooking_tips": [
+      "Use thick yogurt for a creamy texture.",
+      "Add cucumber just before serving to retain freshness."
+    ],
+    "ingredients": [
+      {
+        "name": "Plain Yogurt",
+        "quantity": "150",
+        "unit": "g",
+        "allergen_tags": [
+          "Milk"
+        ],
+        "restriction_tags": [
+          "Dairy products"
+        ]
+      },
+      {
+        "name": "Cucumber",
+        "quantity": "70",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Mint Leaves",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Lentil Vegetable Breakfast Soup",
+    "description": "A light but filling breakfast soup made with lentils and vegetables.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/lentil_vegetable_breakfast_soup.jpg",
+    "preparation_time": 10,
+    "cooking_time": 25,
+    "servings": 1,
+    "calories": 230,
+    "protein": 13,
+    "carbohydrates": 36,
+    "fiber": 9,
+    "fat": 4,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Wash the lentils thoroughly.",
+      "Chop carrot, tomato and onion.",
+      "Add lentils, vegetables and water to a saucepan.",
+      "Add turmeric and cumin powder.",
+      "Bring to a boil and simmer until the lentils are soft.",
+      "Mash some lentils to thicken the soup.",
+      "Add salt and black pepper.",
+      "Simmer for two more minutes.",
+      "Serve warm."
+    ],
+    "cooking_tips": [
+      "Soak lentils beforehand to reduce cooking time.",
+      "Adjust water to achieve your preferred soup consistency."
+    ],
+    "ingredients": [
+      {
+        "name": "Red Lentils (Masoor Dal)",
+        "quantity": "50",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "20",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Turmeric Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "250",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Avocado Egg Breakfast Toast",
+    "description": "Whole wheat toast topped with mashed avocado and a cooked egg.",
+    "category": "Breakfast",
+    "dietary_type": "Eggetarian",
+    "image_url": "/images/recipes/breakfast/avocado_egg_breakfast_toast.jpg",
+    "preparation_time": 7,
+    "cooking_time": 7,
+    "servings": 1,
+    "calories": 320,
+    "protein": 14,
+    "carbohydrates": 31,
+    "fiber": 8,
+    "fat": 17,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ],
+    "instructions": [
+      "Toast the bread until crisp.",
+      "Cut the avocado, remove the seed and scoop out the flesh.",
+      "Mash the avocado with lemon juice, salt and black pepper.",
+      "Heat a non-stick pan and cook the egg until fully set.",
+      "Spread mashed avocado over the toast.",
+      "Place the cooked egg on top.",
+      "Serve immediately."
+    ],
+    "cooking_tips": [
+      "Use ripe avocado for easy mashing.",
+      "Cook the egg thoroughly."
+    ],
+    "ingredients": [
+      {
+        "name": "Whole Wheat Brown Bread",
+        "quantity": "2",
+        "unit": "slices",
+        "allergen_tags": [
+          "Wheat"
+        ],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Avocado",
+        "quantity": "60",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Eggs",
+        "quantity": "1",
+        "unit": "piece",
+        "allergen_tags": [
+          "Eggs"
+        ],
+        "restriction_tags": []
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Pumpkin Seed Banana Smoothie Bowl",
+    "description": "A thick banana smoothie bowl topped with pumpkin seeds.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/pumpkin_seed_banana_smoothie_bowl.jpg",
+    "preparation_time": 8,
+    "cooking_time": 0,
+    "servings": 1,
+    "calories": 250,
+    "protein": 8,
+    "carbohydrates": 38,
+    "fiber": 6,
+    "fat": 9,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Peel and slice the banana.",
+      "Place the banana and soy milk in a blender.",
+      "Blend until thick and smooth.",
+      "Pour into a bowl.",
+      "Sprinkle pumpkin seeds over the top.",
+      "Serve immediately."
+    ],
+    "cooking_tips": [
+      "Use frozen banana slices for a thicker bowl.",
+      "Check the soy milk label for added sugar and allergens."
+    ],
+    "ingredients": [
+      {
+        "name": "Banana",
+        "quantity": "120",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Soy Milk",
+        "quantity": "100",
+        "unit": "ml",
+        "allergen_tags": [
+          "Soy"
+        ],
+        "restriction_tags": []
+      },
+      {
+        "name": "Pumpkin Seeds",
+        "quantity": "10",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Rice Flour Appe",
+    "description": "Small savory rice flour dumplings cooked with vegetables in an appe pan.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/vegetable_rice_flour_appe.jpg",
+    "preparation_time": 12,
+    "cooking_time": 15,
+    "servings": 1,
+    "calories": 260,
+    "protein": 6,
+    "carbohydrates": 45,
+    "fiber": 4,
+    "fat": 7,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Add rice flour to a mixing bowl.",
+      "Add chopped onion, carrot and coriander leaves.",
+      "Add cumin seeds, salt and water.",
+      "Mix into a thick batter.",
+      "Preheat and lightly grease an appe pan.",
+      "Pour batter into each mould.",
+      "Cover and cook until the bottoms are golden.",
+      "Turn each appe and cook the other side.",
+      "Serve warm with chutney."
+    ],
+    "cooking_tips": [
+      "Keep the batter thick enough to hold its shape.",
+      "Cook on medium-low heat so the centers cook properly."
+    ],
+    "ingredients": [
+      {
+        "name": "Rice Flour",
+        "quantity": "60",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "20",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "25",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Coriander Leaves",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Seeds",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "70",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Apple Walnut Breakfast Porridge",
+    "description": "A warm grain porridge topped with apple pieces and walnuts.",
+    "category": "Breakfast",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/breakfast/apple_walnut_breakfast_porridge.jpg",
+    "preparation_time": 8,
+    "cooking_time": 15,
+    "servings": 1,
+    "calories": 295,
+    "protein": 9,
+    "carbohydrates": 45,
+    "fiber": 6,
+    "fat": 10,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Tree nuts",
+      "Dairy products"
+    ],
+    "instructions": [
+      "Add rolled oats and milk to a saucepan.",
+      "Cook on low heat while stirring.",
+      "Wash, core and chop the apple.",
+      "Add apple pieces and cinnamon powder.",
+      "Cook until the oats are soft and the apple is tender.",
+      "Transfer to a bowl.",
+      "Top with chopped walnuts and serve."
+    ],
+    "cooking_tips": [
+      "Use unsweetened milk to avoid extra added sugar.",
+      "Add walnuts just before serving for crunch."
+    ],
+    "ingredients": [
+      {
+        "name": "Rolled Oats",
+        "quantity": "45",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Milk",
+        "quantity": "150",
+        "unit": "ml",
+        "allergen_tags": [
+          "Milk"
+        ],
+        "restriction_tags": [
+          "Dairy products"
+        ]
+      },
+      {
+        "name": "Apple",
+        "quantity": "70",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Walnuts",
+        "quantity": "10",
+        "unit": "g",
+        "allergen_tags": [
+          "Tree Nuts"
+        ],
+        "restriction_tags": [
+          "Tree nuts"
+        ]
+      },
+      {
+        "name": "Cinnamon Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Egg Muffins",
+    "description": "Oven-baked egg muffins with spinach, tomato and bell pepper.",
+    "category": "Breakfast",
+    "dietary_type": "Eggetarian",
+    "image_url": "/images/recipes/breakfast/vegetable_egg_muffins.jpg",
+    "preparation_time": 10,
+    "cooking_time": 18,
+    "servings": 1,
+    "calories": 220,
+    "protein": 16,
+    "carbohydrates": 9,
+    "fiber": 2,
+    "fat": 13,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Preheat the oven to 180 degrees Celsius.",
+      "Chop spinach, tomato and bell pepper finely.",
+      "Crack the eggs into a bowl and whisk.",
+      "Add the vegetables, black pepper and salt.",
+      "Lightly grease muffin moulds.",
+      "Pour the egg mixture into the moulds.",
+      "Bake until the centers are fully set.",
+      "Allow to cool slightly before removing.",
+      "Serve warm."
+    ],
+    "cooking_tips": [
+      "Do not fill muffin moulds to the top.",
+      "Check that the egg centers are fully cooked before serving."
+    ],
+    "ingredients": [
+      {
+        "name": "Eggs",
+        "quantity": "2",
+        "unit": "pieces",
+        "allergen_tags": [
+          "Eggs"
+        ],
+        "restriction_tags": []
+      },
+      {
+        "name": "Spinach",
+        "quantity": "25",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": "25",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Bell Pepper",
+        "quantity": "20",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "3",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Ragi Idli with Coconut Chutney",
+    "description": "Steamed finger millet idlis served with a simple coconut chutney.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/ragi_idli_coconut_chutney.jpg",
+    "preparation_time": 10,
+    "cooking_time": 15,
+    "servings": 1,
+    "calories": 240,
+    "protein": 7,
+    "carbohydrates": 45,
+    "fiber": 5,
+    "fat": 4,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Place prepared ragi idli batter in a bowl.",
+      "Grease the idli moulds lightly.",
+      "Pour batter into the moulds.",
+      "Steam until the idlis are cooked through.",
+      "For chutney, grind fresh coconut, green chilli and water.",
+      "Add salt and blend until smooth.",
+      "Remove idlis from the moulds after cooling slightly.",
+      "Serve with coconut chutney."
+    ],
+    "cooking_tips": [
+      "Use fermented batter for a soft texture.",
+      "Add water gradually while grinding chutney."
+    ],
+    "ingredients": [
+      {
+        "name": "Ragi Idli Batter",
+        "quantity": "150",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Fresh Coconut",
+        "quantity": "25",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Green Chilli",
+        "quantity": "3",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "35",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Salt",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Banana Chia Breakfast Pudding",
+    "description": "A make-ahead breakfast pudding prepared with chia seeds, milk and banana.",
+    "category": "Breakfast",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/breakfast/banana_chia_breakfast_pudding.jpg",
+    "preparation_time": 8,
+    "cooking_time": 0,
+    "servings": 1,
+    "calories": 270,
+    "protein": 9,
+    "carbohydrates": 37,
+    "fiber": 10,
+    "fat": 10,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Dairy products"
+    ],
+    "instructions": [
+      "Pour milk into a clean bowl or jar.",
+      "Add chia seeds and stir well.",
+      "Wait five minutes and stir again to prevent clumping.",
+      "Cover and refrigerate for at least four hours.",
+      "Mash half the banana and mix it into the pudding.",
+      "Slice the remaining banana and place it on top.",
+      "Serve chilled."
+    ],
+    "cooking_tips": [
+      "Stir twice during the first ten minutes for an even texture.",
+      "Add a little milk if the pudding becomes too thick."
+    ],
+    "ingredients": [
+      {
+        "name": "Chia Seeds",
+        "quantity": "20",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Milk",
+        "quantity": "150",
+        "unit": "ml",
+        "allergen_tags": [
+          "Milk"
+        ],
+        "restriction_tags": [
+          "Dairy products"
+        ]
+      },
+      {
+        "name": "Banana",
+        "quantity": "80",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Stuffed Oats Paratha",
+    "description": "A whole wheat flatbread stuffed with oats and seasoned vegetables.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/vegetable_stuffed_oats_paratha.jpg",
+    "preparation_time": 15,
+    "cooking_time": 15,
+    "servings": 1,
+    "calories": 310,
+    "protein": 10,
+    "carbohydrates": 48,
+    "fiber": 7,
+    "fat": 8,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ],
+    "instructions": [
+      "Grind oats into a coarse powder.",
+      "Mix the oat powder with grated carrot, chopped onion, coriander and cumin.",
+      "Add salt and mix the stuffing.",
+      "Place whole wheat atta in a bowl and knead with water into a soft dough.",
+      "Rest the dough for ten minutes.",
+      "Roll a small dough ball into a circle.",
+      "Place the vegetable-oat stuffing in the center.",
+      "Seal the edges and roll gently into a paratha.",
+      "Cook on a hot pan using a little oil until both sides are fully cooked.",
+      "Serve warm."
+    ],
+    "cooking_tips": [
+      "Squeeze excess moisture from grated vegetables.",
+      "Roll gently to prevent the filling from escaping."
+    ],
+    "ingredients": [
+      {
+        "name": "Whole Wheat Atta",
+        "quantity": "55",
+        "unit": "g",
+        "allergen_tags": [
+          "Wheat"
+        ],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Rolled Oats",
+        "quantity": "20",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": [
+          "Gluten-containing foods"
+        ]
+      },
+      {
+        "name": "Carrot",
+        "quantity": "30",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "20",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Coriander Leaves",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Seeds",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "35",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Mango Yogurt Breakfast Bowl",
+    "description": "A refreshing bowl of yogurt, ripe mango and pumpkin seeds.",
+    "category": "Breakfast",
+    "dietary_type": "Vegetarian",
+    "image_url": "/images/recipes/breakfast/mango_yogurt_breakfast_bowl.jpg",
+    "preparation_time": 8,
+    "cooking_time": 0,
+    "servings": 1,
+    "calories": 230,
+    "protein": 10,
+    "carbohydrates": 34,
+    "fiber": 3,
+    "fat": 7,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [
+      "Dairy products"
+    ],
+    "instructions": [
+      "Wash, peel and dice the mango.",
+      "Place plain yogurt in a serving bowl.",
+      "Whisk until smooth.",
+      "Add mango pieces.",
+      "Sprinkle pumpkin seeds on top.",
+      "Refrigerate briefly if desired.",
+      "Serve chilled."
+    ],
+    "cooking_tips": [
+      "Choose ripe mango for natural sweetness.",
+      "Use plain unsweetened yogurt."
+    ],
+    "ingredients": [
+      {
+        "name": "Plain Yogurt",
+        "quantity": "150",
+        "unit": "g",
+        "allergen_tags": [
+          "Milk"
+        ],
+        "restriction_tags": [
+          "Dairy products"
+        ]
+      },
+      {
+        "name": "Mango",
+        "quantity": "100",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Pumpkin Seeds",
+        "quantity": "10",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  },
+  {
+    "name": "Vegetable Quinoa Breakfast Pancakes",
+    "description": "Savory pancakes prepared with cooked quinoa, vegetables and herbs.",
+    "category": "Breakfast",
+    "dietary_type": "Vegan",
+    "image_url": "/images/recipes/breakfast/vegetable_quinoa_breakfast_pancakes.jpg",
+    "preparation_time": 12,
+    "cooking_time": 12,
+    "servings": 1,
+    "calories": 275,
+    "protein": 10,
+    "carbohydrates": 40,
+    "fiber": 6,
+    "fat": 8,
+    "allergen_verification_status": "Unverified",
+    "restriction_tags": [],
+    "instructions": [
+      "Rinse quinoa and cook it in water until tender.",
+      "Allow the cooked quinoa to cool.",
+      "Place quinoa in a bowl.",
+      "Add grated carrot, chopped onion and coriander leaves.",
+      "Add rice flour, cumin powder, salt and a little water.",
+      "Mix into a thick batter.",
+      "Heat a non-stick pan and lightly grease it.",
+      "Pour a portion of batter and shape into a pancake.",
+      "Cook both sides until golden and firm.",
+      "Serve warm with chutney."
+    ],
+    "cooking_tips": [
+      "Cool the quinoa before mixing the batter.",
+      "Use only enough water to bind the ingredients."
+    ],
+    "ingredients": [
+      {
+        "name": "Quinoa",
+        "quantity": "45",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Rice Flour",
+        "quantity": "25",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Carrot",
+        "quantity": "25",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Onion",
+        "quantity": "20",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Coriander Leaves",
+        "quantity": "5",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Cumin Powder",
+        "quantity": "1",
+        "unit": "g",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Sunflower Oil",
+        "quantity": "5",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      },
+      {
+        "name": "Water",
+        "quantity": "40",
+        "unit": "ml",
+        "allergen_tags": [],
+        "restriction_tags": []
+      }
+    ]
+  }
+]

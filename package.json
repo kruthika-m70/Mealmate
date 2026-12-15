@@ -1,0 +1,32 @@
+{
+  "name": "mealmate",
+  "version": "1.0.0",
+  "description": "MealMate – Personalized Meal Planner and Health Management System (Day 1: User Authentication Module)",
+  "private": true,
+  "scripts": {
+    "start": "concurrently --kill-others-on-fail -n \"BACKEND,FRONTEND\" -c \"blue,green\" \"npm run backend\" \"npm run frontend\"",
+    "dev": "concurrently --kill-others-on-fail -n \"BACKEND,FRONTEND\" -c \"blue,green\" \"npm run backend\" \"npm run frontend\"",
+    "backend": "npm --prefix backend run dev",
+    "backend:start": "npm --prefix backend start",
+    "frontend": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "test": "npm --prefix backend run test:all",
+    "test:recipes": "npm --prefix backend run test:recipes",
+    "test:e2e": "npm --prefix backend run test:e2e",
+    "migrate:day3": "npm --prefix backend run migrate:day3",
+    "install-all": "npm install && npm --prefix backend install && npm --prefix frontend install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "keywords": [
+    "mealmate",
+    "react",
+    "express",
+    "mysql",
+    "jwt",
+    "auth"
+  ],
+  "author": "MealMate Team",
+  "license": "ISC"
+}

@@ -1,0 +1,1399 @@
+[
+  {
+    "id": 84,
+    "name": "Almonds",
+    "allergen_tags": [
+      "Tree Nuts"
+    ],
+    "restriction_tags": [
+      "Tree nuts",
+      "Tree Nuts"
+    ]
+  },
+  {
+    "id": 172,
+    "name": "Amaranth Leaves",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 113,
+    "name": "Apple",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 142,
+    "name": "Avocado",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 112,
+    "name": "Banana",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 35,
+    "name": "Basmati Rice",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 37,
+    "name": "Bay Leaf",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 100,
+    "name": "Beans",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 137,
+    "name": "Beetroot",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 129,
+    "name": "Bell Pepper",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 132,
+    "name": "Besan (Gram Flour)",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 98,
+    "name": "Besan Flour",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 155,
+    "name": "Black Beans",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 63,
+    "name": "Black Pepper",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 78,
+    "name": "Black Salt",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 89,
+    "name": "Blueberries",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 110,
+    "name": "Bottle Gourd",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 153,
+    "name": "Broccoli",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 99,
+    "name": "Broken Wheat",
+    "allergen_tags": [
+      "Wheat"
+    ],
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ]
+  },
+  {
+    "id": 134,
+    "name": "Broken Wheat (Dalia)",
+    "allergen_tags": [
+      "Wheat"
+    ],
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ]
+  },
+  {
+    "id": 147,
+    "name": "Brown Rice",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 121,
+    "name": "Cabbage",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 107,
+    "name": "Capsicum",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 92,
+    "name": "Carrot",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 60,
+    "name": "Carrots",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 16,
+    "name": "Cashew Nuts",
+    "allergen_tags": [
+      "Tree Nuts"
+    ],
+    "restriction_tags": []
+  },
+  {
+    "id": 168,
+    "name": "Cauliflower",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 82,
+    "name": "Chaat Masala",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 171,
+    "name": "Chana Dal",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 186,
+    "name": "Cheddar Cheese",
+    "allergen_tags": [
+      "Milk"
+    ],
+    "restriction_tags": [
+      "Dairy products"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Chia Seeds",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 53,
+    "name": "Chicken Breast",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 185,
+    "name": "Chicken Mince",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 146,
+    "name": "Chickpeas",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 127,
+    "name": "Chilli Powder",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 32,
+    "name": "Chopped Onion",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 33,
+    "name": "Chopped Tomato",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 116,
+    "name": "Cinnamon Powder",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 38,
+    "name": "Cinnamon Stick",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 181,
+    "name": "Coconut Milk",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 54,
+    "name": "Cooked Brown Rice",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 198,
+    "name": "Cooked Chickpeas",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 206,
+    "name": "Cooked Lentils",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 202,
+    "name": "Cooked Rice",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 97,
+    "name": "Coriander Leaves",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 59,
+    "name": "Coriander Powder",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 196,
+    "name": "Cottage Cheese",
+    "allergen_tags": [
+      "Milk"
+    ],
+    "restriction_tags": [
+      "Dairy products"
+    ]
+  },
+  {
+    "id": 156,
+    "name": "Couscous",
+    "allergen_tags": [
+      "Wheat"
+    ],
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Crisp Apple",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 105,
+    "name": "Cucumber",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 124,
+    "name": "Cumin Powder",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 43,
+    "name": "Cumin Seeds",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 15,
+    "name": "Curry Leaves",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 192,
+    "name": "Dates",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 29,
+    "name": "Diced Boiled Potato",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 18,
+    "name": "Diced Carrots",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 80,
+    "name": "Diced Cucumber",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 81,
+    "name": "Diced Tomatoes",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 7,
+    "name": "Dosa Batter",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 158,
+    "name": "Dried Oregano",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 148,
+    "name": "Drumstick",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 183,
+    "name": "Edamame",
+    "allergen_tags": [
+      "Soy"
+    ],
+    "restriction_tags": []
+  },
+  {
+    "id": 173,
+    "name": "Eggplant",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 30,
+    "name": "Eggs",
+    "allergen_tags": [
+      "Eggs"
+    ],
+    "restriction_tags": []
+  },
+  {
+    "id": 58,
+    "name": "Extra Virgin Olive Oil",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 160,
+    "name": "Fenugreek Leaves",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 3,
+    "name": "Fenugreek Seeds",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 9,
+    "name": "Finely Chopped Capsicum",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 152,
+    "name": "Firm Tofu",
+    "allergen_tags": [
+      "Soy"
+    ],
+    "restriction_tags": []
+  },
+  {
+    "id": 102,
+    "name": "Flattened Rice",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 26,
+    "name": "Flattened Rice (Poha)",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 64,
+    "name": "Foxtail Millet",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 70,
+    "name": "Fresh Asparagus",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 52,
+    "name": "Fresh Baby Spinach",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 162,
+    "name": "Fresh Basil",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 55,
+    "name": "Fresh Broccoli",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 136,
+    "name": "Fresh Coconut",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 10,
+    "name": "Fresh Coriander",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 77,
+    "name": "Fresh Mint",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 46,
+    "name": "Fresh Mint Leaves",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 65,
+    "name": "Fresh Paneer",
+    "allergen_tags": [
+      "Milk"
+    ],
+    "restriction_tags": [
+      "Dairy products"
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Fresh Strawberries",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 193,
+    "name": "Fruit Salt",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 47,
+    "name": "Garam Masala",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 130,
+    "name": "Garlic",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 44,
+    "name": "Garlic Cloves",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 57,
+    "name": "Garlic Paste",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 96,
+    "name": "Ginger",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 39,
+    "name": "Ginger Garlic Paste",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 8,
+    "name": "Grated Carrot",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 56,
+    "name": "Greek Yogurt",
+    "allergen_tags": [
+      "Milk"
+    ],
+    "restriction_tags": [
+      "Dairy products"
+    ]
+  },
+  {
+    "id": 123,
+    "name": "Green Beans",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 11,
+    "name": "Green Chilies",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 95,
+    "name": "Green Chilli",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 190,
+    "name": "Green Gram Sprouts",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 200,
+    "name": "Green Moong Sprouts",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 17,
+    "name": "Green Peas",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 24,
+    "name": "Ground Cinnamon",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 203,
+    "name": "Guava",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 182,
+    "name": "Hakka Noodles",
+    "allergen_tags": [
+      "Wheat"
+    ],
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Honey",
+    "allergen_tags": [],
+    "restriction_tags": [
+      "Excess sugar"
+    ]
+  },
+  {
+    "id": 101,
+    "name": "Idli Batter",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 1,
+    "name": "Idli Rice",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 154,
+    "name": "Kidney Beans",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 74,
+    "name": "Kiwi Fruit",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 19,
+    "name": "Lemon Juice",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 167,
+    "name": "Lettuce",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 164,
+    "name": "Light Coconut Milk",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 72,
+    "name": "Lime Juice",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 21,
+    "name": "Low-Fat Milk",
+    "allergen_tags": [
+      "Milk"
+    ],
+    "restriction_tags": [
+      "Dairy products"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Low-Fat Paneer",
+    "allergen_tags": [
+      "Milk"
+    ],
+    "restriction_tags": [
+      "Dairy products"
+    ]
+  },
+  {
+    "id": 189,
+    "name": "Makhana (Fox Nuts)",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 145,
+    "name": "Mango",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 179,
+    "name": "Masoor Dal",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 138,
+    "name": "Milk",
+    "allergen_tags": [
+      "Milk"
+    ],
+    "restriction_tags": [
+      "Dairy products"
+    ]
+  },
+  {
+    "id": 140,
+    "name": "Mint Leaves",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 188,
+    "name": "Mixed Berries",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 109,
+    "name": "Mixed Lentils",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 36,
+    "name": "Mixed Vegetables",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 175,
+    "name": "Moong Sprouts",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 126,
+    "name": "Multigrain Flour",
+    "allergen_tags": [
+      "Wheat"
+    ],
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ]
+  },
+  {
+    "id": 119,
+    "name": "Mushrooms",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 14,
+    "name": "Mustard Seeds",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 34,
+    "name": "Olive Oil",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 91,
+    "name": "Onion",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 66,
+    "name": "Onions",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 76,
+    "name": "Orange Segments",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 106,
+    "name": "Paneer",
+    "allergen_tags": [
+      "Milk"
+    ],
+    "restriction_tags": [
+      "Dairy products"
+    ]
+  },
+  {
+    "id": 133,
+    "name": "Papaya",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 199,
+    "name": "Paprika",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 114,
+    "name": "Peanut Butter",
+    "allergen_tags": [
+      "Peanuts"
+    ],
+    "restriction_tags": [
+      "Peanuts"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Peanuts",
+    "allergen_tags": [
+      "Peanuts"
+    ],
+    "restriction_tags": []
+  },
+  {
+    "id": 139,
+    "name": "Pear",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 163,
+    "name": "Pearl Barley",
+    "allergen_tags": [
+      "Wheat"
+    ],
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ]
+  },
+  {
+    "id": 197,
+    "name": "Pineapple",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 86,
+    "name": "Pistachios",
+    "allergen_tags": [
+      "Tree Nuts"
+    ],
+    "restriction_tags": []
+  },
+  {
+    "id": 201,
+    "name": "Plain Rice Cakes",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 125,
+    "name": "Plain Yogurt",
+    "allergen_tags": [
+      "Milk"
+    ],
+    "restriction_tags": [
+      "Dairy products"
+    ]
+  },
+  {
+    "id": 131,
+    "name": "Poha (Flattened Rice)",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 75,
+    "name": "Pomegranate Seeds",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 191,
+    "name": "Potatoes",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 174,
+    "name": "Prawns",
+    "allergen_tags": [
+      "Crustaceans"
+    ],
+    "restriction_tags": []
+  },
+  {
+    "id": 149,
+    "name": "Pumpkin",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 87,
+    "name": "Pumpkin Seeds",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 12,
+    "name": "Pure Cow Ghee",
+    "allergen_tags": [
+      "Milk"
+    ],
+    "restriction_tags": [
+      "Dairy products"
+    ]
+  },
+  {
+    "id": 120,
+    "name": "Quinoa",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 90,
+    "name": "Ragi Flour",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 122,
+    "name": "Ragi Flour (Finger Millet Flour)",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 144,
+    "name": "Ragi Idli Batter",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 205,
+    "name": "Raisins",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 159,
+    "name": "Red Lentils",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 141,
+    "name": "Red Lentils (Masoor Dal)",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 51,
+    "name": "Rice",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 135,
+    "name": "Rice Flour",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 176,
+    "name": "Rice Noodles",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 178,
+    "name": "Rice Paper Sheets",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 83,
+    "name": "Roasted Chickpeas (Chana)",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 13,
+    "name": "Roasted Semolina (Rava)",
+    "allergen_tags": [
+      "Wheat"
+    ],
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Rock Salt",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 20,
+    "name": "Rolled Oats",
+    "allergen_tags": [],
+    "restriction_tags": [
+      "Gluten-containing foods",
+      "Check oats for gluten cross-contact"
+    ]
+  },
+  {
+    "id": 187,
+    "name": "Salmon",
+    "allergen_tags": [
+      "Fish"
+    ],
+    "restriction_tags": []
+  },
+  {
+    "id": 93,
+    "name": "Salt",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 151,
+    "name": "Sambar Powder",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 103,
+    "name": "Semolina",
+    "allergen_tags": [
+      "Wheat"
+    ],
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ]
+  },
+  {
+    "id": 128,
+    "name": "Semolina (Rava)",
+    "allergen_tags": [
+      "Wheat"
+    ],
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Sesame Oil",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 62,
+    "name": "Shredded Cabbage",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 23,
+    "name": "Sliced Banana",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 71,
+    "name": "Sliced Ginger",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 180,
+    "name": "Soba Noodles",
+    "allergen_tags": [
+      "Wheat"
+    ],
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ]
+  },
+  {
+    "id": 143,
+    "name": "Soy Milk",
+    "allergen_tags": [
+      "Soy"
+    ],
+    "restriction_tags": []
+  },
+  {
+    "id": 68,
+    "name": "Soy Sauce",
+    "allergen_tags": [
+      "Soy",
+      "Wheat"
+    ],
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ]
+  },
+  {
+    "id": 170,
+    "name": "Soya Chunks",
+    "allergen_tags": [
+      "Soy"
+    ],
+    "restriction_tags": []
+  },
+  {
+    "id": 111,
+    "name": "Spinach",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 184,
+    "name": "Spring Onion",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 67,
+    "name": "Spring Onions",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 104,
+    "name": "Sprouted Green Gram",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 79,
+    "name": "Sprouted Moong Beans",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 42,
+    "name": "Steamed Rice",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 40,
+    "name": "Sunflower Oil",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 204,
+    "name": "Sunflower Seeds",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 61,
+    "name": "Sweet Corn",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 117,
+    "name": "Sweet Potato",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 166,
+    "name": "Tahini",
+    "allergen_tags": [
+      "Sesame"
+    ],
+    "restriction_tags": [
+      "Sesame"
+    ]
+  },
+  {
+    "id": 150,
+    "name": "Tamarind",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 108,
+    "name": "Tofu",
+    "allergen_tags": [
+      "Soy"
+    ],
+    "restriction_tags": [
+      "Soy"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Tomatoes",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 41,
+    "name": "Toor Dal (Pigeon Peas)",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 177,
+    "name": "Turkey Mince",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 28,
+    "name": "Turmeric Powder",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 115,
+    "name": "Unsweetened Almond Milk",
+    "allergen_tags": [
+      "Tree Nuts"
+    ],
+    "restriction_tags": []
+  },
+  {
+    "id": 85,
+    "name": "Walnuts",
+    "allergen_tags": [
+      "Tree Nuts"
+    ],
+    "restriction_tags": [
+      "Tree nuts"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Water",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 195,
+    "name": "Watermelon",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 118,
+    "name": "Wheat Vermicelli",
+    "allergen_tags": [
+      "Wheat"
+    ],
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ]
+  },
+  {
+    "id": 69,
+    "name": "White Fish Fillet",
+    "allergen_tags": [
+      "Fish"
+    ],
+    "restriction_tags": []
+  },
+  {
+    "id": 169,
+    "name": "White Fish Fillet (Fish)",
+    "allergen_tags": [
+      "Fish"
+    ],
+    "restriction_tags": []
+  },
+  {
+    "id": 94,
+    "name": "Whole Green Gram",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 48,
+    "name": "Whole Wheat Atta",
+    "allergen_tags": [
+      "Wheat"
+    ],
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ]
+  },
+  {
+    "id": 165,
+    "name": "Whole Wheat Atta (Wheat)",
+    "allergen_tags": [
+      "Wheat"
+    ],
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Whole Wheat Brown Bread",
+    "allergen_tags": [
+      "Wheat"
+    ],
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ]
+  },
+  {
+    "id": 161,
+    "name": "Whole Wheat Pasta",
+    "allergen_tags": [
+      "Wheat"
+    ],
+    "restriction_tags": [
+      "Gluten-containing foods"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Whole White Urad Dal",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 49,
+    "name": "Yellow Moong Dal",
+    "allergen_tags": [],
+    "restriction_tags": []
+  },
+  {
+    "id": 194,
+    "name": "Yogurt",
+    "allergen_tags": [
+      "Milk"
+    ],
+    "restriction_tags": [
+      "Dairy products"
+    ]
+  },
+  {
+    "id": 157,
+    "name": "Zucchini",
+    "allergen_tags": [],
+    "restriction_tags": []
+  }
+]

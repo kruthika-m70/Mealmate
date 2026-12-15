@@ -1,0 +1,984 @@
+{
+  "timestamp": "2026-11-20T06:40:56.503Z",
+  "totalSlFiles": 235,
+  "totalLunchRecipes": 128,
+  "matchedCount": 1,
+  "copiedCount": 1,
+  "dbUpdatedCount": 1,
+  "unmatchedSlFilesCount": 231,
+  "unmatchedSlFiles": [
+    ". Egg Stuffed Bell Peppers.jpg",
+    ". Spinach Egg Whole Wheat Lasagna.jpg",
+    ". Turkey Vegetable Mini Wraps.jpg",
+    "Apple Almond Oat Snack Bars.jpg.png",
+    "Apple Flaxseed Breakfast Smoothie Bowl.jpeg",
+    "Apple Yogurt Cinnamon Parfait.jpg",
+    "Baked Broccoli Cheese Millet Casserole.jpg",
+    "Baked Chicken Oat Nuggets.jpg",
+    "Baked Chicken Sesame Strips.jpg",
+    "Baked Corn Paneer Fritters.jpg",
+    "Baked Egg Chickpea Patties.jpg",
+    "Baked Eggplant Egg Bites.jpg",
+    "baked fish chickpea salad.jpg",
+    "Baked Fish Millet Fingers.jpg",
+    "Baked Fish with Sweet Potato Mash.jpg",
+    "baked okra chips.png",
+    "Baked Paneer Millet Nuggets.jpg",
+    "Baked Prawn Oat Cutlets.jpg",
+    "Baked Salmon with Quinoa and Asparagus.jpg",
+    "Baked Spinach Cheese Croquettes.png",
+    "Baked Sweet Potato Hummus Bites.jpg",
+    "Baked Tofu Sesame Bites.png",
+    "Black Bean Quinoa Stuffed Zucchini.jpg",
+    "Black Bean Sweet Potato Wrap.jpg",
+    "Broccoli Cheese Baked Egg Casserole.jpg",
+    "Broccoli Cheese Breakfast Muffins.jpeg",
+    "Broccoli Egg Brown Rice Bowl.jpg",
+    "Broccoli Egg Cheese Frittata.jpeg",
+    "Broccoli Paneer Baked Rice.jpg",
+    "Broccoli Paneer Whole Wheat Pasta.jpg",
+    "Broccoli-Cheese-Balls-3.jpg",
+    "Carrot Paneer Sesame Balls.jpg",
+    "Carrot Spinach Egg Pancakes.jpeg",
+    "Cheese Mushroom Egg Crepes.jpeg",
+    "chicken  lentil stew.jpg",
+    "Chicken and Vegetable Breakfast Bowl.jpeg",
+    "Chicken and Vegetable Millet Casserole.jpg",
+    "Chicken Broccoli Cheese Bites.webp",
+    "Chicken Broccoli Millet Bowl.jpg",
+    "Chicken Cauliflower Vegetable Bake.jpg",
+    "Chicken Cheese Breakfast Pita.jpeg",
+    "Chicken Chickpea Mediterranean Salad.jpg",
+    "Chicken Chickpea Snack Salad.jpg",
+    "Chicken Cucumber Lettuce Bites.jpg",
+    "Chicken Lentil Stuffed Bell Peppers.webp",
+    "Chicken Millet Breakfast Bowl.jpeg",
+    "Chicken Mushroom Breakfast Quesadilla.jpeg",
+    "Chicken Mushroom Brown Rice Casserole.webp",
+    "Chicken Mushroom Millet Casserole.webp",
+    "chicken mushroom veg bowl.jpg",
+    "Chicken Oat Breakfast Pancakes.jpeg",
+    "Chicken Quinoa Energy Bites.jpg",
+    "Chicken Spinach Breakfast Omelette.jpeg",
+    "Chicken Spinach Mini Meatballs.jpg",
+    "Chicken Spinach Whole Wheat Pasta.jpg",
+    "Chicken Stuffed Zucchini Boats.jpg",
+    "chicken sweet corn brown rice bowl.jpg",
+    "Chicken Sweet Potato Breakfast Hash.jpeg",
+    "Chicken Sweet Potato Snack Patties.png",
+    "Chicken Vegetable Breakfast Wrap.jpeg",
+    "Chicken Vegetable Savory Muffins.jpeg",
+    "Chickpea Spinach Millet Pilaf.jpg",
+    "Chickpea Sweet Potato Coconut Stew.jpg",
+    "chiken barley veg.jpg",
+    "Coconut Chickpea Millet Curry.jpg",
+    "coconut date energy bites.jpg",
+    "Coconut Mango Millet Pudding.jpeg",
+    "Corn Spinach Cheese Toast.jpeg",
+    "Cottage Cheese Herb Stuffed Tomatoes.jpg",
+    "Cottage Cheese Herb Toast.jpeg",
+    "Cottage Cheese Lentil Salad.jpg",
+    "couscous salad.jpg",
+    "Crispy Baked Okra Chips.jpg",
+    "Cucumber Avocado Chickpea Rolls.jpg",
+    "Edamame Vegetable Quinoa Salad.jpg",
+    "Egg and Avocado Breakfast Pita.jpeg",
+    "Egg and Chicken Sausage Breakfast Bowl.jpeg",
+    "Egg and Chickpea Mediterranean Bowl.jpg",
+    "Egg Avocado Cucumber Bites.jpg",
+    "Egg Curry with Vegetable Millet.jpg",
+    "Egg Fried Brown Rice with Vegetables.jpg",
+    "Egg Shakshuka with Whole Wheat Pita.jpg",
+    "Egg Vegetable Couscous Bowl.jpg",
+    "Egg White Spinach Snack Rolls.jpg",
+    "Eggplant Egg Curry with Rice.jpg",
+    "Fish and Vegetable Breakfast Patties.jpeg",
+    "Fish Chickpea Coconut Stew.jpg",
+    "Fish Coconut Curry with Red Rice.jpg",
+    "Fish Spinach Mini Patties.jpeg",
+    "Fish Tomato Vegetable Stew.jpg",
+    "Greek Yogurt Berry Breakfast Bowl.jpeg",
+    "greek yogurt cucumber dip.png",
+    "Grilled Chicken Broccoli Dinner Plate.jpg",
+    "Grilled Chicken Egg Breakfast Sandwich.jpeg",
+    "Grilled Chicken Quinoa Lunch Bowl.jpg",
+    "grilled paneer salad.jpg",
+    "Grilled Paneer Vegetable Skewers with Rice.webp",
+    "Grilled Salmon Millet Bowl.jpg",
+    "lentil crackers.png",
+    "Lentil Mushroom Shepherd's Pie.jpg",
+    "Lentil Sweet Potato Rice Bowl.jpg",
+    "Masala Boiled Egg Millet Bowl.jpeg",
+    "Masala Cheese Whole Wheat Crackers.jpg",
+    "Masala Deviled Eggs.jpg",
+    "Masala Egg Curry with Brown Rice.jpg",
+    "Masala Egg Millet Pulao.jpg",
+    "Masala Egg White Omelette.jpeg",
+    "Masala Paneer Breakfast Sandwich.jpeg",
+    "Mediterranean Lentil Rice Bowl.jpg",
+    "Millet Almond Breakfast Porridge.jpeg",
+    "Mini Egg Vegetable Muffins.jpg",
+    "Mini Mushroom Cheese Tartlets.png",
+    "Mini Vegetable Egg Frittatas.jpg",
+    "Mushroom Cottage Cheese Toast Bites.jpg",
+    "Mushroom Egg Barley Bowl.jpg",
+    "Mushroom Egg Stuffed Tomatoes.jpg",
+    "Mushroom Egg Whole Wheat Pasta.jpg",
+    "mushroom n pea risotto.jpg",
+    "Mushroom Paneer Breakfast Quesadilla.jpeg",
+    "Mushroom Paneer Coconut Curry.jpg",
+    "mushroom paneer pulao.jpg",
+    "Mushroom Peas Cheese Toast.jpeg",
+    "Mushroom Peas Whole Wheat Casserole.jpg",
+    "Mushroom Peas Yogurt Curry.jpg",
+    "Mushroom Scrambled Egg Toast.jpeg",
+    "Palak Corn Cheese Rice Bowl.jpg",
+    "Paneer Lentil Whole Wheat Bowl.jpg",
+    "Paneer Mushroom Barley Bowl.jpg",
+    "paneer quinoa veg bowl.jpg",
+    "Paneer Sesame Snack Cubes.png",
+    "Paneer Spinach Millet Casserole.jpg",
+    "Paneer Stuffed Breakfast Pita.jpeg",
+    "Paneer Stuffed Millet Paratha.jpeg",
+    "Paneer Tomato Whole Wheat Lasagna.jpg",
+    "Peanut Butter Buckwheat Pancakes.jpeg",
+    "Prawn Avocado Lettuce Cups.jpg",
+    "Prawn Broccoli Brown Rice Stir Fry.jpg",
+    "Prawn Coconut Vegetable Curry.jpg",
+    "Prawn Quinoa Vegetable Bowl.webp",
+    "Prawn Vegetable Breakfast Fried Rice.jpeg",
+    "Prawn Vegetable Rice Paper Rolls.jpg",
+    "prwan spinach rice bowl.jpg",
+    "Pumpkin Seed Oat Breakfast Bars.jpeg",
+    "Quinoa Black Bean Vegetable Bowl.jpg",
+    "quinoa veg balls.png",
+    "Quinoa Vegetable Breakfast Patties.jpeg",
+    "Ragi Banana Breakfast Muffins.jpeg",
+    "Ragi Coconut Idli.jpeg",
+    "Ragi Yogurt Breakfast Bowl.jpeg",
+    "Red Kidney Bean Millet Casserole.jpg",
+    "Roasted Chickpea Yogurt Chaat.jpg",
+    "Roasted Edamame Masala.png",
+    "Roasted Pumpkin Chickpea Salad.jpg",
+    "Roasted Pumpkin Seed Trail Mix.png",
+    "Salmon Cucumber Yogurt Bites.jpg",
+    "Salmon Spinach Barley Bowl.jpg",
+    "Salmon Spinach Breakfast Toast.jpeg",
+    "Savory Chickpea Breakfast Bowl.jpeg",
+    "Spiced Chickpea Lettuce Cups.jpg",
+    "Spiced Green Peas Hummus Toast.png",
+    "Spiced Tofu Stuffed Whole Wheat Pita.jpg",
+    "Spinach Cheese Egg Rice Bowl.jpg",
+    "Spinach Cheese Whole Wheat Toast.jpeg",
+    "Spinach Corn Cottage Cheese Bake.jpg",
+    "Spinach Egg Breakfast Muffins.jpeg",
+    "Spinach Egg Mini Pancakes.jpg",
+    "Spinach Egg Quinoa Salad.jpg",
+    "Spinach Feta Mini Pockets.jpg",
+    "Spinach Mushroom Egg Curry.jpg",
+    "Spinach Mushroom Tofu Wrap.jpeg",
+    "Spinach Ricotta Whole Wheat Lasagna.jpg",
+    "spinach&ricotta stuffed peppers.jpg",
+    "Stuffed Eggplant with Lentil Filling.jpg",
+    "Sweet Corn Tofu Breakfast Wrap.jpeg",
+    "Sweet Potato Chickpea Breakfast Hash.jpeg",
+    "Sweet Potato Egg Breakfast Bowl.jpeg",
+    "Sweet Potato Egg Snack Cups.jpg",
+    "Sweet Potato Yogurt Breakfast Bowl.jpeg",
+    "Tempeh Brown Rice Vegetable Bowl.jpg",
+    "Thai Peanut Tofu Noodle Bowl.jpg",
+    "Tofu Broccoli Brown Rice Bowl.jpg",
+    "Tofu Coconut Vegetable Stew.jpg",
+    "Tofu Scramble Breakfast Sandwich.jpeg",
+    "Tofu Spinach Tomato Curry.jpg",
+    "Tofu Stuffed Whole Wheat Rolls.jpg",
+    "Tofu Vegetable Buckwheat Noodles.jpg",
+    "Tomato Basil Baked Eggs.webp",
+    "Tomato Basil Egg Toast.jpeg",
+    "Tomato Egg Curry with Millet.jpg",
+    "Tomato Mozzarella Quinoa Salad.jpg",
+    "Tuna Avocado Breakfast Toast.jpeg",
+    "Tuna Corn Breakfast Wrap.jpeg",
+    "Tuna Cucumber Snack Boats.jpg",
+    "tuna sweet potato lunch bowl.jpg",
+    "Tuna Whole Wheat Mini Sandwiches.jpg",
+    "Tuna Whole Wheat Pasta Salad.jpg",
+    "Turkey Cucumber Stuffed Rolls.jpg",
+    "Turkey Quinoa Stuffed Peppers.jpg",
+    "Turkey Spinach Whole Wheat Meatballs.jpg",
+    "Turkey Vegetable Breakfast Muffins.jpeg",
+    "Turkey Vegetable Quinoa Bake.jpg",
+    "veg  cheese wrap.jpg",
+    "veg millet curd rice.jpg",
+    "Vegan Beetroot Lentil Patties.jpg",
+    "Vegan Broccoli Cashew Stir Fry.jpg",
+    "Vegan Cauliflower Peas Pulao.jpg",
+    "Vegan Lentil Stuffed Bell Peppers.jpg",
+    "Vegan Mushroom Barley Risotto.jpg",
+    "Vegan Mushroom Millet Risotto.jpg",
+    "Vegan Pumpkin Chickpea Curry.jpg",
+    "Vegetable Buckwheat Noodle Stir Fry.jpg",
+    "Vegetable Cheese Millet Patties with Curry.jpg",
+    "Vegetable Cheese Semolina Bake.jpeg",
+    "Vegetable Cottage Cheese Stuffed Zucchini.jpg",
+    "Vegetable Egg Barley Pilaf.jpg",
+    "Vegetable Egg Breakfast Burrito.jpeg",
+    "Vegetable Egg Millet Casserole.jpg",
+    "Vegetable Egg Rice Pancakes.jpeg",
+    "Vegetable Egg Stuffed Whole Wheat Wrap.webp",
+    "Vegetable Eggplant Frittata.jpg",
+    "Vegetable Halloumi Grain Bowl.jpg",
+    "Vegetable Lentil Breakfast Crepes.jpeg",
+    "Vegetable Lentil Cheese Pancakes.jpeg",
+    "Vegetable Paneer Coconut Stew.jpg",
+    "Vegetable Quinoa Breakfast Bowl.jpeg",
+    "Vegetable Red Lentil Curry with Quinoa.jpg",
+    "Vegetable Ricotta Breakfast Tart.jpeg",
+    "Vegetable Ricotta Pinwheels.jpg",
+    "Vegetable Ricotta Stuffed Shells.jpg",
+    "Yogurt Berry Chia Cups.jpg",
+    "Zucchini Egg Cheese Bake.jpg"
+  ],
+  "stillMissingCount": 58,
+  "stillMissingRecipes": [
+    {
+      "id": 324,
+      "name": "Paneer Tikka Masala Rice Bowl",
+      "image_url": "/images/recipes/lunch/Paneer Tikka Masala Rice Bowl.jpg"
+    },
+    {
+      "id": 325,
+      "name": "Palak Corn Brown Rice Pulao",
+      "image_url": "/images/recipes/lunch/Palak Corn Brown Rice Pulao.jpg"
+    },
+    {
+      "id": 326,
+      "name": "Methi Matar Malai with Phulka",
+      "image_url": "/images/recipes/lunch/Methi Matar Malai with Phulka.jpg"
+    },
+    {
+      "id": 327,
+      "name": "Punjabi Kadhi Pakora with Steamed Rice",
+      "image_url": "/images/recipes/lunch/Punjabi Kadhi Pakora with Steamed Rice.jpg"
+    },
+    {
+      "id": 328,
+      "name": "Dal Makhani with Jeera Rice",
+      "image_url": "/images/recipes/lunch/Dal Makhani with Jeera Rice.jpg"
+    },
+    {
+      "id": 329,
+      "name": "Kashmiri Dum Aloo with Roti",
+      "image_url": "/images/recipes/lunch/Kashmiri Dum Aloo with Roti.jpg"
+    },
+    {
+      "id": 330,
+      "name": "Bhindi Do Pyaza with Multigrain Roti",
+      "image_url": "/images/recipes/lunch/Bhindi Do Pyaza with Multigrain Roti.jpg"
+    },
+    {
+      "id": 331,
+      "name": "Aloo Gobi Matar with Whole Wheat Roti",
+      "image_url": "/images/recipes/lunch/Aloo Gobi Matar with Whole Wheat Roti.jpg"
+    },
+    {
+      "id": 332,
+      "name": "Baingan Bharta with Bajra Roti",
+      "image_url": "/images/recipes/lunch/Baingan Bharta with Bajra Roti.jpg"
+    },
+    {
+      "id": 333,
+      "name": "Lauki Chana Dal with Steamed Rice",
+      "image_url": "/images/recipes/lunch/Lauki Chana Dal with Steamed Rice.jpg"
+    },
+    {
+      "id": 334,
+      "name": "Vegetable Kolhapuri with Chapati",
+      "image_url": "/images/recipes/lunch/Vegetable Kolhapuri with Chapati.jpg"
+    },
+    {
+      "id": 335,
+      "name": "Kadhai Paneer with Tandoori Roti",
+      "image_url": "/images/recipes/lunch/Kadhai Paneer with Tandoori Roti.jpg"
+    },
+    {
+      "id": 336,
+      "name": "Rajma Masala Bowl with Cucumber Salad",
+      "image_url": "/images/recipes/lunch/Rajma Masala Bowl with Cucumber Salad.jpg"
+    },
+    {
+      "id": 337,
+      "name": "Gujarati Kadhi with Khichdi",
+      "image_url": "/images/recipes/lunch/Gujarati Kadhi with Khichdi.jpg"
+    },
+    {
+      "id": 338,
+      "name": "Rajasthani Gatta Curry with Rice",
+      "image_url": "/images/recipes/lunch/Rajasthani Gatta Curry with Rice.jpg"
+    },
+    {
+      "id": 339,
+      "name": "Sarson Ka Saag with Makki Roti",
+      "image_url": "/images/recipes/lunch/Sarson Ka Saag with Makki Roti.jpg"
+    },
+    {
+      "id": 340,
+      "name": "Sindhi Sai Bhaji with Steamed Rice",
+      "image_url": "/images/recipes/lunch/Sindhi Sai Bhaji with Steamed Rice.jpg"
+    },
+    {
+      "id": 341,
+      "name": "Chana Saag Curry with Brown Rice",
+      "image_url": "/images/recipes/lunch/Chana Saag Curry with Brown Rice.jpg"
+    },
+    {
+      "id": 342,
+      "name": "Vegetable Biryani with Mint Raita",
+      "image_url": "/images/recipes/lunch/Vegetable Biryani with Mint Raita.jpg"
+    },
+    {
+      "id": 343,
+      "name": "Mor Kuzhambu with Red Rice",
+      "image_url": "/images/recipes/lunch/Mor Kuzhambu with Red Rice.jpg"
+    },
+    {
+      "id": 344,
+      "name": "Avial with Brown Rice",
+      "image_url": "/images/recipes/lunch/Avial with Brown Rice.jpg"
+    },
+    {
+      "id": 345,
+      "name": "Kootu Curry with Steamed Rice",
+      "image_url": "/images/recipes/lunch/Kootu Curry with Steamed Rice.jpg"
+    },
+    {
+      "id": 346,
+      "name": "Paneer Bhurji Wrap with Salad",
+      "image_url": "/images/recipes/lunch/Paneer Bhurji Wrap with Salad.jpg"
+    },
+    {
+      "id": 347,
+      "name": "Vegetable Jalfrezi with Quinoa",
+      "image_url": "/images/recipes/lunch/Vegetable Jalfrezi with Quinoa.jpg"
+    },
+    {
+      "id": 348,
+      "name": "Beetroot Paneer Curry with Roti",
+      "image_url": "/images/recipes/lunch/Beetroot Paneer Curry with Roti.jpg"
+    },
+    {
+      "id": 349,
+      "name": "Spiced Chickpea Quinoa Salad Bowl",
+      "image_url": "/images/recipes/lunch/Spiced Chickpea Quinoa Salad Bowl.jpg"
+    },
+    {
+      "id": 350,
+      "name": "Tofu Broccoli Brown Rice Stir-Fry",
+      "image_url": "/images/recipes/lunch/Tofu Broccoli Brown Rice Stir-Fry.jpg"
+    },
+    {
+      "id": 351,
+      "name": "Yellow Pumpkin Sambar with Red Rice",
+      "image_url": "/images/recipes/lunch/Yellow Pumpkin Sambar with Red Rice.jpg"
+    },
+    {
+      "id": 352,
+      "name": "Black Bean Burrito Bowl with Guacamole",
+      "image_url": "/images/recipes/lunch/Black Bean Burrito Bowl with Guacamole.jpg"
+    },
+    {
+      "id": 353,
+      "name": "Thai Green Vegetable Curry with Jasmine Rice",
+      "image_url": "/images/recipes/lunch/Thai Green Vegetable Curry with Jasmine Rice.jpg"
+    },
+    {
+      "id": 354,
+      "name": "Lemon Coriander Quinoa Bowl",
+      "image_url": "/images/recipes/lunch/Lemon Coriander Quinoa Bowl.jpg"
+    },
+    {
+      "id": 355,
+      "name": "Vegetable Dalia Pulao",
+      "image_url": "/images/recipes/lunch/Vegetable Dalia Pulao.jpg"
+    },
+    {
+      "id": 356,
+      "name": "Red Kidney Bean Lentil Bowl",
+      "image_url": "/images/recipes/lunch/Red Kidney Bean Lentil Bowl.jpg"
+    },
+    {
+      "id": 357,
+      "name": "Lentil Vegetable Shepherd's Pie",
+      "image_url": "/images/recipes/lunch/Lentil Vegetable Shepherd's Pie.jpg"
+    },
+    {
+      "id": 358,
+      "name": "Sweet Potato Black Bean Skillet",
+      "image_url": "/images/recipes/lunch/Sweet Potato Black Bean Skillet.jpg"
+    },
+    {
+      "id": 359,
+      "name": "Chickpea Spinach Coconut Curry",
+      "image_url": "/images/recipes/lunch/Chickpea Spinach Coconut Curry.jpg"
+    },
+    {
+      "id": 360,
+      "name": "Soya Chunk Peas Curry with Brown Rice",
+      "image_url": "/images/recipes/lunch/Soya Chunk Peas Curry with Brown Rice.jpg"
+    },
+    {
+      "id": 362,
+      "name": "Mediterranean Falafel Grain Bowl",
+      "image_url": "/images/recipes/lunch/Mediterranean Falafel Grain Bowl.jpg"
+    },
+    {
+      "id": 363,
+      "name": "Zucchini Mushroom Whole Wheat Pasta",
+      "image_url": "/images/recipes/lunch/Zucchini Mushroom Whole Wheat Pasta.jpg"
+    },
+    {
+      "id": 364,
+      "name": "Egg Curry with Steamed Basmati Rice",
+      "image_url": "/images/recipes/lunch/Egg Curry with Steamed Basmati Rice.jpg"
+    },
+    {
+      "id": 365,
+      "name": "Egg Pepper Fry with Paratha",
+      "image_url": "/images/recipes/lunch/Egg Pepper Fry with Paratha.jpg"
+    },
+    {
+      "id": 366,
+      "name": "Boiled Egg Biryani with Onion Raita",
+      "image_url": "/images/recipes/lunch/Boiled Egg Biryani with Onion Raita.jpg"
+    },
+    {
+      "id": 367,
+      "name": "Egg Spinach Fried Rice",
+      "image_url": "/images/recipes/lunch/Egg Spinach Fried Rice.jpg"
+    },
+    {
+      "id": 368,
+      "name": "Scrambled Egg Quinoa Bowl",
+      "image_url": "/images/recipes/lunch/Scrambled Egg Quinoa Bowl.jpg"
+    },
+    {
+      "id": 369,
+      "name": "Chettinad Egg Masala with Chapati",
+      "image_url": "/images/recipes/lunch/Chettinad Egg Masala with Chapati.jpg"
+    },
+    {
+      "id": 370,
+      "name": "Spanish Potato Egg Frittata",
+      "image_url": "/images/recipes/lunch/Spanish Potato Egg Frittata.jpg"
+    },
+    {
+      "id": 371,
+      "name": "Chicken Keema Matar with Phulka",
+      "image_url": "/images/recipes/lunch/Chicken Keema Matar with Phulka.jpg"
+    },
+    {
+      "id": 372,
+      "name": "Grilled Chicken Salad Bowl",
+      "image_url": "/images/recipes/lunch/Grilled Chicken Salad Bowl.jpg"
+    },
+    {
+      "id": 373,
+      "name": "Lemon Herb Grilled Chicken with Brown Rice",
+      "image_url": "/images/recipes/lunch/Lemon Herb Grilled Chicken with Brown Rice.jpg"
+    },
+    {
+      "id": 374,
+      "name": "Chicken Tikka Rice Bowl with Mint Yogurt",
+      "image_url": "/images/recipes/lunch/Chicken Tikka Rice Bowl with Mint Yogurt.jpg"
+    },
+    {
+      "id": 375,
+      "name": "Fish Curry with Brown Rice",
+      "image_url": "/images/recipes/lunch/Fish Curry with Brown Rice.jpg"
+    },
+    {
+      "id": 376,
+      "name": "Bengali Macher Jhol with Steamed Rice",
+      "image_url": "/images/recipes/lunch/Bengali Macher Jhol with Steamed Rice.jpg"
+    },
+    {
+      "id": 377,
+      "name": "Malabar Fish Curry with Red Rice",
+      "image_url": "/images/recipes/lunch/Malabar Fish Curry with Red Rice.jpg"
+    },
+    {
+      "id": 378,
+      "name": "Chicken Korma with Whole Wheat Naan",
+      "image_url": "/images/recipes/lunch/Chicken Korma with Whole Wheat Naan.jpg"
+    },
+    {
+      "id": 379,
+      "name": "Chicken Stir-Fry with Broccoli and Bell Peppers",
+      "image_url": "/images/recipes/lunch/Chicken Stir-Fry with Broccoli and Bell Peppers.jpg"
+    },
+    {
+      "id": 380,
+      "name": "Tawa Fish Fry with Cucumber Koshimbir",
+      "image_url": "/images/recipes/lunch/Tawa Fish Fry with Cucumber Koshimbir.jpg"
+    },
+    {
+      "id": 381,
+      "name": "Chicken Pepper Sukka with Chapati",
+      "image_url": "/images/recipes/lunch/Chicken Pepper Sukka with Chapati.jpg"
+    },
+    {
+      "id": 382,
+      "name": "Prawn Moilee with Steamed Rice",
+      "image_url": "/images/recipes/lunch/Prawn Moilee with Steamed Rice.jpg"
+    }
+  ],
+  "preservedImagesCount": 70,
+  "preservedImages": [
+    {
+      "id": 7,
+      "name": "Vegetable Rice",
+      "file": "Vegetable Rice.jpeg",
+      "path": "/images/recipes/lunch/Vegetable Rice.jpeg"
+    },
+    {
+      "id": 8,
+      "name": "Dal Rice",
+      "file": "Dal Rice.jpeg",
+      "path": "/images/recipes/lunch/Dal Rice.jpeg"
+    },
+    {
+      "id": 9,
+      "name": "Vegetable Pulao",
+      "file": "Vegetable Pulao.jpeg",
+      "path": "/images/recipes/lunch/Vegetable Pulao.jpeg"
+    },
+    {
+      "id": 10,
+      "name": "Chapati with Dal",
+      "file": "chappathi-dal.jpg",
+      "path": "/images/recipes/lunch/chappathi-dal.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Healthy Vegetable Khichdi",
+      "file": "Healthy Vegetable Khichdi.jpeg",
+      "path": "/images/recipes/lunch/Healthy Vegetable Khichdi.jpeg"
+    },
+    {
+      "id": 12,
+      "name": "Grilled Chicken Rice Bowl",
+      "file": "Grilled Chicken Rice Bowl.jpeg",
+      "path": "/images/recipes/lunch/Grilled Chicken Rice Bowl.jpeg"
+    },
+    {
+      "id": 85,
+      "name": "Vegetable Millet Pulao",
+      "file": "Vegetable Millet Pulao.jpeg",
+      "path": "/images/recipes/lunch/Vegetable Millet Pulao.jpeg"
+    },
+    {
+      "id": 86,
+      "name": "Chickpea Vegetable Salad Bowl",
+      "file": "Chickpea Vegetable Salad Bowl.jpeg",
+      "path": "/images/recipes/lunch/Chickpea Vegetable Salad Bowl.jpeg"
+    },
+    {
+      "id": 87,
+      "name": "Palak Paneer with Brown Rice",
+      "file": "Palak Paneer with Brown Rice.jpeg",
+      "path": "/images/recipes/lunch/Palak Paneer with Brown Rice.jpeg"
+    },
+    {
+      "id": 88,
+      "name": "Moong Dal Vegetable Khichdi",
+      "file": "moong-dal-vegetable-khichdi.jpg",
+      "path": "/images/recipes/lunch/moong-dal-vegetable-khichdi.jpg"
+    },
+    {
+      "id": 89,
+      "name": "Vegetable Sambar with Rice",
+      "file": "Vegetable Sambar with Rice.jpeg",
+      "path": "/images/recipes/lunch/Vegetable Sambar with Rice.jpeg"
+    },
+    {
+      "id": 90,
+      "name": "Grilled Tofu Vegetable Bowl",
+      "file": "Grilled Tofu Vegetable Bowl.jpeg",
+      "path": "/images/recipes/lunch/Grilled Tofu Vegetable Bowl.jpeg"
+    },
+    {
+      "id": 91,
+      "name": "Chicken Vegetable Brown Rice",
+      "file": "Chicken Vegetable Brown Rice.jpeg",
+      "path": "/images/recipes/lunch/Chicken Vegetable Brown Rice.jpeg"
+    },
+    {
+      "id": 92,
+      "name": "Rajma Brown Rice Bowl",
+      "file": "Rajma Brown Rice Bowl.jpeg",
+      "path": "/images/recipes/lunch/Rajma Brown Rice Bowl.jpeg"
+    },
+    {
+      "id": 93,
+      "name": "Vegetable Whole Wheat Wrap",
+      "file": "Vegetable Whole Wheat Wrap.jpeg",
+      "path": "/images/recipes/lunch/Vegetable Whole Wheat Wrap.jpeg"
+    },
+    {
+      "id": 94,
+      "name": "Egg Vegetable Rice Bowl",
+      "file": "Egg Vegetable Rice Bowl.jpeg",
+      "path": "/images/recipes/lunch/Egg Vegetable Rice Bowl.jpeg"
+    },
+    {
+      "id": 95,
+      "name": "Lemon Vegetable Quinoa Bowl",
+      "file": "Lemon Vegetable Quinoa Bowl.jpeg",
+      "path": "/images/recipes/lunch/Lemon Vegetable Quinoa Bowl.jpeg"
+    },
+    {
+      "id": 96,
+      "name": "Spinach Chickpea Rice Bowl",
+      "file": "Spinach Chickpea Rice Bowl.jpeg",
+      "path": "/images/recipes/lunch/Spinach Chickpea Rice Bowl.jpeg"
+    },
+    {
+      "id": 97,
+      "name": "Ragi Vegetable Bowl",
+      "file": "Ragi Vegetable Bowl.jpeg",
+      "path": "/images/recipes/lunch/Ragi Vegetable Bowl.jpeg"
+    },
+    {
+      "id": 98,
+      "name": "Brown Rice Black Bean Bowl",
+      "file": "Brown Rice Black Bean Bowl.jpeg",
+      "path": "/images/recipes/lunch/Brown Rice Black Bean Bowl.jpeg"
+    },
+    {
+      "id": 99,
+      "name": "Vegetable Couscous Lunch Bowl",
+      "file": "Vegetable Couscous Lunch Bowl.jpeg",
+      "path": "/images/recipes/lunch/Vegetable Couscous Lunch Bowl.jpeg"
+    },
+    {
+      "id": 100,
+      "name": "Tofu Vegetable Brown Rice Stir Fry",
+      "file": "Tofu Vegetable Brown Rice Stir Fry.jpeg",
+      "path": "/images/recipes/lunch/Tofu Vegetable Brown Rice Stir Fry.jpeg"
+    },
+    {
+      "id": 101,
+      "name": "Sweet Potato Lentil Lunch Bowl",
+      "file": "Sweet Potato Lentil Lunch Bowl.jpeg",
+      "path": "/images/recipes/lunch/Sweet Potato Lentil Lunch Bowl.jpeg"
+    },
+    {
+      "id": 102,
+      "name": "Methi Peas Millet Rice",
+      "file": "Methi Peas Millet Rice.jpeg",
+      "path": "/images/recipes/lunch/Methi Peas Millet Rice.jpeg"
+    },
+    {
+      "id": 103,
+      "name": "Tomato Basil Chickpea Pasta",
+      "file": "Tomato Basil Chickpea Pasta.jpeg",
+      "path": "/images/recipes/lunch/Tomato Basil Chickpea Pasta.jpeg"
+    },
+    {
+      "id": 104,
+      "name": "Vegetable Barley Chickpea Pilaf",
+      "file": "Vegetable Barley Chickpea Pilaf.jpeg",
+      "path": "/images/recipes/lunch/Vegetable Barley Chickpea Pilaf.jpeg"
+    },
+    {
+      "id": 105,
+      "name": "Paneer Peas Quinoa Bowl",
+      "file": "Paneer Peas Quinoa Bowl.jpeg",
+      "path": "/images/recipes/lunch/Paneer Peas Quinoa Bowl.jpeg"
+    },
+    {
+      "id": 106,
+      "name": "Pumpkin Lentil Coconut Rice",
+      "file": "Pumpkin Lentil Coconut Rice.jpeg",
+      "path": "/images/recipes/lunch/Pumpkin Lentil Coconut Rice.jpeg"
+    },
+    {
+      "id": 107,
+      "name": "Green Gram Vegetable Salad Rice",
+      "file": "Green Gram Vegetable Salad Rice.jpeg",
+      "path": "/images/recipes/lunch/Green Gram Vegetable Salad Rice.jpeg"
+    },
+    {
+      "id": 108,
+      "name": "Vegetable Hummus Whole Wheat Wrap",
+      "file": "Vegetable Hummus Whole Wheat Wrap.jpeg",
+      "path": "/images/recipes/lunch/Vegetable Hummus Whole Wheat Wrap.jpeg"
+    },
+    {
+      "id": 109,
+      "name": "Carrot Beetroot Millet Pilaf",
+      "file": "Carrot Beetroot Millet Pilaf.jpeg",
+      "path": "/images/recipes/lunch/Carrot Beetroot Millet Pilaf.jpeg"
+    },
+    {
+      "id": 110,
+      "name": "Mushroom Peas Brown Rice",
+      "file": ". Mushroom Peas Brown Rice.jpeg",
+      "path": "/images/recipes/lunch/. Mushroom Peas Brown Rice.jpeg"
+    },
+    {
+      "id": 111,
+      "name": "Lemon Coriander Vegetable Rice",
+      "file": "Lemon Coriander Vegetable Rice.jpeg",
+      "path": "/images/recipes/lunch/Lemon Coriander Vegetable Rice.jpeg"
+    },
+    {
+      "id": 112,
+      "name": "Cauliflower Chickpea Curry with Rice",
+      "file": "cauliflower-chickpea-curry-rice.jpg",
+      "path": "/images/recipes/lunch/cauliflower-chickpea-curry-rice.jpg"
+    },
+    {
+      "id": 113,
+      "name": "Cabbage Moong Dal Rice Bowl",
+      "file": "Cabbage Moong Dal Rice Bowl.jpeg",
+      "path": "/images/recipes/lunch/Cabbage Moong Dal Rice Bowl.jpeg"
+    },
+    {
+      "id": 114,
+      "name": "Grilled Chicken Millet Bowl",
+      "file": "Grilled Chicken Millet Bowl.jpeg",
+      "path": "/images/recipes/lunch/Grilled Chicken Millet Bowl.jpeg"
+    },
+    {
+      "id": 115,
+      "name": "Egg Spinach Quinoa Lunch Plate",
+      "file": "Egg Spinach Quinoa Lunch Plate.jpeg",
+      "path": "/images/recipes/lunch/Egg Spinach Quinoa Lunch Plate.jpeg"
+    },
+    {
+      "id": 116,
+      "name": "Fish Vegetable Brown Rice Plate",
+      "file": "Fish Vegetable Brown Rice Plate.jpeg",
+      "path": "/images/recipes/lunch/Fish Vegetable Brown Rice Plate.jpeg"
+    },
+    {
+      "id": 117,
+      "name": "Rajma Quinoa Lunch Bowl",
+      "file": "Rajma Quinoa Lunch Bowl.jpeg",
+      "path": "/images/recipes/lunch/Rajma Quinoa Lunch Bowl.jpeg"
+    },
+    {
+      "id": 118,
+      "name": "Vegetable Soya Chunk Pulao",
+      "file": "Vegetable Soya Chunk Pulao.jpeg",
+      "path": "/images/recipes/lunch/Vegetable Soya Chunk Pulao.jpeg"
+    },
+    {
+      "id": 119,
+      "name": "Broccoli Lentil Whole Wheat Bowl",
+      "file": "Broccoli Lentil Whole Wheat Bowl.jpeg",
+      "path": "/images/recipes/lunch/Broccoli Lentil Whole Wheat Bowl.jpeg"
+    },
+    {
+      "id": 120,
+      "name": "Avocado Chickpea Whole Wheat Sandwich",
+      "file": "Avocado Chickpea Whole Wheat Sandwich.jpeg",
+      "path": "/images/recipes/lunch/Avocado Chickpea Whole Wheat Sandwich.jpeg"
+    },
+    {
+      "id": 121,
+      "name": "Vegetable Lentil Millet Khichdi",
+      "file": "Vegetable Lentil Millet Khichdi.jpeg",
+      "path": "/images/recipes/lunch/Vegetable Lentil Millet Khichdi.jpeg"
+    },
+    {
+      "id": 122,
+      "name": "Paneer Stuffed Bell Pepper Rice",
+      "file": "Paneer Stuffed Bell Pepper Rice.jpeg",
+      "path": "/images/recipes/lunch/Paneer Stuffed Bell Pepper Rice.jpeg"
+    },
+    {
+      "id": 123,
+      "name": "Sweet Corn Spinach Whole Wheat Pasta",
+      "file": "Sweet Corn Spinach Whole Wheat Pasta.jpeg",
+      "path": "/images/recipes/lunch/Sweet Corn Spinach Whole Wheat Pasta.jpeg"
+    },
+    {
+      "id": 124,
+      "name": "Lemon Herb Tofu Millet Salad",
+      "file": "Lemon Herb Tofu Millet Salad.jpeg",
+      "path": "/images/recipes/lunch/Lemon Herb Tofu Millet Salad.jpeg"
+    },
+    {
+      "id": 125,
+      "name": "Chicken Chickpea Brown Rice Bowl",
+      "file": "Chicken Chickpea Brown Rice Bowl.jpeg",
+      "path": "/images/recipes/lunch/Chicken Chickpea Brown Rice Bowl.jpeg"
+    },
+    {
+      "id": 126,
+      "name": "Egg Vegetable Millet Pilaf",
+      "file": "Egg Vegetable Millet Pilaf.jpeg",
+      "path": "/images/recipes/lunch/Egg Vegetable Millet Pilaf.jpeg"
+    },
+    {
+      "id": 127,
+      "name": "Fish Chickpea Vegetable Curry with Rice",
+      "file": "Fish Chickpea Vegetable Curry with Rice.jpeg",
+      "path": "/images/recipes/lunch/Fish Chickpea Vegetable Curry with Rice.jpeg"
+    },
+    {
+      "id": 128,
+      "name": "Vegetable Peanut Brown Rice Bowl",
+      "file": "Vegetable Peanut Brown Rice Bowl.jpeg",
+      "path": "/images/recipes/lunch/Vegetable Peanut Brown Rice Bowl.jpeg"
+    },
+    {
+      "id": 129,
+      "name": "Bottle Gourd Chana Dal Rice",
+      "file": "Bottle Gourd Chana Dal Rice.jpeg",
+      "path": "/images/recipes/lunch/Bottle Gourd Chana Dal Rice.jpeg"
+    },
+    {
+      "id": 130,
+      "name": "Vegetable Amaranth Rice Bowl",
+      "file": "Vegetable Amaranth Rice Bowl.jpeg",
+      "path": "/images/recipes/lunch/Vegetable Amaranth Rice Bowl.jpeg"
+    },
+    {
+      "id": 131,
+      "name": "Chicken Vegetable Whole Wheat Pasta",
+      "file": "Chicken Vegetable Whole Wheat Pasta.jpeg",
+      "path": "/images/recipes/lunch/Chicken Vegetable Whole Wheat Pasta.jpeg"
+    },
+    {
+      "id": 132,
+      "name": "Eggplant Lentil Brown Rice Bowl",
+      "file": "Eggplant Lentil Brown Rice Bowl.jpeg",
+      "path": "/images/recipes/lunch/Eggplant Lentil Brown Rice Bowl.jpeg"
+    },
+    {
+      "id": 133,
+      "name": "Paneer Vegetable Barley Bowl",
+      "file": "Paneer Vegetable Barley Bowl.jpeg",
+      "path": "/images/recipes/lunch/Paneer Vegetable Barley Bowl.jpeg"
+    },
+    {
+      "id": 134,
+      "name": "Prawn Vegetable Rice Stir Fry",
+      "file": "Prawn Vegetable Rice Stir Fry.jpeg",
+      "path": "/images/recipes/lunch/Prawn Vegetable Rice Stir Fry.jpeg"
+    },
+    {
+      "id": 135,
+      "name": "Moong Sprout Vegetable Whole Wheat Bowl",
+      "file": "Moong Sprout Vegetable Whole Wheat Bowl.jpeg",
+      "path": "/images/recipes/lunch/Moong Sprout Vegetable Whole Wheat Bowl.jpeg"
+    },
+    {
+      "id": 136,
+      "name": "Chicken Vegetable Millet Khichdi",
+      "file": "Chicken Vegetable Millet Khichdi.jpeg",
+      "path": "/images/recipes/lunch/Chicken Vegetable Millet Khichdi.jpeg"
+    },
+    {
+      "id": 137,
+      "name": "Vegetable Oats Chickpea Patties with Rice",
+      "file": "Vegetable Oats Chickpea Patties with Rice.jpeg",
+      "path": "/images/recipes/lunch/Vegetable Oats Chickpea Patties with Rice.jpeg"
+    },
+    {
+      "id": 138,
+      "name": "Vegetable Tofu Rice Noodle Bowl",
+      "file": "Vegetable Tofu Rice Noodle Bowl.jpeg",
+      "path": "/images/recipes/lunch/Vegetable Tofu Rice Noodle Bowl.jpeg"
+    },
+    {
+      "id": 139,
+      "name": "Turkey Vegetable Brown Rice Bowl",
+      "file": "Turkey Vegetable Brown Rice Bowl.jpeg",
+      "path": "/images/recipes/lunch/Turkey Vegetable Brown Rice Bowl.jpeg"
+    },
+    {
+      "id": 140,
+      "name": "Paneer Spinach Whole Wheat Couscous Plate",
+      "file": "Paneer Spinach Whole Wheat Couscous Plate.jpeg",
+      "path": "/images/recipes/lunch/Paneer Spinach Whole Wheat Couscous Plate.jpeg"
+    },
+    {
+      "id": 141,
+      "name": "Vegetable Rajma Millet Bowl",
+      "file": "Vegetable Rajma Millet Bowl.jpeg",
+      "path": "/images/recipes/lunch/Vegetable Rajma Millet Bowl.jpeg"
+    },
+    {
+      "id": 142,
+      "name": "Vegetable Paneer Brown Rice Salad",
+      "file": "Vegetable Paneer Brown Rice Salad.jpeg",
+      "path": "/images/recipes/lunch/Vegetable Paneer Brown Rice Salad.jpeg"
+    },
+    {
+      "id": 143,
+      "name": "Chicken Spinach Quinoa Salad",
+      "file": "Chicken Spinach Quinoa Salad.jpeg",
+      "path": "/images/recipes/lunch/Chicken Spinach Quinoa Salad.jpeg"
+    },
+    {
+      "id": 144,
+      "name": "Egg Vegetable Brown Rice Bowl",
+      "file": "Egg Vegetable Brown Rice Bowl.jpeg",
+      "path": "/images/recipes/lunch/Egg Vegetable Brown Rice Bowl.jpeg"
+    },
+    {
+      "id": 145,
+      "name": "Fish Vegetable Quinoa Bowl",
+      "file": "Fish Vegetable Quinoa Bowl.jpeg",
+      "path": "/images/recipes/lunch/Fish Vegetable Quinoa Bowl.jpeg"
+    },
+    {
+      "id": 146,
+      "name": "Vegetable Chickpea Millet Stuffed Tomatoes",
+      "file": "Vegetable Chickpea Millet Stuffed Tomatoes.jpeg",
+      "path": "/images/recipes/lunch/Vegetable Chickpea Millet Stuffed Tomatoes.jpeg"
+    },
+    {
+      "id": 147,
+      "name": "Vegetable Lentil Rice Paper Rolls",
+      "file": "Vegetable Lentil Rice Paper Rolls.jpeg",
+      "path": "/images/recipes/lunch/Vegetable Lentil Rice Paper Rolls.jpeg"
+    },
+    {
+      "id": 361,
+      "name": "Roasted Cauliflower Tahini Bowl",
+      "file": "recipe_361.jpg",
+      "path": "/images/recipes/lunch/recipe_361.jpg"
+    }
+  ],
+  "ambiguousMatches": [
+    {
+      "file": "Fish Brown Rice Vegetable Plate.jpg",
+      "recipeId": 116,
+      "recipeName": "Fish Vegetable Brown Rice Plate",
+      "status": "Preserved existing image on disk"
+    },
+    {
+      "file": "Paneer Stuffed Bell Pepper with Rice.jpg",
+      "recipeId": 122,
+      "recipeName": "Paneer Stuffed Bell Pepper Rice",
+      "status": "Preserved existing image on disk"
+    },
+    {
+      "file": "Baked Chicken Vegetable Whole Wheat Pasta.webp",
+      "recipeId": 131,
+      "recipeName": "Chicken Vegetable Whole Wheat Pasta",
+      "status": "Preserved existing image on disk"
+    },
+    {
+      "file": "Tofu Broccoli Brown Rice Bowl.jpg",
+      "recipeId": 350,
+      "recipeName": "Tofu Broccoli Brown Rice Stir-Fry",
+      "status": "Ambiguous: Bowl vs Stir-Fry (Left unmatched per Rule 5)"
+    }
+  ]
+}

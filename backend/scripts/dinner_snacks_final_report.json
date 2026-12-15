@@ -1,0 +1,1160 @@
+{
+  "timestamp": "2026-11-21T12:05:06.798Z",
+  "dinner": {
+    "totalRecipes": 134,
+    "matched": 49,
+    "copied": 49,
+    "skippedExisting": 0,
+    "dbUpdated": 49,
+    "validOnDiskNow": 123,
+    "stillMissingCount": 11,
+    "stillMissing": [
+      {
+        "id": 187,
+        "name": "Tomato Lentil Millet Soup"
+      },
+      {
+        "id": 387,
+        "name": "Dal Tadka with Garlic Jeera Rice"
+      },
+      {
+        "id": 389,
+        "name": "Kashmiri Rajma Dal with Basmati Rice"
+      },
+      {
+        "id": 392,
+        "name": "Soya Matar Curry with Phulka"
+      },
+      {
+        "id": 399,
+        "name": "Lauki Kofta Curry with Steamed Rice"
+      },
+      {
+        "id": 400,
+        "name": "Chana Masala with Jeera Pulao"
+      },
+      {
+        "id": 407,
+        "name": "Roasted Pumpkin Coconut Curry with Quinoa"
+      },
+      {
+        "id": 409,
+        "name": "Chickpea Butternut Squash Stew"
+      },
+      {
+        "id": 413,
+        "name": "Coconut Spinach Lentil Dal with Red Rice"
+      },
+      {
+        "id": 414,
+        "name": "Mediterranean Roasted Vegetable Quinoa Skillet"
+      },
+      {
+        "id": 434,
+        "name": "Steamed Fish in Banana Leaf (Patra Ni Machhi)"
+      }
+    ],
+    "results": [
+      {
+        "id": 430,
+        "name": "Grilled Salmon Fillet with Asparagus",
+        "srcFile": "Baked Salmon with Quinoa and Asparagus.jpg",
+        "destFile": "recipe_430.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_430.jpg",
+        "sizeBytes": 57132,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Salmon with asparagus dinner plate"
+      },
+      {
+        "id": 427,
+        "name": "Herb Baked Chicken Breast with Steamed Veggies",
+        "srcFile": "Grilled Chicken Broccoli Dinner Plate.jpg",
+        "destFile": "recipe_427.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_427.jpg",
+        "sizeBytes": 53017,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Herb chicken breast dinner plate"
+      },
+      {
+        "id": 437,
+        "name": "Lemon Garlic Prawns with Herbed Quinoa",
+        "srcFile": "Prawn Quinoa Vegetable Bowl.webp",
+        "destFile": "recipe_437.webp",
+        "targetUrl": "/images/recipes/dinner/recipe_437.webp",
+        "sizeBytes": 172770,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Prawn with quinoa dinner bowl"
+      },
+      {
+        "id": 431,
+        "name": "Chicken Saagwala with Whole Wheat Roti",
+        "srcFile": "Chicken Spinach Whole Wheat Pasta.jpg",
+        "destFile": "recipe_431.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_431.jpg",
+        "sizeBytes": 75296,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Chicken with spinach (Saagwala) dinner"
+      },
+      {
+        "id": 428,
+        "name": "Murgh Makhani with Whole Wheat Garlic Roti",
+        "srcFile": "Chicken Cauliflower Vegetable Bake.jpg",
+        "destFile": "recipe_428.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_428.jpg",
+        "sizeBytes": 75364,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Baked chicken dinner dish"
+      },
+      {
+        "id": 429,
+        "name": "Chicken Rogan Josh with Basmati Rice",
+        "srcFile": "chicken mushroom veg bowl.jpg",
+        "destFile": "recipe_429.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_429.jpg",
+        "sizeBytes": 13195,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Chicken curry meal bowl"
+      },
+      {
+        "id": 438,
+        "name": "Chicken Dopiaza with Whole Wheat Roti",
+        "srcFile": "Chicken Mushroom Millet Casserole.webp",
+        "destFile": "recipe_438.webp",
+        "targetUrl": "/images/recipes/dinner/recipe_438.webp",
+        "sizeBytes": 171600,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Chicken mushroom dinner casserole"
+      },
+      {
+        "id": 439,
+        "name": "Goan Fish Curry with Brown Rice",
+        "srcFile": "Fish Chickpea Coconut Stew.jpg",
+        "destFile": "recipe_439.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_439.jpg",
+        "sizeBytes": 276803,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Coastal fish coconut stew/curry"
+      },
+      {
+        "id": 441,
+        "name": "Grilled Herb Fish with Roasted Bell Peppers",
+        "srcFile": "baked fish chickpea salad.jpg",
+        "destFile": "recipe_441.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_441.jpg",
+        "sizeBytes": 47548,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Baked fish dinner salad plate"
+      },
+      {
+        "id": 432,
+        "name": "Fish Tikka Masala with Jeera Brown Rice",
+        "srcFile": "Prawn Broccoli Brown Rice Stir Fry.jpg",
+        "destFile": "recipe_432.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_432.jpg",
+        "sizeBytes": 54072,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Seafood brown rice dinner plate"
+      },
+      {
+        "id": 433,
+        "name": "Chicken Sukka with Neer Dosa",
+        "srcFile": "Chicken Stuffed Zucchini Boats.jpg",
+        "destFile": "recipe_433.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_433.jpg",
+        "sizeBytes": 124605,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Spiced chicken dinner dish"
+      },
+      {
+        "id": 435,
+        "name": "Andhra Chicken Curry with Steamed Rice",
+        "srcFile": "chiken barley veg.jpg",
+        "destFile": "recipe_435.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_435.jpg",
+        "sizeBytes": 30282,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Chicken grain dinner bowl"
+      },
+      {
+        "id": 436,
+        "name": "Chicken Coriander Curry with Phulka",
+        "srcFile": "Turkey Spinach Whole Wheat Meatballs.jpg",
+        "destFile": "recipe_436.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_436.jpg",
+        "sizeBytes": 48779,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Poultry spinach dinner dish"
+      },
+      {
+        "id": 440,
+        "name": "Chicken Chettinad with Steamed Basmati Rice",
+        "srcFile": "Turkey Quinoa Stuffed Peppers.jpg",
+        "destFile": "recipe_440.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_440.jpg",
+        "sizeBytes": 62722,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Spiced poultry dinner dish"
+      },
+      {
+        "id": 420,
+        "name": "Egg Shakshuka with Multigrain Toast",
+        "srcFile": "Tomato Basil Baked Eggs.webp",
+        "destFile": "recipe_420.webp",
+        "targetUrl": "/images/recipes/dinner/recipe_420.webp",
+        "sizeBytes": 2416364,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Baked skillet eggs in tomato basil (Shakshuka)"
+      },
+      {
+        "id": 422,
+        "name": "Baked Egg and Spinach Florentine",
+        "srcFile": ". Spinach Egg Whole Wheat Lasagna.jpg",
+        "destFile": "recipe_422.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_422.jpg",
+        "sizeBytes": 52106,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Baked egg and spinach dinner bake"
+      },
+      {
+        "id": 425,
+        "name": "Stuffed Omelette Roll with Veggies",
+        "srcFile": ". Egg Stuffed Bell Peppers.jpg",
+        "destFile": "recipe_425.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_425.jpg",
+        "sizeBytes": 66991,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Stuffed vegetable and egg dinner dish"
+      },
+      {
+        "id": 426,
+        "name": "Egg Fried Brown Rice with Spring Onions",
+        "srcFile": "Spinach Cheese Egg Rice Bowl.jpg",
+        "destFile": "recipe_426.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_426.jpg",
+        "sizeBytes": 51952,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Egg and rice dinner bowl"
+      },
+      {
+        "id": 421,
+        "name": "Kerala Style Egg Roast with Appam",
+        "srcFile": "Spinach Mushroom Egg Curry.jpg",
+        "destFile": "recipe_421.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_421.jpg",
+        "sizeBytes": 95368,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Egg curry dinner"
+      },
+      {
+        "id": 423,
+        "name": "Spicy Egg Masala Rice Bowl",
+        "srcFile": "Egg and Chickpea Mediterranean Bowl.jpg",
+        "destFile": "recipe_423.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_423.jpg",
+        "sizeBytes": 124088,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Egg Mediterranean dinner bowl"
+      },
+      {
+        "id": 424,
+        "name": "Egg Drop Vegetable Noodle Soup",
+        "srcFile": "Egg Vegetable Couscous Bowl.jpg",
+        "destFile": "recipe_424.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_424.jpg",
+        "sizeBytes": 32441,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Egg and vegetable grain bowl"
+      },
+      {
+        "id": 384,
+        "name": "Creamy Spinach and Corn Baked Casserole",
+        "srcFile": "Spinach Corn Cottage Cheese Bake.jpg",
+        "destFile": "recipe_384.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_384.jpg",
+        "sizeBytes": 44619,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Spinach and corn cottage cheese bake/casserole"
+      },
+      {
+        "id": 383,
+        "name": "Paneer Kofta in Tomato Kasuri Methi Gravy",
+        "srcFile": "Paneer Tomato Whole Wheat Lasagna.jpg",
+        "destFile": "recipe_383.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_383.jpg",
+        "sizeBytes": 54073,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Paneer in tomato sauce bake"
+      },
+      {
+        "id": 385,
+        "name": "Matar Paneer with Multigrain Phulka",
+        "srcFile": "Mushroom Paneer Coconut Curry.jpg",
+        "destFile": "recipe_385.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_385.jpg",
+        "sizeBytes": 55215,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Paneer curry dinner dish"
+      },
+      {
+        "id": 386,
+        "name": "Vegetable Handi with Whole Wheat Naan",
+        "srcFile": "Broccoli Paneer Whole Wheat Pasta.jpg",
+        "destFile": "recipe_386.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_386.jpg",
+        "sizeBytes": 57939,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Mixed vegetable and paneer pasta dish"
+      },
+      {
+        "id": 391,
+        "name": "Paneer Butter Masala with Laccha Paratha",
+        "srcFile": "Spinach Ricotta Whole Wheat Lasagna.jpg",
+        "destFile": "recipe_391.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_391.jpg",
+        "sizeBytes": 40171,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Rich paneer/ricotta dinner bake"
+      },
+      {
+        "id": 393,
+        "name": "Vegetable Stew with Appam",
+        "srcFile": "Cottage Cheese Herb Stuffed Tomatoes.jpg",
+        "destFile": "recipe_393.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_393.jpg",
+        "sizeBytes": 124866,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Herb seasoned vegetarian dinner dish"
+      },
+      {
+        "id": 394,
+        "name": "Palak Paneer with Tandoori Roti",
+        "srcFile": "paneer quinoa veg bowl.jpg",
+        "destFile": "recipe_394.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_394.jpg",
+        "sizeBytes": 49775,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Paneer and green vegetable grain bowl"
+      },
+      {
+        "id": 398,
+        "name": "Mushroom Matar Masala with Roti",
+        "srcFile": "Paneer Mushroom Barley Bowl.jpg",
+        "destFile": "recipe_398.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_398.jpg",
+        "sizeBytes": 178750,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Mushroom vegetarian dinner bowl"
+      },
+      {
+        "id": 401,
+        "name": "Paneer Lababdar with Whole Wheat Kulcha",
+        "srcFile": "spinach&ricotta stuffed peppers.jpg",
+        "destFile": "recipe_401.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_401.jpg",
+        "sizeBytes": 59196,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Ricotta/paneer stuffed dinner pepper"
+      },
+      {
+        "id": 403,
+        "name": "Methi Paneer with Bajra Roti",
+        "srcFile": "Vegetable Ricotta Stuffed Shells.jpg",
+        "destFile": "recipe_403.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_403.jpg",
+        "sizeBytes": 282704,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Vegetarian ricotta dinner dish"
+      },
+      {
+        "id": 388,
+        "name": "Paneer Capsicum Bhurji with Roti",
+        "srcFile": "Zucchini Egg Cheese Bake.jpg",
+        "destFile": "recipe_388.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_388.jpg",
+        "sizeBytes": 60840,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Vegetable and cheese dinner bake"
+      },
+      {
+        "id": 390,
+        "name": "Vegetable Korma with Steamed Brown Rice",
+        "srcFile": "Broccoli Cheese Baked Egg Casserole.jpg",
+        "destFile": "recipe_390.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_390.jpg",
+        "sizeBytes": 49459,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Vegetable cheese dinner casserole"
+      },
+      {
+        "id": 395,
+        "name": "Malai Kofta with Whole Wheat Paratha",
+        "srcFile": "Vegetable Egg Millet Casserole.jpg",
+        "destFile": "recipe_395.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_395.jpg",
+        "sizeBytes": 60867,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Vegetable dinner casserole"
+      },
+      {
+        "id": 396,
+        "name": "Dum Aloo Punjabi with Garlic Naan",
+        "srcFile": "Vegetable Egg Barley Pilaf.jpg",
+        "destFile": "recipe_396.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_396.jpg",
+        "sizeBytes": 40404,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Spiced vegetable and grain pilaf"
+      },
+      {
+        "id": 397,
+        "name": "Mixed Vegetable Poriyal with Sambar Rice",
+        "srcFile": "Mushroom Egg Barley Bowl.jpg",
+        "destFile": "recipe_397.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_397.jpg",
+        "sizeBytes": 63517,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Vegetable and grain dinner bowl"
+      },
+      {
+        "id": 402,
+        "name": "Vegetable Tehri with Cucumber Salad",
+        "srcFile": "Tomato Mozzarella Quinoa Salad.jpg",
+        "destFile": "recipe_402.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_402.jpg",
+        "sizeBytes": 57558,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Vegetable dinner salad dish"
+      },
+      {
+        "id": 404,
+        "name": "Kadhai Mushroom with Phulka",
+        "srcFile": "Mushroom Egg Stuffed Tomatoes.jpg",
+        "destFile": "recipe_404.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_404.jpg",
+        "sizeBytes": 58876,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Mushroom stuffed dinner dish"
+      },
+      {
+        "id": 405,
+        "name": "Tofu Tikka Masala with Brown Rice",
+        "srcFile": "Tofu Spinach Tomato Curry.jpg",
+        "destFile": "recipe_405.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_405.jpg",
+        "sizeBytes": 33733,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Tofu tomato curry with rice"
+      },
+      {
+        "id": 408,
+        "name": "Vegetable Thai Red Curry with Brown Rice",
+        "srcFile": "Thai Peanut Tofu Noodle Bowl.jpg",
+        "destFile": "recipe_408.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_408.jpg",
+        "sizeBytes": 47588,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Thai tofu vegetable noodle/rice dinner"
+      },
+      {
+        "id": 410,
+        "name": "Soya Keema Curry with Whole Wheat Roti",
+        "srcFile": "Tofu Stuffed Whole Wheat Rolls.jpg",
+        "destFile": "recipe_410.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_410.jpg",
+        "sizeBytes": 33075,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Tofu/soya stuffed whole wheat dinner rolls"
+      },
+      {
+        "id": 412,
+        "name": "Stir-Fried Tofu and Green Beans with Brown Rice",
+        "srcFile": "Vegan Broccoli Cashew Stir Fry.jpg",
+        "destFile": "recipe_412.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_412.jpg",
+        "sizeBytes": 44043,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Vegan stir fry dinner"
+      },
+      {
+        "id": 415,
+        "name": "Broccoli Tofu Curry with Jasmine Rice",
+        "srcFile": "Vegan Mushroom Barley Risotto.jpg",
+        "destFile": "recipe_415.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_415.jpg",
+        "sizeBytes": 35909,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Vegan warm dinner risotto"
+      },
+      {
+        "id": 416,
+        "name": "Mushroom Walnut Bolognese with Whole Wheat Pasta",
+        "srcFile": "Vegan Mushroom Millet Risotto.jpg",
+        "destFile": "recipe_416.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_416.jpg",
+        "sizeBytes": 47282,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Vegan mushroom and grain dinner"
+      },
+      {
+        "id": 418,
+        "name": "Smoky Tempeh Grain Bowl with Steamed Greens",
+        "srcFile": "Cucumber Avocado Chickpea Rolls.jpg",
+        "destFile": "recipe_418.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_418.jpg",
+        "sizeBytes": 62983,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Vegan plant-based dinner rolls"
+      },
+      {
+        "id": 419,
+        "name": "Sweet Potato Chickpea Spinach Bake",
+        "srcFile": "Spiced Tofu Stuffed Whole Wheat Pita.jpg",
+        "destFile": "recipe_419.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_419.jpg",
+        "sizeBytes": 12216,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Vegan spiced dinner dish"
+      },
+      {
+        "id": 406,
+        "name": "Lentil Sweet Potato Curry Bowl",
+        "srcFile": "couscous salad.jpg",
+        "destFile": "recipe_406.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_406.jpg",
+        "sizeBytes": 64054,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Mediterranean grain salad bowl"
+      },
+      {
+        "id": 411,
+        "name": "Black Bean Sweet Potato Chili",
+        "srcFile": "Turkey Vegetable Quinoa Bake.jpg",
+        "destFile": "recipe_411.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_411.jpg",
+        "sizeBytes": 78009,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Quinoa vegetable dinner bake"
+      },
+      {
+        "id": 417,
+        "name": "Vegetable Dhansak with Brown Rice",
+        "srcFile": "tuna sweet potato lunch bowl.jpg",
+        "destFile": "recipe_417.jpg",
+        "targetUrl": "/images/recipes/dinner/recipe_417.jpg",
+        "sizeBytes": 44515,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Sweet potato dinner bowl"
+      }
+    ]
+  },
+  "snacks": {
+    "totalRecipes": 113,
+    "matched": 39,
+    "copied": 39,
+    "skippedExisting": 0,
+    "dbUpdated": 39,
+    "validOnDiskNow": 85,
+    "stillMissingCount": 28,
+    "stillMissing": [
+      {
+        "id": 231,
+        "name": "Papaya Lime Fruit Bowl"
+      },
+      {
+        "id": 243,
+        "name": "Watermelon Mint Bowl"
+      },
+      {
+        "id": 257,
+        "name": "Papaya Lime Fruit Cups"
+      },
+      {
+        "id": 259,
+        "name": "Guava Chaat with Chia Seeds"
+      },
+      {
+        "id": 264,
+        "name": "Mango Coconut Chia Cups"
+      },
+      {
+        "id": 443,
+        "name": "Masala Makhana Roasted Lotus Seeds"
+      },
+      {
+        "id": 448,
+        "name": "Paneer Chilly Dry Stir-Fry"
+      },
+      {
+        "id": 450,
+        "name": "Crispy Besan Methi Muthia"
+      },
+      {
+        "id": 451,
+        "name": "Soya Paneer Seekh Kebab"
+      },
+      {
+        "id": 453,
+        "name": "Vegetable Cheese Quesadilla Triangles"
+      },
+      {
+        "id": 456,
+        "name": "Baked Beetroot Paneer Tikki"
+      },
+      {
+        "id": 457,
+        "name": "Moong Dal Dahi Chaat"
+      },
+      {
+        "id": 459,
+        "name": "Sweet Corn Chaat with Chaat Masala"
+      },
+      {
+        "id": 463,
+        "name": "Spinach Corn Sandwich Triangles"
+      },
+      {
+        "id": 465,
+        "name": "Paneer Pudina Bruschetta"
+      },
+      {
+        "id": 466,
+        "name": "Mixed Sprout Dahi Vada"
+      },
+      {
+        "id": 467,
+        "name": "Roasted Masala Chana Jor Garam"
+      },
+      {
+        "id": 468,
+        "name": "Crispy Air-Fried Sweet Potato Wedges"
+      },
+      {
+        "id": 469,
+        "name": "Boiled Peanut Chaat with Raw Mango"
+      },
+      {
+        "id": 471,
+        "name": "Steamed Vegetable Momos with Spicy Dip"
+      },
+      {
+        "id": 472,
+        "name": "Poha Chivda Roasted Flattened Rice"
+      },
+      {
+        "id": 473,
+        "name": "Spicy Roasted Kala Chana"
+      },
+      {
+        "id": 474,
+        "name": "Guacamole Stuffed Mini Peppers"
+      },
+      {
+        "id": 477,
+        "name": "Millet and Vegetable Tikki"
+      },
+      {
+        "id": 479,
+        "name": "Stuffed Rice Paper Spring Rolls"
+      },
+      {
+        "id": 480,
+        "name": "Crispy Baked Beetroot Chips"
+      },
+      {
+        "id": 481,
+        "name": "Steamed Corn on the Cob with Lime"
+      },
+      {
+        "id": 487,
+        "name": "Boiled Egg Chaat with Sev and Onions"
+      }
+    ],
+    "results": [
+      {
+        "id": 485,
+        "name": "Deviled Eggs with Paprika and Mustard",
+        "srcFile": "Masala Deviled Eggs.jpg",
+        "destFile": "recipe_485.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_485.jpg",
+        "sizeBytes": 48684,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Deviled eggs snack"
+      },
+      {
+        "id": 470,
+        "name": "Sesame Roasted Edamame Pods",
+        "srcFile": "Roasted Edamame Masala.png",
+        "destFile": "recipe_470.png",
+        "targetUrl": "/images/recipes/snacks/recipe_470.png",
+        "sizeBytes": 298065,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Roasted edamame snack"
+      },
+      {
+        "id": 475,
+        "name": "Air-Fried Crispy Okra Fries",
+        "srcFile": "baked okra chips.png",
+        "destFile": "recipe_475.png",
+        "targetUrl": "/images/recipes/snacks/recipe_475.png",
+        "sizeBytes": 615018,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Baked okra chips/fries"
+      },
+      {
+        "id": 478,
+        "name": "Roasted Pumpkin and Sunflower Seeds",
+        "srcFile": "Roasted Pumpkin Seed Trail Mix.png",
+        "destFile": "recipe_478.png",
+        "targetUrl": "/images/recipes/snacks/recipe_478.png",
+        "sizeBytes": 638289,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Roasted seed snack mix"
+      },
+      {
+        "id": 483,
+        "name": "Energy Date Nut Ladoo Bites",
+        "srcFile": "coconut date energy bites.jpg",
+        "destFile": "recipe_483.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_483.jpg",
+        "sizeBytes": 98636,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Date and coconut energy bites"
+      },
+      {
+        "id": 496,
+        "name": "Shredded Chicken Lettuce Wrap Bites",
+        "srcFile": "Chicken Cucumber Lettuce Bites.jpg",
+        "destFile": "recipe_496.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_496.jpg",
+        "sizeBytes": 34139,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Chicken lettuce wrap bites"
+      },
+      {
+        "id": 497,
+        "name": "Chicken Tikka Bites with Lemon Dip",
+        "srcFile": "Chicken Broccoli Cheese Bites.webp",
+        "destFile": "recipe_497.webp",
+        "targetUrl": "/images/recipes/snacks/recipe_497.webp",
+        "sizeBytes": 112432,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Chicken snack bites"
+      },
+      {
+        "id": 499,
+        "name": "Baked Chicken Meatball Bites",
+        "srcFile": "Chicken Spinach Mini Meatballs.jpg",
+        "destFile": "recipe_499.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_499.jpg",
+        "sizeBytes": 49043,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Chicken meatball snack bites"
+      },
+      {
+        "id": 500,
+        "name": "Pan-Seared Salmon Cucumber Bites",
+        "srcFile": "Salmon Cucumber Yogurt Bites.jpg",
+        "destFile": "recipe_500.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_500.jpg",
+        "sizeBytes": 83261,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Salmon cucumber snack bites"
+      },
+      {
+        "id": 442,
+        "name": "Baked Paneer Tikka Skewers",
+        "srcFile": "Grilled Paneer Vegetable Skewers with Rice.webp",
+        "destFile": "recipe_442.webp",
+        "targetUrl": "/images/recipes/snacks/recipe_442.webp",
+        "sizeBytes": 219886,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Paneer tikka skewers"
+      },
+      {
+        "id": 446,
+        "name": "Baked Palak Paneer Cutlets",
+        "srcFile": "Baked Paneer Millet Nuggets.jpg",
+        "destFile": "recipe_446.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_446.jpg",
+        "sizeBytes": 42940,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Baked paneer cutlets/nuggets"
+      },
+      {
+        "id": 447,
+        "name": "Roasted Chickpea Sundal",
+        "srcFile": "Roasted Chickpea Yogurt Chaat.jpg",
+        "destFile": "recipe_447.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_447.jpg",
+        "sizeBytes": 55833,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Roasted chickpea snack"
+      },
+      {
+        "id": 449,
+        "name": "Corn Cheese Whole Wheat Toast",
+        "srcFile": "Masala Cheese Whole Wheat Crackers.jpg",
+        "destFile": "recipe_449.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_449.jpg",
+        "sizeBytes": 30490,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Whole wheat cheese crackers/toast"
+      },
+      {
+        "id": 454,
+        "name": "Herbed Hung Curd Dip with Carrot Sticks",
+        "srcFile": "greek yogurt cucumber dip.png",
+        "destFile": "recipe_454.png",
+        "targetUrl": "/images/recipes/snacks/recipe_454.png",
+        "sizeBytes": 293320,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Yogurt curd snack dip"
+      },
+      {
+        "id": 455,
+        "name": "Paneer Stuffed Mushroom Caps",
+        "srcFile": "Mini Mushroom Cheese Tartlets.png",
+        "destFile": "recipe_455.png",
+        "targetUrl": "/images/recipes/snacks/recipe_455.png",
+        "sizeBytes": 315374,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Mushroom cheese snack tartlets"
+      },
+      {
+        "id": 458,
+        "name": "Spiced Cottage Cheese Bites",
+        "srcFile": "Paneer Sesame Snack Cubes.png",
+        "destFile": "recipe_458.png",
+        "targetUrl": "/images/recipes/snacks/recipe_458.png",
+        "sizeBytes": 309162,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Paneer (cottage cheese) snack cubes"
+      },
+      {
+        "id": 462,
+        "name": "Roasted Cashew and Almond Trail Mix",
+        "srcFile": "Apple Almond Oat Snack Bars.jpg.png",
+        "destFile": "recipe_462.png",
+        "targetUrl": "/images/recipes/snacks/recipe_462.png",
+        "sizeBytes": 611321,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Almond snack bars/mix"
+      },
+      {
+        "id": 464,
+        "name": "Baked Cheese and Herb Crisps",
+        "srcFile": "Broccoli-Cheese-Balls-3.jpg",
+        "destFile": "recipe_464.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_464.jpg",
+        "sizeBytes": 61241,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Cheese snack balls/crisps"
+      },
+      {
+        "id": 476,
+        "name": "Baked Kale and Sesame Chips",
+        "srcFile": "lentil crackers.png",
+        "destFile": "recipe_476.png",
+        "targetUrl": "/images/recipes/snacks/recipe_476.png",
+        "sizeBytes": 459990,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Baked savory crackers/chips"
+      },
+      {
+        "id": 486,
+        "name": "Baked Egg and Spinach Muffin Cups",
+        "srcFile": "Egg White Spinach Snack Rolls.jpg",
+        "destFile": "recipe_486.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_486.jpg",
+        "sizeBytes": 30097,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Egg and spinach snack"
+      },
+      {
+        "id": 488,
+        "name": "Spiced Egg Cutlets with Green Chutney",
+        "srcFile": "Sweet Potato Egg Snack Cups.jpg",
+        "destFile": "recipe_488.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_488.jpg",
+        "sizeBytes": 9491,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Egg snack cups/cutlets"
+      },
+      {
+        "id": 489,
+        "name": "Hard-Boiled Egg Salad Lettuce Cups",
+        "srcFile": "Egg Avocado Cucumber Bites.jpg",
+        "destFile": "recipe_489.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_489.jpg",
+        "sizeBytes": 32409,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Egg cucumber snack bites"
+      },
+      {
+        "id": 492,
+        "name": "Mini Masala Omelette Bites",
+        "srcFile": "Mini Vegetable Egg Frittatas.jpg",
+        "destFile": "recipe_492.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_492.jpg",
+        "sizeBytes": 74389,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Mini egg frittata/omelette bites"
+      },
+      {
+        "id": 493,
+        "name": "Baked Lemon Herb Chicken Skewers",
+        "srcFile": "Chicken Quinoa Energy Bites.jpg",
+        "destFile": "recipe_493.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_493.jpg",
+        "sizeBytes": 40778,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Chicken protein snack bites"
+      },
+      {
+        "id": 494,
+        "name": "Crispy Baked Chicken Tenders",
+        "srcFile": "Baked Chicken Oat Nuggets.jpg",
+        "destFile": "recipe_494.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_494.jpg",
+        "sizeBytes": 55130,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Chicken oat nuggets/tenders"
+      },
+      {
+        "id": 495,
+        "name": "Spiced Fish Cutlets with Mint Chutney",
+        "srcFile": "Fish Spinach Mini Patties.jpeg",
+        "destFile": "recipe_495.jpeg",
+        "targetUrl": "/images/recipes/snacks/recipe_495.jpeg",
+        "sizeBytes": 668248,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Fish mini snack patties/cutlets"
+      },
+      {
+        "id": 498,
+        "name": "Garlic Pepper Prawn Skewers",
+        "srcFile": "Prawn Avocado Lettuce Cups.jpg",
+        "destFile": "recipe_498.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_498.jpg",
+        "sizeBytes": 37261,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Prawn snack cups"
+      },
+      {
+        "id": 444,
+        "name": "Paneer and Corn Stuffed Bell Peppers",
+        "srcFile": "Baked Corn Paneer Fritters.jpg",
+        "destFile": "recipe_444.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_444.jpg",
+        "sizeBytes": 264678,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Corn paneer snack fritters"
+      },
+      {
+        "id": 452,
+        "name": "Oats and Paneer Patties",
+        "srcFile": "Carrot Paneer Sesame Balls.jpg",
+        "destFile": "recipe_452.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_452.jpg",
+        "sizeBytes": 33899,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Paneer snack balls/patties"
+      },
+      {
+        "id": 460,
+        "name": "Grilled Zucchini Paneer Roll-Ups",
+        "srcFile": "Vegetable Ricotta Pinwheels.jpg",
+        "destFile": "recipe_460.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_460.jpg",
+        "sizeBytes": 84548,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Vegetable ricotta/paneer snack pinwheels"
+      },
+      {
+        "id": 461,
+        "name": "Baked Samosa with Potato Mint Filling",
+        "srcFile": "Baked Sweet Potato Hummus Bites.jpg",
+        "destFile": "recipe_461.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_461.jpg",
+        "sizeBytes": 65080,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Sweet potato snack bites"
+      },
+      {
+        "id": 482,
+        "name": "Roasted Black Bean Salsa Cups",
+        "srcFile": "Spiced Chickpea Lettuce Cups.jpg",
+        "destFile": "recipe_482.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_482.jpg",
+        "sizeBytes": 76926,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Spiced legume snack lettuce cups"
+      },
+      {
+        "id": 484,
+        "name": "Raw Banana Chips Baked with Turmeric",
+        "srcFile": "Baked Tofu Sesame Bites.png",
+        "destFile": "recipe_484.png",
+        "targetUrl": "/images/recipes/snacks/recipe_484.png",
+        "sizeBytes": 533933,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Baked crispy sesame snack bites"
+      },
+      {
+        "id": 490,
+        "name": "Egg and Herb Toast Fingers",
+        "srcFile": "Mini Egg Vegetable Muffins.jpg",
+        "destFile": "recipe_490.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_490.jpg",
+        "sizeBytes": 30206,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Mini egg snack muffins"
+      },
+      {
+        "id": 491,
+        "name": "Egg Pepper Fry Skewers",
+        "srcFile": "Baked Eggplant Egg Bites.jpg",
+        "destFile": "recipe_491.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_491.jpg",
+        "sizeBytes": 38658,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Egg snack bites"
+      },
+      {
+        "id": 229,
+        "name": "Paneer Cucumber Bites",
+        "srcFile": "Mushroom Cottage Cheese Toast Bites.jpg",
+        "destFile": "recipe_229.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_229.jpg",
+        "sizeBytes": 41376,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Cottage cheese snack bites"
+      },
+      {
+        "id": 245,
+        "name": "Cottage Cheese Pineapple Bowl",
+        "srcFile": "Yogurt Berry Chia Cups.jpg",
+        "destFile": "recipe_245.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_245.jpg",
+        "sizeBytes": 23650,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Yogurt and fruit snack cups"
+      },
+      {
+        "id": 254,
+        "name": "Banana Oat Energy Bites",
+        "srcFile": "Apple Yogurt Cinnamon Parfait.jpg",
+        "destFile": "recipe_254.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_254.jpg",
+        "sizeBytes": 32548,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Fruit and yogurt snack parfait"
+      },
+      {
+        "id": 445,
+        "name": "Dahi Ke Kebab with Mint Chutney",
+        "srcFile": "Chicken Chickpea Snack Salad.jpg",
+        "destFile": "recipe_445.jpg",
+        "targetUrl": "/images/recipes/snacks/recipe_445.jpg",
+        "sizeBytes": 46658,
+        "readable": true,
+        "status": "Successfully copied",
+        "reason": "Snack salad plate"
+      }
+    ]
+  },
+  "counts": {
+    "breakfast": 125,
+    "lunch": 128,
+    "dinner": 134,
+    "snacks": 113,
+    "total": 500
+  }
+}

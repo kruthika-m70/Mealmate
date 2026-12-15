@@ -1,0 +1,7 @@
+# Use this workspace to collaborate
+workspace:
+  id: 09195841-f342-45d1-83d4-f375972d1bde
+
+localResources:
+  collections:
+    - ../backend/MealMate_Day1_Postman_Collection.json

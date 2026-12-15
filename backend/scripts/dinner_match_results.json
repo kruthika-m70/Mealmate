@@ -1,0 +1,590 @@
+{
+  "matched": [
+    {
+      "id": 383,
+      "name": "Paneer Kofta in Tomato Kasuri Methi Gravy",
+      "dietary": "Vegetarian",
+      "file": "Paneer Tomato Whole Wheat Lasagna.jpg",
+      "fileDietary": "Vegetarian",
+      "confidence": "Good match",
+      "score": 12
+    },
+    {
+      "id": 384,
+      "name": "Creamy Spinach and Corn Baked Casserole",
+      "dietary": "Vegetarian",
+      "file": "Baked Broccoli Cheese Millet Casserole.jpg",
+      "fileDietary": "Vegetarian",
+      "confidence": "Strong match",
+      "score": 24
+    },
+    {
+      "id": 385,
+      "name": "Matar Paneer with Multigrain Phulka",
+      "dietary": "Vegetarian",
+      "file": "Grilled Paneer Vegetable Skewers with Rice.webp",
+      "fileDietary": "Vegetarian",
+      "confidence": "Good match",
+      "score": 12
+    },
+    {
+      "id": 386,
+      "name": "Vegetable Handi with Whole Wheat Naan",
+      "dietary": "Vegetarian",
+      "file": "Broccoli Paneer Whole Wheat Pasta.jpg",
+      "fileDietary": "Vegetarian",
+      "confidence": "Good match",
+      "score": 10
+    },
+    {
+      "id": 387,
+      "name": "Dal Tadka with Garlic Jeera Rice",
+      "dietary": "Vegetarian",
+      "file": "Eggplant Egg Curry with Rice.jpg",
+      "fileDietary": "Vegan",
+      "confidence": "Good match",
+      "score": 10
+    },
+    {
+      "id": 392,
+      "name": "Soya Matar Curry with Phulka",
+      "dietary": "Vegetarian",
+      "file": "Mushroom Paneer Coconut Curry.jpg",
+      "fileDietary": "Vegetarian",
+      "confidence": "Good match",
+      "score": 11
+    },
+    {
+      "id": 395,
+      "name": "Malai Kofta with Whole Wheat Paratha",
+      "dietary": "Vegetarian",
+      "file": "Spiced Tofu Stuffed Whole Wheat Pita.jpg",
+      "fileDietary": "Vegan",
+      "confidence": "Good match",
+      "score": 10
+    },
+    {
+      "id": 399,
+      "name": "Lauki Kofta Curry with Steamed Rice",
+      "dietary": "Vegetarian",
+      "file": "Tofu Spinach Tomato Curry.jpg",
+      "fileDietary": "Vegan",
+      "confidence": "Good match",
+      "score": 11
+    },
+    {
+      "id": 401,
+      "name": "Paneer Lababdar with Whole Wheat Kulcha",
+      "dietary": "Vegetarian",
+      "file": "Spinach Ricotta Whole Wheat Lasagna.jpg",
+      "fileDietary": "Vegetarian",
+      "confidence": "Good match",
+      "score": 10
+    },
+    {
+      "id": 410,
+      "name": "Soya Keema Curry with Whole Wheat Roti",
+      "dietary": "Vegan",
+      "file": "Tofu Stuffed Whole Wheat Rolls.jpg",
+      "fileDietary": "Vegan",
+      "confidence": "Good match",
+      "score": 10
+    },
+    {
+      "id": 413,
+      "name": "Coconut Spinach Lentil Dal with Red Rice",
+      "dietary": "Vegan",
+      "file": "prwan spinach rice bowl.jpg",
+      "fileDietary": "Vegan",
+      "confidence": "Good match",
+      "score": 12
+    },
+    {
+      "id": 420,
+      "name": "Egg Shakshuka with Multigrain Toast",
+      "dietary": "Eggetarian",
+      "file": "Egg Curry with Vegetable Millet.jpg",
+      "fileDietary": "Eggetarian",
+      "confidence": "Good match",
+      "score": 12
+    },
+    {
+      "id": 421,
+      "name": "Kerala Style Egg Roast with Appam",
+      "dietary": "Eggetarian",
+      "file": "Mushroom Egg Stuffed Tomatoes.jpg",
+      "fileDietary": "Eggetarian",
+      "confidence": "Good match",
+      "score": 9
+    },
+    {
+      "id": 422,
+      "name": "Baked Egg and Spinach Florentine",
+      "dietary": "Eggetarian",
+      "file": "Baked Egg Chickpea Patties.jpg",
+      "fileDietary": "Eggetarian",
+      "confidence": "Strong match",
+      "score": 18
+    },
+    {
+      "id": 423,
+      "name": "Spicy Egg Masala Rice Bowl",
+      "dietary": "Eggetarian",
+      "file": "Spinach Cheese Egg Rice Bowl.jpg",
+      "fileDietary": "Eggetarian",
+      "confidence": "Strong match",
+      "score": 17
+    },
+    {
+      "id": 424,
+      "name": "Egg Drop Vegetable Noodle Soup",
+      "dietary": "Eggetarian",
+      "file": "Egg Vegetable Couscous Bowl.jpg",
+      "fileDietary": "Eggetarian",
+      "confidence": "Good match",
+      "score": 12
+    },
+    {
+      "id": 425,
+      "name": "Stuffed Omelette Roll with Veggies",
+      "dietary": "Eggetarian",
+      "file": ". Egg Stuffed Bell Peppers.jpg",
+      "fileDietary": "Eggetarian",
+      "confidence": "Strong match",
+      "score": 15
+    },
+    {
+      "id": 427,
+      "name": "Herb Baked Chicken Breast with Steamed Veggies",
+      "dietary": "Non-Vegetarian",
+      "file": "Baked Salmon with Quinoa and Asparagus.jpg",
+      "fileDietary": "Non-Vegetarian",
+      "confidence": "Strong match",
+      "score": 16
+    },
+    {
+      "id": 428,
+      "name": "Murgh Makhani with Whole Wheat Garlic Roti",
+      "dietary": "Non-Vegetarian",
+      "file": "Chicken Spinach Whole Wheat Pasta.jpg",
+      "fileDietary": "Non-Vegetarian",
+      "confidence": "Good match",
+      "score": 10
+    },
+    {
+      "id": 430,
+      "name": "Grilled Salmon Fillet with Asparagus",
+      "dietary": "Non-Vegetarian",
+      "file": "Grilled Salmon Millet Bowl.jpg",
+      "fileDietary": "Non-Vegetarian",
+      "confidence": "Good match",
+      "score": 10
+    },
+    {
+      "id": 431,
+      "name": "Chicken Saagwala with Whole Wheat Roti",
+      "dietary": "Non-Vegetarian",
+      "file": "Tuna Whole Wheat Mini Sandwiches.jpg",
+      "fileDietary": "Non-Vegetarian",
+      "confidence": "Good match",
+      "score": 10
+    },
+    {
+      "id": 432,
+      "name": "Fish Tikka Masala with Jeera Brown Rice",
+      "dietary": "Non-Vegetarian",
+      "file": "Prawn Broccoli Brown Rice Stir Fry.jpg",
+      "fileDietary": "Non-Vegetarian",
+      "confidence": "Good match",
+      "score": 12
+    },
+    {
+      "id": 438,
+      "name": "Chicken Dopiaza with Whole Wheat Roti",
+      "dietary": "Non-Vegetarian",
+      "file": "Tuna Whole Wheat Pasta Salad.jpg",
+      "fileDietary": "Non-Vegetarian",
+      "confidence": "Good match",
+      "score": 10
+    },
+    {
+      "id": 441,
+      "name": "Grilled Herb Fish with Roasted Bell Peppers",
+      "dietary": "Non-Vegetarian",
+      "file": "Chicken Lentil Stuffed Bell Peppers.webp",
+      "fileDietary": "Non-Vegetarian",
+      "confidence": "Good match",
+      "score": 10
+    }
+  ],
+  "unmatched": [
+    {
+      "id": 187,
+      "name": "Tomato Lentil Millet Soup",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 388,
+      "name": "Paneer Capsicum Bhurji with Roti",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 389,
+      "name": "Kashmiri Rajma Dal with Basmati Rice",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 390,
+      "name": "Vegetable Korma with Steamed Brown Rice",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 391,
+      "name": "Paneer Butter Masala with Laccha Paratha",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 393,
+      "name": "Vegetable Stew with Appam",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 394,
+      "name": "Palak Paneer with Tandoori Roti",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 396,
+      "name": "Dum Aloo Punjabi with Garlic Naan",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 397,
+      "name": "Mixed Vegetable Poriyal with Sambar Rice",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 398,
+      "name": "Mushroom Matar Masala with Roti",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 400,
+      "name": "Chana Masala with Jeera Pulao",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 402,
+      "name": "Vegetable Tehri with Cucumber Salad",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 403,
+      "name": "Methi Paneer with Bajra Roti",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 404,
+      "name": "Kadhai Mushroom with Phulka",
+      "dietary": "Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 405,
+      "name": "Tofu Tikka Masala with Brown Rice",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 406,
+      "name": "Lentil Sweet Potato Curry Bowl",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 407,
+      "name": "Roasted Pumpkin Coconut Curry with Quinoa",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 408,
+      "name": "Vegetable Thai Red Curry with Brown Rice",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 409,
+      "name": "Chickpea Butternut Squash Stew",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 411,
+      "name": "Black Bean Sweet Potato Chili",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 412,
+      "name": "Stir-Fried Tofu and Green Beans with Brown Rice",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 414,
+      "name": "Mediterranean Roasted Vegetable Quinoa Skillet",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 415,
+      "name": "Broccoli Tofu Curry with Jasmine Rice",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 416,
+      "name": "Mushroom Walnut Bolognese with Whole Wheat Pasta",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 417,
+      "name": "Vegetable Dhansak with Brown Rice",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 418,
+      "name": "Smoky Tempeh Grain Bowl with Steamed Greens",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 419,
+      "name": "Sweet Potato Chickpea Spinach Bake",
+      "dietary": "Vegan",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 426,
+      "name": "Egg Fried Brown Rice with Spring Onions",
+      "dietary": "Eggetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 429,
+      "name": "Chicken Rogan Josh with Basmati Rice",
+      "dietary": "Non-Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 433,
+      "name": "Chicken Sukka with Neer Dosa",
+      "dietary": "Non-Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 434,
+      "name": "Steamed Fish in Banana Leaf (Patra Ni Machhi)",
+      "dietary": "Non-Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 435,
+      "name": "Andhra Chicken Curry with Steamed Rice",
+      "dietary": "Non-Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 436,
+      "name": "Chicken Coriander Curry with Phulka",
+      "dietary": "Non-Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 437,
+      "name": "Lemon Garlic Prawns with Herbed Quinoa",
+      "dietary": "Non-Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 439,
+      "name": "Goan Fish Curry with Brown Rice",
+      "dietary": "Non-Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    },
+    {
+      "id": 440,
+      "name": "Chicken Chettinad with Steamed Basmati Rice",
+      "dietary": "Non-Vegetarian",
+      "file": null,
+      "confidence": "No confident match",
+      "score": 0
+    }
+  ],
+  "unusedFiles": [
+    ". Spinach Egg Whole Wheat Lasagna.jpg",
+    ". Turkey Vegetable Mini Wraps.jpg",
+    "baked fish chickpea salad.jpg",
+    "Broccoli Cheese Baked Egg Casserole.jpg",
+    "Chicken Cauliflower Vegetable Bake.jpg",
+    "Chicken Chickpea Mediterranean Salad.jpg",
+    "Chicken Mushroom Millet Casserole.webp",
+    "chicken mushroom veg bowl.jpg",
+    "Chicken Stuffed Zucchini Boats.jpg",
+    "chiken barley veg.jpg",
+    "Cottage Cheese Herb Stuffed Tomatoes.jpg",
+    "Cottage Cheese Lentil Salad.jpg",
+    "couscous salad.jpg",
+    "Cucumber Avocado Chickpea Rolls.jpg",
+    "Egg and Chickpea Mediterranean Bowl.jpg",
+    "Fish Chickpea Coconut Stew.jpg",
+    "Fish Spinach Mini Patties.jpeg",
+    "Grilled Chicken Broccoli Dinner Plate.jpg",
+    "grilled paneer salad.jpg",
+    "Masala Deviled Eggs.jpg",
+    "Mini Egg Vegetable Muffins.jpg",
+    "Mini Vegetable Egg Frittatas.jpg",
+    "Mushroom Egg Barley Bowl.jpg",
+    "Mushroom Egg Whole Wheat Pasta.jpg",
+    "Paneer Mushroom Barley Bowl.jpg",
+    "paneer quinoa veg bowl.jpg",
+    "Prawn Quinoa Vegetable Bowl.webp",
+    "Prawn Vegetable Rice Paper Rolls.jpg",
+    "Roasted Edamame Masala.png",
+    "Salmon Spinach Barley Bowl.jpg",
+    "Spiced Green Peas Hummus Toast.png",
+    "Spinach Corn Cottage Cheese Bake.jpg",
+    "Spinach Egg Mini Pancakes.jpg",
+    "Spinach Egg Quinoa Salad.jpg",
+    "Spinach Feta Mini Pockets.jpg",
+    "Spinach Mushroom Egg Curry.jpg",
+    "spinach&ricotta stuffed peppers.jpg",
+    "Thai Peanut Tofu Noodle Bowl.jpg",
+    "Tomato Basil Baked Eggs.webp",
+    "Tomato Mozzarella Quinoa Salad.jpg",
+    "tuna sweet potato lunch bowl.jpg",
+    "Turkey Cucumber Stuffed Rolls.jpg",
+    "Turkey Quinoa Stuffed Peppers.jpg",
+    "Turkey Vegetable Quinoa Bake.jpg",
+    "Vegan Broccoli Cashew Stir Fry.jpg",
+    "Vegan Mushroom Barley Risotto.jpg",
+    "Vegan Mushroom Millet Risotto.jpg",
+    "Vegetable Egg Barley Pilaf.jpg",
+    "Vegetable Egg Millet Casserole.jpg",
+    "Vegetable Egg Stuffed Whole Wheat Wrap.webp",
+    "Vegetable Ricotta Stuffed Shells.jpg",
+    "Zucchini Egg Cheese Bake.jpg"
+  ],
+  "usedFiles": [
+    "Paneer Tomato Whole Wheat Lasagna.jpg",
+    "Baked Broccoli Cheese Millet Casserole.jpg",
+    "Grilled Paneer Vegetable Skewers with Rice.webp",
+    "Broccoli Paneer Whole Wheat Pasta.jpg",
+    "Eggplant Egg Curry with Rice.jpg",
+    "Mushroom Paneer Coconut Curry.jpg",
+    "Spiced Tofu Stuffed Whole Wheat Pita.jpg",
+    "Tofu Spinach Tomato Curry.jpg",
+    "Spinach Ricotta Whole Wheat Lasagna.jpg",
+    "Tofu Stuffed Whole Wheat Rolls.jpg",
+    "prwan spinach rice bowl.jpg",
+    "Egg Curry with Vegetable Millet.jpg",
+    "Mushroom Egg Stuffed Tomatoes.jpg",
+    "Baked Egg Chickpea Patties.jpg",
+    "Spinach Cheese Egg Rice Bowl.jpg",
+    "Egg Vegetable Couscous Bowl.jpg",
+    ". Egg Stuffed Bell Peppers.jpg",
+    "Baked Salmon with Quinoa and Asparagus.jpg",
+    "Chicken Spinach Whole Wheat Pasta.jpg",
+    "Grilled Salmon Millet Bowl.jpg",
+    "Tuna Whole Wheat Mini Sandwiches.jpg",
+    "Prawn Broccoli Brown Rice Stir Fry.jpg",
+    "Tuna Whole Wheat Pasta Salad.jpg",
+    "Chicken Lentil Stuffed Bell Peppers.webp"
+  ]
+}

@@ -1,0 +1,3414 @@
+{
+  "totalSourceImages": 59,
+  "totalRecipes": 125,
+  "recipesWithValidExistingImage": 66,
+  "recipesMissingImage": 59,
+  "exactMatches": 0,
+  "strongMatches": 16,
+  "uncertainMatches": 47,
+  "noImageFound": 62,
+  "usedSourceFilesCount": 16,
+  "unmatchedSourceFilesCount": 43,
+  "duplicateSourceFilesByHashOrSize": [],
+  "sourceFiles": [
+    {
+      "filename": "Apple Flaxseed Breakfast Smoothie Bowl.jpeg",
+      "fullPath": "D:\\breakfast\\Apple Flaxseed Breakfast Smoothie Bowl.jpeg",
+      "extension": ".jpeg",
+      "size": 35323
+    },
+    {
+      "filename": "Broccoli Cheese Breakfast Muffins.jpeg",
+      "fullPath": "D:\\breakfast\\Broccoli Cheese Breakfast Muffins.jpeg",
+      "extension": ".jpeg",
+      "size": 34816
+    },
+    {
+      "filename": "Broccoli Egg Cheese Frittata.jpeg",
+      "fullPath": "D:\\breakfast\\Broccoli Egg Cheese Frittata.jpeg",
+      "extension": ".jpeg",
+      "size": 55953
+    },
+    {
+      "filename": "Carrot Spinach Egg Pancakes.jpeg",
+      "fullPath": "D:\\breakfast\\Carrot Spinach Egg Pancakes.jpeg",
+      "extension": ".jpeg",
+      "size": 47848
+    },
+    {
+      "filename": "Cheese Mushroom Egg Crepes.jpeg",
+      "fullPath": "D:\\breakfast\\Cheese Mushroom Egg Crepes.jpeg",
+      "extension": ".jpeg",
+      "size": 37218
+    },
+    {
+      "filename": "Chicken and Vegetable Breakfast Bowl.jpeg",
+      "fullPath": "D:\\breakfast\\Chicken and Vegetable Breakfast Bowl.jpeg",
+      "extension": ".jpeg",
+      "size": 39433
+    },
+    {
+      "filename": "Chicken Cheese Breakfast Pita.jpeg",
+      "fullPath": "D:\\breakfast\\Chicken Cheese Breakfast Pita.jpeg",
+      "extension": ".jpeg",
+      "size": 34143
+    },
+    {
+      "filename": "Chicken Millet Breakfast Bowl.jpeg",
+      "fullPath": "D:\\breakfast\\Chicken Millet Breakfast Bowl.jpeg",
+      "extension": ".jpeg",
+      "size": 38903
+    },
+    {
+      "filename": "Chicken Mushroom Breakfast Quesadilla.jpeg",
+      "fullPath": "D:\\breakfast\\Chicken Mushroom Breakfast Quesadilla.jpeg",
+      "extension": ".jpeg",
+      "size": 56562
+    },
+    {
+      "filename": "Chicken Oat Breakfast Pancakes.jpeg",
+      "fullPath": "D:\\breakfast\\Chicken Oat Breakfast Pancakes.jpeg",
+      "extension": ".jpeg",
+      "size": 23891
+    },
+    {
+      "filename": "Chicken Spinach Breakfast Omelette.jpeg",
+      "fullPath": "D:\\breakfast\\Chicken Spinach Breakfast Omelette.jpeg",
+      "extension": ".jpeg",
+      "size": 55490
+    },
+    {
+      "filename": "Chicken Sweet Potato Breakfast Hash.jpeg",
+      "fullPath": "D:\\breakfast\\Chicken Sweet Potato Breakfast Hash.jpeg",
+      "extension": ".jpeg",
+      "size": 46156
+    },
+    {
+      "filename": "Chicken Vegetable Breakfast Wrap.jpeg",
+      "fullPath": "D:\\breakfast\\Chicken Vegetable Breakfast Wrap.jpeg",
+      "extension": ".jpeg",
+      "size": 37086
+    },
+    {
+      "filename": "Chicken Vegetable Savory Muffins.jpeg",
+      "fullPath": "D:\\breakfast\\Chicken Vegetable Savory Muffins.jpeg",
+      "extension": ".jpeg",
+      "size": 26119
+    },
+    {
+      "filename": "Coconut Mango Millet Pudding.jpeg",
+      "fullPath": "D:\\breakfast\\Coconut Mango Millet Pudding.jpeg",
+      "extension": ".jpeg",
+      "size": 57536
+    },
+    {
+      "filename": "Corn Spinach Cheese Toast.jpeg",
+      "fullPath": "D:\\breakfast\\Corn Spinach Cheese Toast.jpeg",
+      "extension": ".jpeg",
+      "size": 34856
+    },
+    {
+      "filename": "Cottage Cheese Herb Toast.jpeg",
+      "fullPath": "D:\\breakfast\\Cottage Cheese Herb Toast.jpeg",
+      "extension": ".jpeg",
+      "size": 53141
+    },
+    {
+      "filename": "Egg and Avocado Breakfast Pita.jpeg",
+      "fullPath": "D:\\breakfast\\Egg and Avocado Breakfast Pita.jpeg",
+      "extension": ".jpeg",
+      "size": 32543
+    },
+    {
+      "filename": "Egg and Chicken Sausage Breakfast Bowl.jpeg",
+      "fullPath": "D:\\breakfast\\Egg and Chicken Sausage Breakfast Bowl.jpeg",
+      "extension": ".jpeg",
+      "size": 58161
+    },
+    {
+      "filename": "Fish and Vegetable Breakfast Patties.jpeg",
+      "fullPath": "D:\\breakfast\\Fish and Vegetable Breakfast Patties.jpeg",
+      "extension": ".jpeg",
+      "size": 29473
+    },
+    {
+      "filename": "Greek Yogurt Berry Breakfast Bowl.jpeg",
+      "fullPath": "D:\\breakfast\\Greek Yogurt Berry Breakfast Bowl.jpeg",
+      "extension": ".jpeg",
+      "size": 45463
+    },
+    {
+      "filename": "Grilled Chicken Egg Breakfast Sandwich.jpeg",
+      "fullPath": "D:\\breakfast\\Grilled Chicken Egg Breakfast Sandwich.jpeg",
+      "extension": ".jpeg",
+      "size": 30290
+    },
+    {
+      "filename": "Masala Boiled Egg Millet Bowl.jpeg",
+      "fullPath": "D:\\breakfast\\Masala Boiled Egg Millet Bowl.jpeg",
+      "extension": ".jpeg",
+      "size": 60613
+    },
+    {
+      "filename": "Masala Egg White Omelette.jpeg",
+      "fullPath": "D:\\breakfast\\Masala Egg White Omelette.jpeg",
+      "extension": ".jpeg",
+      "size": 41695
+    },
+    {
+      "filename": "Masala Paneer Breakfast Sandwich.jpeg",
+      "fullPath": "D:\\breakfast\\Masala Paneer Breakfast Sandwich.jpeg",
+      "extension": ".jpeg",
+      "size": 40009
+    },
+    {
+      "filename": "Millet Almond Breakfast Porridge.jpeg",
+      "fullPath": "D:\\breakfast\\Millet Almond Breakfast Porridge.jpeg",
+      "extension": ".jpeg",
+      "size": 44478
+    },
+    {
+      "filename": "Mushroom Paneer Breakfast Quesadilla.jpeg",
+      "fullPath": "D:\\breakfast\\Mushroom Paneer Breakfast Quesadilla.jpeg",
+      "extension": ".jpeg",
+      "size": 66318
+    },
+    {
+      "filename": "Mushroom Peas Cheese Toast.jpeg",
+      "fullPath": "D:\\breakfast\\Mushroom Peas Cheese Toast.jpeg",
+      "extension": ".jpeg",
+      "size": 39011
+    },
+    {
+      "filename": "Mushroom Scrambled Egg Toast.jpeg",
+      "fullPath": "D:\\breakfast\\Mushroom Scrambled Egg Toast.jpeg",
+      "extension": ".jpeg",
+      "size": 46990
+    },
+    {
+      "filename": "Paneer Stuffed Breakfast Pita.jpeg",
+      "fullPath": "D:\\breakfast\\Paneer Stuffed Breakfast Pita.jpeg",
+      "extension": ".jpeg",
+      "size": 30093
+    },
+    {
+      "filename": "Paneer Stuffed Millet Paratha.jpeg",
+      "fullPath": "D:\\breakfast\\Paneer Stuffed Millet Paratha.jpeg",
+      "extension": ".jpeg",
+      "size": 31036
+    },
+    {
+      "filename": "Peanut Butter Buckwheat Pancakes.jpeg",
+      "fullPath": "D:\\breakfast\\Peanut Butter Buckwheat Pancakes.jpeg",
+      "extension": ".jpeg",
+      "size": 37577
+    },
+    {
+      "filename": "Prawn Vegetable Breakfast Fried Rice.jpeg",
+      "fullPath": "D:\\breakfast\\Prawn Vegetable Breakfast Fried Rice.jpeg",
+      "extension": ".jpeg",
+      "size": 48446
+    },
+    {
+      "filename": "Pumpkin Seed Oat Breakfast Bars.jpeg",
+      "fullPath": "D:\\breakfast\\Pumpkin Seed Oat Breakfast Bars.jpeg",
+      "extension": ".jpeg",
+      "size": 45659
+    },
+    {
+      "filename": "Quinoa Vegetable Breakfast Patties.jpeg",
+      "fullPath": "D:\\breakfast\\Quinoa Vegetable Breakfast Patties.jpeg",
+      "extension": ".jpeg",
+      "size": 42456
+    },
+    {
+      "filename": "Ragi Banana Breakfast Muffins.jpeg",
+      "fullPath": "D:\\breakfast\\Ragi Banana Breakfast Muffins.jpeg",
+      "extension": ".jpeg",
+      "size": 46845
+    },
+    {
+      "filename": "Ragi Coconut Idli.jpeg",
+      "fullPath": "D:\\breakfast\\Ragi Coconut Idli.jpeg",
+      "extension": ".jpeg",
+      "size": 49176
+    },
+    {
+      "filename": "Ragi Yogurt Breakfast Bowl.jpeg",
+      "fullPath": "D:\\breakfast\\Ragi Yogurt Breakfast Bowl.jpeg",
+      "extension": ".jpeg",
+      "size": 42758
+    },
+    {
+      "filename": "Salmon Spinach Breakfast Toast.jpeg",
+      "fullPath": "D:\\breakfast\\Salmon Spinach Breakfast Toast.jpeg",
+      "extension": ".jpeg",
+      "size": 31166
+    },
+    {
+      "filename": "Savory Chickpea Breakfast Bowl.jpeg",
+      "fullPath": "D:\\breakfast\\Savory Chickpea Breakfast Bowl.jpeg",
+      "extension": ".jpeg",
+      "size": 24723
+    },
+    {
+      "filename": "Spinach Cheese Whole Wheat Toast.jpeg",
+      "fullPath": "D:\\breakfast\\Spinach Cheese Whole Wheat Toast.jpeg",
+      "extension": ".jpeg",
+      "size": 39561
+    },
+    {
+      "filename": "Spinach Egg Breakfast Muffins.jpeg",
+      "fullPath": "D:\\breakfast\\Spinach Egg Breakfast Muffins.jpeg",
+      "extension": ".jpeg",
+      "size": 56705
+    },
+    {
+      "filename": "Spinach Mushroom Tofu Wrap.jpeg",
+      "fullPath": "D:\\breakfast\\Spinach Mushroom Tofu Wrap.jpeg",
+      "extension": ".jpeg",
+      "size": 46102
+    },
+    {
+      "filename": "Sweet Corn Tofu Breakfast Wrap.jpeg",
+      "fullPath": "D:\\breakfast\\Sweet Corn Tofu Breakfast Wrap.jpeg",
+      "extension": ".jpeg",
+      "size": 38320
+    },
+    {
+      "filename": "Sweet Potato Chickpea Breakfast Hash.jpeg",
+      "fullPath": "D:\\breakfast\\Sweet Potato Chickpea Breakfast Hash.jpeg",
+      "extension": ".jpeg",
+      "size": 50539
+    },
+    {
+      "filename": "Sweet Potato Egg Breakfast Bowl.jpeg",
+      "fullPath": "D:\\breakfast\\Sweet Potato Egg Breakfast Bowl.jpeg",
+      "extension": ".jpeg",
+      "size": 44767
+    },
+    {
+      "filename": "Sweet Potato Yogurt Breakfast Bowl.jpeg",
+      "fullPath": "D:\\breakfast\\Sweet Potato Yogurt Breakfast Bowl.jpeg",
+      "extension": ".jpeg",
+      "size": 49520
+    },
+    {
+      "filename": "Tofu Scramble Breakfast Sandwich.jpeg",
+      "fullPath": "D:\\breakfast\\Tofu Scramble Breakfast Sandwich.jpeg",
+      "extension": ".jpeg",
+      "size": 49232
+    },
+    {
+      "filename": "Tomato Basil Egg Toast.jpeg",
+      "fullPath": "D:\\breakfast\\Tomato Basil Egg Toast.jpeg",
+      "extension": ".jpeg",
+      "size": 33364
+    },
+    {
+      "filename": "Tuna Avocado Breakfast Toast.jpeg",
+      "fullPath": "D:\\breakfast\\Tuna Avocado Breakfast Toast.jpeg",
+      "extension": ".jpeg",
+      "size": 33846
+    },
+    {
+      "filename": "Tuna Corn Breakfast Wrap.jpeg",
+      "fullPath": "D:\\breakfast\\Tuna Corn Breakfast Wrap.jpeg",
+      "extension": ".jpeg",
+      "size": 29708
+    },
+    {
+      "filename": "Turkey Vegetable Breakfast Muffins.jpeg",
+      "fullPath": "D:\\breakfast\\Turkey Vegetable Breakfast Muffins.jpeg",
+      "extension": ".jpeg",
+      "size": 43794
+    },
+    {
+      "filename": "Vegetable Cheese Semolina Bake.jpeg",
+      "fullPath": "D:\\breakfast\\Vegetable Cheese Semolina Bake.jpeg",
+      "extension": ".jpeg",
+      "size": 56114
+    },
+    {
+      "filename": "Vegetable Egg Breakfast Burrito.jpeg",
+      "fullPath": "D:\\breakfast\\Vegetable Egg Breakfast Burrito.jpeg",
+      "extension": ".jpeg",
+      "size": 73344
+    },
+    {
+      "filename": "Vegetable Egg Rice Pancakes.jpeg",
+      "fullPath": "D:\\breakfast\\Vegetable Egg Rice Pancakes.jpeg",
+      "extension": ".jpeg",
+      "size": 39348
+    },
+    {
+      "filename": "Vegetable Lentil Breakfast Crepes.jpeg",
+      "fullPath": "D:\\breakfast\\Vegetable Lentil Breakfast Crepes.jpeg",
+      "extension": ".jpeg",
+      "size": 69856
+    },
+    {
+      "filename": "Vegetable Lentil Cheese Pancakes.jpeg",
+      "fullPath": "D:\\breakfast\\Vegetable Lentil Cheese Pancakes.jpeg",
+      "extension": ".jpeg",
+      "size": 64727
+    },
+    {
+      "filename": "Vegetable Quinoa Breakfast Bowl.jpeg",
+      "fullPath": "D:\\breakfast\\Vegetable Quinoa Breakfast Bowl.jpeg",
+      "extension": ".jpeg",
+      "size": 46945
+    },
+    {
+      "filename": "Vegetable Ricotta Breakfast Tart.jpeg",
+      "fullPath": "D:\\breakfast\\Vegetable Ricotta Breakfast Tart.jpeg",
+      "extension": ".jpeg",
+      "size": 46819
+    }
+  ],
+  "matchReport": [
+    {
+      "id": 1,
+      "name": "Idli",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Idli.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 2,
+      "name": "Vegetable Dosa",
+      "dietary_type": "Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Vegetable Dosa.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 3,
+      "name": "Vegetable Upma",
+      "dietary_type": "Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Vegetable Upma.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 4,
+      "name": "Oats Porridge",
+      "dietary_type": "Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Oats Porridge.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 5,
+      "name": "Poha",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Poha.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 6,
+      "name": "Masala Egg Omelette with Brown Bread",
+      "dietary_type": "Eggetarian",
+      "current_image_url": "/images/recipes/breakfast/Masala Egg Omelette with Brown Bread.jpeg",
+      "existingImageValid": true,
+      "matchedSource": "Masala Egg White Omelette.jpeg",
+      "matchedSourceFullPath": "D:\\breakfast\\Masala Egg White Omelette.jpeg",
+      "matchedSourceExt": ".jpeg",
+      "proposedDestFile": "recipe_6.jpeg",
+      "proposedDestPath": "D:\\MealMate\\frontend\\public\\images\\recipes\\breakfast\\recipe_6.jpeg",
+      "proposedImageUrl": "/images/recipes/breakfast/recipe_6.jpeg",
+      "matchStatus": "Strong match (High word overlap)",
+      "candidateMatches": [
+        {
+          "file": "Masala Egg White Omelette.jpeg",
+          "overlap": [
+            "masala",
+            "egg",
+            "omelette"
+          ]
+        },
+        {
+          "file": "Masala Boiled Egg Millet Bowl.jpeg",
+          "overlap": [
+            "masala",
+            "egg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Ragi Vegetable Dosa",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Ragi Vegetable Dosa.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 26,
+      "name": "Pesarattu",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Pesarattu.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 27,
+      "name": "Vegetable Uthappam",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Vegetable Uthappam.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 28,
+      "name": "Vegetable Besan Chilla",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Vegetable Besan Chilla.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 29,
+      "name": "Vegetable Dalia",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Vegetable Dalia.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 30,
+      "name": "Ragi Idli",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Ragi Idli.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Ragi Coconut Idli.jpeg",
+          "overlap": [
+            "ragi",
+            "idli"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Millet Vegetable Pongal",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Millet Vegetable Pongal.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 32,
+      "name": "Vegetable Poha with Peanuts",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Vegetable Poha with Peanuts.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 33,
+      "name": "Vegetable Rava Upma",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Vegetable Rava Upma.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 34,
+      "name": "Vegetable Oats Chilla",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Vegetable Oats Chilla.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 35,
+      "name": "Sprouted Moong Breakfast Salad",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Sprouted Moong Breakfast Salad.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 36,
+      "name": "Vegetable Millet Khichdi",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Vegetable Millet Khichdi.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 37,
+      "name": "Paneer Vegetable Sandwich",
+      "dietary_type": "Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Paneer Vegetable Sandwich.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Masala Paneer Breakfast Sandwich.jpeg",
+          "overlap": [
+            "paneer",
+            "sandwich"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Tofu Vegetable Scramble",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Tofu Vegetable Scramble.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Tofu Scramble Breakfast Sandwich.jpeg",
+          "overlap": [
+            "tofu",
+            "scramble"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Vegetable Ragi Roti",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Vegetable Ragi Roti.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 40,
+      "name": "Vegetable Handvo",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Vegetable Handvo.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 41,
+      "name": "Masala Egg Bhurji Toast",
+      "dietary_type": "Eggetarian",
+      "current_image_url": "/images/recipes/breakfast/Masala Egg Bhurji Toast.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Masala Boiled Egg Millet Bowl.jpeg",
+          "overlap": [
+            "masala",
+            "egg"
+          ]
+        },
+        {
+          "file": "Masala Egg White Omelette.jpeg",
+          "overlap": [
+            "masala",
+            "egg"
+          ]
+        },
+        {
+          "file": "Mushroom Scrambled Egg Toast.jpeg",
+          "overlap": [
+            "egg",
+            "toast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Spinach Corn Omelette",
+      "dietary_type": "Eggetarian",
+      "current_image_url": "/images/recipes/breakfast/Spinach Corn Omelette.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Chicken Spinach Breakfast Omelette.jpeg",
+          "overlap": [
+            "spinach",
+            "omelette"
+          ]
+        },
+        {
+          "file": "Corn Spinach Cheese Toast.jpeg",
+          "overlap": [
+            "spinach",
+            "corn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Greek Yogurt Fruit Oat Bowl",
+      "dietary_type": "Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Greek Yogurt Fruit Oat Bowl.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Greek Yogurt Berry Breakfast Bowl.jpeg",
+          "overlap": [
+            "greek",
+            "yogurt",
+            "bowl"
+          ]
+        },
+        {
+          "file": "Ragi Yogurt Breakfast Bowl.jpeg",
+          "overlap": [
+            "yogurt",
+            "bowl"
+          ]
+        },
+        {
+          "file": "Sweet Potato Yogurt Breakfast Bowl.jpeg",
+          "overlap": [
+            "yogurt",
+            "bowl"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Banana Peanut Butter Oatmeal",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Banana Peanut Butter Oatmeal.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Peanut Butter Buckwheat Pancakes.jpeg",
+          "overlap": [
+            "peanut",
+            "butter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Apple Cinnamon Overnight Oats",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Apple Cinnamon Overnight Oats.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 46,
+      "name": "Sweet Potato Breakfast Hash",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Sweet Potato Breakfast Hash.jpeg",
+      "existingImageValid": true,
+      "matchedSource": "Chicken Sweet Potato Breakfast Hash.jpeg",
+      "matchedSourceFullPath": "D:\\breakfast\\Chicken Sweet Potato Breakfast Hash.jpeg",
+      "matchedSourceExt": ".jpeg",
+      "proposedDestFile": "recipe_46.jpeg",
+      "proposedDestPath": "D:\\MealMate\\frontend\\public\\images\\recipes\\breakfast\\recipe_46.jpeg",
+      "proposedImageUrl": "/images/recipes/breakfast/recipe_46.jpeg",
+      "matchStatus": "Strong match (High word overlap)",
+      "candidateMatches": [
+        {
+          "file": "Chicken Sweet Potato Breakfast Hash.jpeg",
+          "overlap": [
+            "sweet",
+            "potato",
+            "breakfast",
+            "hash"
+          ]
+        },
+        {
+          "file": "Sweet Potato Chickpea Breakfast Hash.jpeg",
+          "overlap": [
+            "sweet",
+            "potato",
+            "breakfast",
+            "hash"
+          ]
+        },
+        {
+          "file": "Sweet Potato Egg Breakfast Bowl.jpeg",
+          "overlap": [
+            "sweet",
+            "potato",
+            "breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Moong Dal Vegetable Cheela",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Moong Dal Vegetable Cheela.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 48,
+      "name": "Vegetable Semiya Upma",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Vegetable Semiya Upma.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 49,
+      "name": "Chickpea Flour Vegetable Pancake",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Chickpea Flour Vegetable Pancake.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 50,
+      "name": "Mushroom Spinach Omelette",
+      "dietary_type": "Eggetarian",
+      "current_image_url": "/images/recipes/breakfast/Mushroom Spinach Omelette.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Chicken Spinach Breakfast Omelette.jpeg",
+          "overlap": [
+            "spinach",
+            "omelette"
+          ]
+        },
+        {
+          "file": "Spinach Mushroom Tofu Wrap.jpeg",
+          "overlap": [
+            "mushroom",
+            "spinach"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Quinoa Vegetable Breakfast Bowl",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Quinoa Vegetable Breakfast Bowl.jpeg",
+      "existingImageValid": true,
+      "matchedSource": "Vegetable Quinoa Breakfast Bowl.jpeg",
+      "matchedSourceFullPath": "D:\\breakfast\\Vegetable Quinoa Breakfast Bowl.jpeg",
+      "matchedSourceExt": ".jpeg",
+      "proposedDestFile": "recipe_51.jpeg",
+      "proposedDestPath": "D:\\MealMate\\frontend\\public\\images\\recipes\\breakfast\\recipe_51.jpeg",
+      "proposedImageUrl": "/images/recipes/breakfast/recipe_51.jpeg",
+      "matchStatus": "Strong match (Permutation)",
+      "candidateMatches": []
+    },
+    {
+      "id": 52,
+      "name": "Vegetable Stuffed Whole Wheat Paratha",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Vegetable Stuffed Whole Wheat Paratha.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Paneer Stuffed Millet Paratha.jpeg",
+          "overlap": [
+            "stuffed",
+            "paratha"
+          ]
+        },
+        {
+          "file": "Spinach Cheese Whole Wheat Toast.jpeg",
+          "overlap": [
+            "whole",
+            "wheat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Ragi Vegetable Porridge",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Ragi Vegetable Porridge.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 54,
+      "name": "Spinach Corn Oats Pancakes",
+      "dietary_type": "Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Spinach Corn Oats Pancakes.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Carrot Spinach Egg Pancakes.jpeg",
+          "overlap": [
+            "spinach",
+            "pancakes"
+          ]
+        },
+        {
+          "file": "Corn Spinach Cheese Toast.jpeg",
+          "overlap": [
+            "spinach",
+            "corn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Paneer Stuffed Multigrain Paratha",
+      "dietary_type": "Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Paneer Stuffed Multigrain Paratha.jpeg",
+      "existingImageValid": true,
+      "matchedSource": "Paneer Stuffed Millet Paratha.jpeg",
+      "matchedSourceFullPath": "D:\\breakfast\\Paneer Stuffed Millet Paratha.jpeg",
+      "matchedSourceExt": ".jpeg",
+      "proposedDestFile": "recipe_55.jpeg",
+      "proposedDestPath": "D:\\MealMate\\frontend\\public\\images\\recipes\\breakfast\\recipe_55.jpeg",
+      "proposedImageUrl": "/images/recipes/breakfast/recipe_55.jpeg",
+      "matchStatus": "Strong match (High word overlap)",
+      "candidateMatches": [
+        {
+          "file": "Paneer Stuffed Millet Paratha.jpeg",
+          "overlap": [
+            "paneer",
+            "stuffed",
+            "paratha"
+          ]
+        },
+        {
+          "file": "Paneer Stuffed Breakfast Pita.jpeg",
+          "overlap": [
+            "paneer",
+            "stuffed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Moong Dal Spinach Pancakes",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Moong Dal Spinach Pancakes.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Carrot Spinach Egg Pancakes.jpeg",
+          "overlap": [
+            "spinach",
+            "pancakes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Vegetable Semolina Uttapam",
+      "dietary_type": "Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Vegetable Semolina Uttapam.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Vegetable Cheese Semolina Bake.jpeg",
+          "overlap": [
+            "vegetable",
+            "semolina"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Banana Peanut Butter Toast",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Banana Peanut Butter Toast.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Peanut Butter Buckwheat Pancakes.jpeg",
+          "overlap": [
+            "peanut",
+            "butter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Vegetable Tofu Scramble",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Vegetable Tofu Scramble.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Tofu Scramble Breakfast Sandwich.jpeg",
+          "overlap": [
+            "tofu",
+            "scramble"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Vegetable Millet Upma",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Vegetable Millet Upma.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 61,
+      "name": "Mushroom Spinach Breakfast Toast",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Mushroom Spinach Breakfast Toast.jpeg",
+      "existingImageValid": true,
+      "matchedSource": "Salmon Spinach Breakfast Toast.jpeg",
+      "matchedSourceFullPath": "D:\\breakfast\\Salmon Spinach Breakfast Toast.jpeg",
+      "matchedSourceExt": ".jpeg",
+      "proposedDestFile": "recipe_61.jpeg",
+      "proposedDestPath": "D:\\MealMate\\frontend\\public\\images\\recipes\\breakfast\\recipe_61.jpeg",
+      "proposedImageUrl": "/images/recipes/breakfast/recipe_61.jpeg",
+      "matchStatus": "Strong match (High word overlap)",
+      "candidateMatches": [
+        {
+          "file": "Salmon Spinach Breakfast Toast.jpeg",
+          "overlap": [
+            "spinach",
+            "breakfast",
+            "toast"
+          ]
+        },
+        {
+          "file": "Chicken Mushroom Breakfast Quesadilla.jpeg",
+          "overlap": [
+            "mushroom",
+            "breakfast"
+          ]
+        },
+        {
+          "file": "Chicken Spinach Breakfast Omelette.jpeg",
+          "overlap": [
+            "spinach",
+            "breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Carrot Peas Vegetable Poha",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Carrot Peas Vegetable Poha.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 63,
+      "name": "Chickpea Flour Vegetable Waffles",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Chickpea Flour Vegetable Waffles.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 64,
+      "name": "Tomato Paneer Breakfast Sandwich",
+      "dietary_type": "Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Tomato Paneer Breakfast Sandwich.jpeg",
+      "existingImageValid": true,
+      "matchedSource": "Masala Paneer Breakfast Sandwich.jpeg",
+      "matchedSourceFullPath": "D:\\breakfast\\Masala Paneer Breakfast Sandwich.jpeg",
+      "matchedSourceExt": ".jpeg",
+      "proposedDestFile": "recipe_64.jpeg",
+      "proposedDestPath": "D:\\MealMate\\frontend\\public\\images\\recipes\\breakfast\\recipe_64.jpeg",
+      "proposedImageUrl": "/images/recipes/breakfast/recipe_64.jpeg",
+      "matchStatus": "Strong match (High word overlap)",
+      "candidateMatches": [
+        {
+          "file": "Masala Paneer Breakfast Sandwich.jpeg",
+          "overlap": [
+            "paneer",
+            "breakfast",
+            "sandwich"
+          ]
+        },
+        {
+          "file": "Grilled Chicken Egg Breakfast Sandwich.jpeg",
+          "overlap": [
+            "breakfast",
+            "sandwich"
+          ]
+        },
+        {
+          "file": "Mushroom Paneer Breakfast Quesadilla.jpeg",
+          "overlap": [
+            "paneer",
+            "breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "name": "Papaya Banana Breakfast Smoothie",
+      "dietary_type": "Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Papaya Banana Breakfast Smoothie.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Apple Flaxseed Breakfast Smoothie Bowl.jpeg",
+          "overlap": [
+            "breakfast",
+            "smoothie"
+          ]
+        },
+        {
+          "file": "Ragi Banana Breakfast Muffins.jpeg",
+          "overlap": [
+            "banana",
+            "breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "name": "Green Peas Vegetable Sandwich",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Green Peas Vegetable Sandwich.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 67,
+      "name": "Vegetable Dalia Porridge",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Vegetable Dalia Porridge.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 68,
+      "name": "Masala Scrambled Egg Toast",
+      "dietary_type": "Eggetarian",
+      "current_image_url": "/images/recipes/breakfast/Masala Scrambled Egg Toast.jpeg",
+      "existingImageValid": true,
+      "matchedSource": "Mushroom Scrambled Egg Toast.jpeg",
+      "matchedSourceFullPath": "D:\\breakfast\\Mushroom Scrambled Egg Toast.jpeg",
+      "matchedSourceExt": ".jpeg",
+      "proposedDestFile": "recipe_68.jpeg",
+      "proposedDestPath": "D:\\MealMate\\frontend\\public\\images\\recipes\\breakfast\\recipe_68.jpeg",
+      "proposedImageUrl": "/images/recipes/breakfast/recipe_68.jpeg",
+      "matchStatus": "Strong match (High word overlap)",
+      "candidateMatches": [
+        {
+          "file": "Mushroom Scrambled Egg Toast.jpeg",
+          "overlap": [
+            "scrambled",
+            "egg",
+            "toast"
+          ]
+        },
+        {
+          "file": "Masala Boiled Egg Millet Bowl.jpeg",
+          "overlap": [
+            "masala",
+            "egg"
+          ]
+        },
+        {
+          "file": "Masala Egg White Omelette.jpeg",
+          "overlap": [
+            "masala",
+            "egg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "name": "Coconut Rice Flour Pancakes",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Coconut Rice Flour Pancakes.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Vegetable Egg Rice Pancakes.jpeg",
+          "overlap": [
+            "rice",
+            "pancakes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "name": "Beetroot Idli",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Beetroot Idli.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 71,
+      "name": "Corn Paneer Breakfast Wrap",
+      "dietary_type": "Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Corn Paneer Breakfast Wrap.jpeg",
+      "existingImageValid": true,
+      "matchedSource": "Sweet Corn Tofu Breakfast Wrap.jpeg",
+      "matchedSourceFullPath": "D:\\breakfast\\Sweet Corn Tofu Breakfast Wrap.jpeg",
+      "matchedSourceExt": ".jpeg",
+      "proposedDestFile": "recipe_71.jpeg",
+      "proposedDestPath": "D:\\MealMate\\frontend\\public\\images\\recipes\\breakfast\\recipe_71.jpeg",
+      "proposedImageUrl": "/images/recipes/breakfast/recipe_71.jpeg",
+      "matchStatus": "Strong match (High word overlap)",
+      "candidateMatches": [
+        {
+          "file": "Sweet Corn Tofu Breakfast Wrap.jpeg",
+          "overlap": [
+            "corn",
+            "breakfast",
+            "wrap"
+          ]
+        },
+        {
+          "file": "Tuna Corn Breakfast Wrap.jpeg",
+          "overlap": [
+            "corn",
+            "breakfast",
+            "wrap"
+          ]
+        },
+        {
+          "file": "Chicken Vegetable Breakfast Wrap.jpeg",
+          "overlap": [
+            "breakfast",
+            "wrap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "name": "Pear Almond Oatmeal",
+      "dietary_type": "Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Pear Almond Oatmeal.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 73,
+      "name": "Cucumber Mint Savory Yogurt Bowl",
+      "dietary_type": "Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Cucumber Mint Savory Yogurt Bowl.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Greek Yogurt Berry Breakfast Bowl.jpeg",
+          "overlap": [
+            "yogurt",
+            "bowl"
+          ]
+        },
+        {
+          "file": "Ragi Yogurt Breakfast Bowl.jpeg",
+          "overlap": [
+            "yogurt",
+            "bowl"
+          ]
+        },
+        {
+          "file": "Savory Chickpea Breakfast Bowl.jpeg",
+          "overlap": [
+            "savory",
+            "bowl"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "name": "Lentil Vegetable Breakfast Soup",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Lentil Vegetable Breakfast Soup.jpeg",
+      "existingImageValid": true,
+      "matchedSource": "Vegetable Lentil Breakfast Crepes.jpeg",
+      "matchedSourceFullPath": "D:\\breakfast\\Vegetable Lentil Breakfast Crepes.jpeg",
+      "matchedSourceExt": ".jpeg",
+      "proposedDestFile": "recipe_74.jpeg",
+      "proposedDestPath": "D:\\MealMate\\frontend\\public\\images\\recipes\\breakfast\\recipe_74.jpeg",
+      "proposedImageUrl": "/images/recipes/breakfast/recipe_74.jpeg",
+      "matchStatus": "Strong match (High word overlap)",
+      "candidateMatches": [
+        {
+          "file": "Vegetable Lentil Breakfast Crepes.jpeg",
+          "overlap": [
+            "lentil",
+            "vegetable",
+            "breakfast"
+          ]
+        },
+        {
+          "file": "Chicken and Vegetable Breakfast Bowl.jpeg",
+          "overlap": [
+            "vegetable",
+            "breakfast"
+          ]
+        },
+        {
+          "file": "Chicken Vegetable Breakfast Wrap.jpeg",
+          "overlap": [
+            "vegetable",
+            "breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "name": "Avocado Egg Breakfast Toast",
+      "dietary_type": "Eggetarian",
+      "current_image_url": "/images/recipes/breakfast/Avocado Egg Breakfast Toast.jpeg",
+      "existingImageValid": true,
+      "matchedSource": "Egg and Avocado Breakfast Pita.jpeg",
+      "matchedSourceFullPath": "D:\\breakfast\\Egg and Avocado Breakfast Pita.jpeg",
+      "matchedSourceExt": ".jpeg",
+      "proposedDestFile": "recipe_75.jpeg",
+      "proposedDestPath": "D:\\MealMate\\frontend\\public\\images\\recipes\\breakfast\\recipe_75.jpeg",
+      "proposedImageUrl": "/images/recipes/breakfast/recipe_75.jpeg",
+      "matchStatus": "Strong match (High word overlap)",
+      "candidateMatches": [
+        {
+          "file": "Egg and Avocado Breakfast Pita.jpeg",
+          "overlap": [
+            "avocado",
+            "egg",
+            "breakfast"
+          ]
+        },
+        {
+          "file": "Tuna Avocado Breakfast Toast.jpeg",
+          "overlap": [
+            "avocado",
+            "breakfast",
+            "toast"
+          ]
+        },
+        {
+          "file": "Egg and Chicken Sausage Breakfast Bowl.jpeg",
+          "overlap": [
+            "egg",
+            "breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "name": "Pumpkin Seed Banana Smoothie Bowl",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Pumpkin Seed Banana Smoothie Bowl.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Apple Flaxseed Breakfast Smoothie Bowl.jpeg",
+          "overlap": [
+            "smoothie",
+            "bowl"
+          ]
+        },
+        {
+          "file": "Pumpkin Seed Oat Breakfast Bars.jpeg",
+          "overlap": [
+            "pumpkin",
+            "seed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "name": "Vegetable Rice Flour Appe",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Vegetable Rice Flour Appe.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Prawn Vegetable Breakfast Fried Rice.jpeg",
+          "overlap": [
+            "vegetable",
+            "rice"
+          ]
+        },
+        {
+          "file": "Vegetable Egg Rice Pancakes.jpeg",
+          "overlap": [
+            "vegetable",
+            "rice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "name": "Apple Walnut Breakfast Porridge",
+      "dietary_type": "Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Apple Walnut Breakfast Porridge.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Apple Flaxseed Breakfast Smoothie Bowl.jpeg",
+          "overlap": [
+            "apple",
+            "breakfast"
+          ]
+        },
+        {
+          "file": "Millet Almond Breakfast Porridge.jpeg",
+          "overlap": [
+            "breakfast",
+            "porridge"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "name": "Vegetable Egg Muffins",
+      "dietary_type": "Eggetarian",
+      "current_image_url": "/images/recipes/breakfast/Vegetable Egg Muffins.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Chicken Vegetable Savory Muffins.jpeg",
+          "overlap": [
+            "vegetable",
+            "muffins"
+          ]
+        },
+        {
+          "file": "Spinach Egg Breakfast Muffins.jpeg",
+          "overlap": [
+            "egg",
+            "muffins"
+          ]
+        },
+        {
+          "file": "Turkey Vegetable Breakfast Muffins.jpeg",
+          "overlap": [
+            "vegetable",
+            "muffins"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "name": "Ragi Idli with Coconut Chutney",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Ragi Idli with Coconut Chutney.jpeg",
+      "existingImageValid": true,
+      "matchedSource": "Ragi Coconut Idli.jpeg",
+      "matchedSourceFullPath": "D:\\breakfast\\Ragi Coconut Idli.jpeg",
+      "matchedSourceExt": ".jpeg",
+      "proposedDestFile": "recipe_80.jpeg",
+      "proposedDestPath": "D:\\MealMate\\frontend\\public\\images\\recipes\\breakfast\\recipe_80.jpeg",
+      "proposedImageUrl": "/images/recipes/breakfast/recipe_80.jpeg",
+      "matchStatus": "Strong match (High word overlap)",
+      "candidateMatches": [
+        {
+          "file": "Ragi Coconut Idli.jpeg",
+          "overlap": [
+            "ragi",
+            "idli",
+            "coconut"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "name": "Banana Chia Breakfast Pudding",
+      "dietary_type": "Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Banana Chia Breakfast Pudding.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Ragi Banana Breakfast Muffins.jpeg",
+          "overlap": [
+            "banana",
+            "breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "name": "Vegetable Stuffed Oats Paratha",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Vegetable Stuffed Oats Paratha.jpeg",
+      "existingImageValid": true,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Paneer Stuffed Millet Paratha.jpeg",
+          "overlap": [
+            "stuffed",
+            "paratha"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "name": "Mango Yogurt Breakfast Bowl",
+      "dietary_type": "Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Mango Yogurt Breakfast Bowl.jpeg",
+      "existingImageValid": true,
+      "matchedSource": "Greek Yogurt Berry Breakfast Bowl.jpeg",
+      "matchedSourceFullPath": "D:\\breakfast\\Greek Yogurt Berry Breakfast Bowl.jpeg",
+      "matchedSourceExt": ".jpeg",
+      "proposedDestFile": "recipe_83.jpeg",
+      "proposedDestPath": "D:\\MealMate\\frontend\\public\\images\\recipes\\breakfast\\recipe_83.jpeg",
+      "proposedImageUrl": "/images/recipes/breakfast/recipe_83.jpeg",
+      "matchStatus": "Strong match (High word overlap)",
+      "candidateMatches": [
+        {
+          "file": "Greek Yogurt Berry Breakfast Bowl.jpeg",
+          "overlap": [
+            "yogurt",
+            "breakfast",
+            "bowl"
+          ]
+        },
+        {
+          "file": "Ragi Yogurt Breakfast Bowl.jpeg",
+          "overlap": [
+            "yogurt",
+            "breakfast",
+            "bowl"
+          ]
+        },
+        {
+          "file": "Sweet Potato Yogurt Breakfast Bowl.jpeg",
+          "overlap": [
+            "yogurt",
+            "breakfast",
+            "bowl"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "name": "Vegetable Quinoa Breakfast Pancakes",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Vegetable Quinoa Breakfast Pancakes.jpeg",
+      "existingImageValid": true,
+      "matchedSource": "Quinoa Vegetable Breakfast Patties.jpeg",
+      "matchedSourceFullPath": "D:\\breakfast\\Quinoa Vegetable Breakfast Patties.jpeg",
+      "matchedSourceExt": ".jpeg",
+      "proposedDestFile": "recipe_84.jpeg",
+      "proposedDestPath": "D:\\MealMate\\frontend\\public\\images\\recipes\\breakfast\\recipe_84.jpeg",
+      "proposedImageUrl": "/images/recipes/breakfast/recipe_84.jpeg",
+      "matchStatus": "Strong match (High word overlap)",
+      "candidateMatches": [
+        {
+          "file": "Quinoa Vegetable Breakfast Patties.jpeg",
+          "overlap": [
+            "vegetable",
+            "quinoa",
+            "breakfast"
+          ]
+        },
+        {
+          "file": "Vegetable Quinoa Breakfast Bowl.jpeg",
+          "overlap": [
+            "vegetable",
+            "quinoa",
+            "breakfast"
+          ]
+        },
+        {
+          "file": "Chicken and Vegetable Breakfast Bowl.jpeg",
+          "overlap": [
+            "vegetable",
+            "breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 265,
+      "name": "Moong Dal Palak Cheela",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Moong Dal Palak Cheela.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 266,
+      "name": "Barnyard Millet Upma",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Barnyard Millet Upma.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 267,
+      "name": "Foxtail Millet Khichdi",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Foxtail Millet Khichdi.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 268,
+      "name": "Quinoa Vegetable Upma",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Quinoa Vegetable Upma.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Quinoa Vegetable Breakfast Patties.jpeg",
+          "overlap": [
+            "quinoa",
+            "vegetable"
+          ]
+        },
+        {
+          "file": "Vegetable Quinoa Breakfast Bowl.jpeg",
+          "overlap": [
+            "quinoa",
+            "vegetable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 269,
+      "name": "Ragi Vermicelli Upma",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Ragi Vermicelli Upma.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 270,
+      "name": "Oats Moong Dal Idli",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Oats Moong Dal Idli.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 271,
+      "name": "Bajra Methi Khakhra with Curd",
+      "dietary_type": "Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Bajra Methi Khakhra with Curd.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 272,
+      "name": "Jowar Vegetable Roti",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Jowar Vegetable Roti.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 273,
+      "name": "Methi Thepla with Green Chutney",
+      "dietary_type": "Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Methi Thepla with Green Chutney.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 274,
+      "name": "Vegetable Poha Cutlet",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Vegetable Poha Cutlet.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 275,
+      "name": "Amaranth Almond Porridge",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Amaranth Almond Porridge.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Millet Almond Breakfast Porridge.jpeg",
+          "overlap": [
+            "almond",
+            "porridge"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 276,
+      "name": "Sweet Corn Dalia",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Sweet Corn Dalia.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Sweet Corn Tofu Breakfast Wrap.jpeg",
+          "overlap": [
+            "sweet",
+            "corn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 277,
+      "name": "Sprouted Horsegram Sundal",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Sprouted Horsegram Sundal.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 278,
+      "name": "Green Pea Poha",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Green Pea Poha.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 279,
+      "name": "Mixed Sprouts Thepla",
+      "dietary_type": "Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Mixed Sprouts Thepla.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 280,
+      "name": "Kodo Millet Pongal",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Kodo Millet Pongal.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 281,
+      "name": "Brown Rice Idli with Sambar",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Brown Rice Idli with Sambar.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 282,
+      "name": "Beetroot Ragi Dosa",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Beetroot Ragi Dosa.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 283,
+      "name": "Carrot Moong Dal Idli",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Carrot Moong Dal Idli.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 284,
+      "name": "Zucchini Tomato Toast",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Zucchini Tomato Toast.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Tomato Basil Egg Toast.jpeg",
+          "overlap": [
+            "tomato",
+            "toast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 285,
+      "name": "Chia Coconut Pudding with Mango",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Chia Coconut Pudding with Mango.jpg",
+      "existingImageValid": false,
+      "matchedSource": "Coconut Mango Millet Pudding.jpeg",
+      "matchedSourceFullPath": "D:\\breakfast\\Coconut Mango Millet Pudding.jpeg",
+      "matchedSourceExt": ".jpeg",
+      "proposedDestFile": "recipe_285.jpeg",
+      "proposedDestPath": "D:\\MealMate\\frontend\\public\\images\\recipes\\breakfast\\recipe_285.jpeg",
+      "proposedImageUrl": "/images/recipes/breakfast/recipe_285.jpeg",
+      "matchStatus": "Strong match (High word overlap)",
+      "candidateMatches": [
+        {
+          "file": "Coconut Mango Millet Pudding.jpeg",
+          "overlap": [
+            "coconut",
+            "pudding",
+            "mango"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 286,
+      "name": "Avocado Flaxseed Toast",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Avocado Flaxseed Toast.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Tuna Avocado Breakfast Toast.jpeg",
+          "overlap": [
+            "avocado",
+            "toast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 287,
+      "name": "Buckwheat Vegetable Pancakes",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Buckwheat Vegetable Pancakes.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Peanut Butter Buckwheat Pancakes.jpeg",
+          "overlap": [
+            "buckwheat",
+            "pancakes"
+          ]
+        },
+        {
+          "file": "Vegetable Egg Rice Pancakes.jpeg",
+          "overlap": [
+            "vegetable",
+            "pancakes"
+          ]
+        },
+        {
+          "file": "Vegetable Lentil Cheese Pancakes.jpeg",
+          "overlap": [
+            "vegetable",
+            "pancakes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 288,
+      "name": "Little Millet Lemon Rice",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Little Millet Lemon Rice.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 289,
+      "name": "Spinach Oats Waffles",
+      "dietary_type": "Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Spinach Oats Waffles.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 290,
+      "name": "Spiced Tofu Paratha",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Spiced Tofu Paratha.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 291,
+      "name": "Chickpea Flour Scramble",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Chickpea Flour Scramble.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 292,
+      "name": "Steamed Corn Methi Dumplings",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Steamed Corn Methi Dumplings.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 293,
+      "name": "Tomato Basil Bruschetta Toast",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Tomato Basil Bruschetta Toast.jpg",
+      "existingImageValid": false,
+      "matchedSource": "Tomato Basil Egg Toast.jpeg",
+      "matchedSourceFullPath": "D:\\breakfast\\Tomato Basil Egg Toast.jpeg",
+      "matchedSourceExt": ".jpeg",
+      "proposedDestFile": "recipe_293.jpeg",
+      "proposedDestPath": "D:\\MealMate\\frontend\\public\\images\\recipes\\breakfast\\recipe_293.jpeg",
+      "proposedImageUrl": "/images/recipes/breakfast/recipe_293.jpeg",
+      "matchStatus": "Strong match (High word overlap)",
+      "candidateMatches": [
+        {
+          "file": "Tomato Basil Egg Toast.jpeg",
+          "overlap": [
+            "tomato",
+            "basil",
+            "toast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 294,
+      "name": "Coconut Rice Porridge with Nuts",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Coconut Rice Porridge with Nuts.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 295,
+      "name": "Apple Walnut Steel Cut Oats",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Apple Walnut Steel Cut Oats.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 296,
+      "name": "Banana Chia Overnight Oats",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Banana Chia Overnight Oats.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 297,
+      "name": "Blueberry Almond Porridge",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Blueberry Almond Porridge.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Millet Almond Breakfast Porridge.jpeg",
+          "overlap": [
+            "almond",
+            "porridge"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 298,
+      "name": "Mixed Seed Fruit Bowl",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Mixed Seed Fruit Bowl.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 299,
+      "name": "Vegetable Rava Idli with Sambar",
+      "dietary_type": "Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Vegetable Rava Idli with Sambar.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 300,
+      "name": "Peanut Butter Banana Toast",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Peanut Butter Banana Toast.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Peanut Butter Buckwheat Pancakes.jpeg",
+          "overlap": [
+            "peanut",
+            "butter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 301,
+      "name": "Spinach Moong Dal Pancakes",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Spinach Moong Dal Pancakes.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Carrot Spinach Egg Pancakes.jpeg",
+          "overlap": [
+            "spinach",
+            "pancakes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 302,
+      "name": "Roasted Vegetable Breakfast Wrap",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Roasted Vegetable Breakfast Wrap.jpg",
+      "existingImageValid": false,
+      "matchedSource": "Chicken Vegetable Breakfast Wrap.jpeg",
+      "matchedSourceFullPath": "D:\\breakfast\\Chicken Vegetable Breakfast Wrap.jpeg",
+      "matchedSourceExt": ".jpeg",
+      "proposedDestFile": "recipe_302.jpeg",
+      "proposedDestPath": "D:\\MealMate\\frontend\\public\\images\\recipes\\breakfast\\recipe_302.jpeg",
+      "proposedImageUrl": "/images/recipes/breakfast/recipe_302.jpeg",
+      "matchStatus": "Strong match (High word overlap)",
+      "candidateMatches": [
+        {
+          "file": "Chicken Vegetable Breakfast Wrap.jpeg",
+          "overlap": [
+            "vegetable",
+            "breakfast",
+            "wrap"
+          ]
+        },
+        {
+          "file": "Chicken and Vegetable Breakfast Bowl.jpeg",
+          "overlap": [
+            "vegetable",
+            "breakfast"
+          ]
+        },
+        {
+          "file": "Fish and Vegetable Breakfast Patties.jpeg",
+          "overlap": [
+            "vegetable",
+            "breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 303,
+      "name": "Mushroom Bell Pepper Sauté on Toast",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Mushroom Bell Pepper Sauté on Toast.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Mushroom Peas Cheese Toast.jpeg",
+          "overlap": [
+            "mushroom",
+            "toast"
+          ]
+        },
+        {
+          "file": "Mushroom Scrambled Egg Toast.jpeg",
+          "overlap": [
+            "mushroom",
+            "toast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 304,
+      "name": "Spiced Oatmeal with Dates and Flax",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Spiced Oatmeal with Dates and Flax.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 305,
+      "name": "Sweet Potato Roti with Mint Dip",
+      "dietary_type": "Vegan",
+      "current_image_url": "/images/recipes/breakfast/Sweet Potato Roti with Mint Dip.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Chicken Sweet Potato Breakfast Hash.jpeg",
+          "overlap": [
+            "sweet",
+            "potato"
+          ]
+        },
+        {
+          "file": "Sweet Potato Chickpea Breakfast Hash.jpeg",
+          "overlap": [
+            "sweet",
+            "potato"
+          ]
+        },
+        {
+          "file": "Sweet Potato Egg Breakfast Bowl.jpeg",
+          "overlap": [
+            "sweet",
+            "potato"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 306,
+      "name": "Warm Millet Milk Porridge",
+      "dietary_type": "Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Warm Millet Milk Porridge.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Millet Almond Breakfast Porridge.jpeg",
+          "overlap": [
+            "millet",
+            "porridge"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 307,
+      "name": "Boiled Egg Avocado Toast",
+      "dietary_type": "Eggetarian",
+      "current_image_url": "/images/recipes/breakfast/Boiled Egg Avocado Toast.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Egg and Avocado Breakfast Pita.jpeg",
+          "overlap": [
+            "egg",
+            "avocado"
+          ]
+        },
+        {
+          "file": "Masala Boiled Egg Millet Bowl.jpeg",
+          "overlap": [
+            "boiled",
+            "egg"
+          ]
+        },
+        {
+          "file": "Mushroom Scrambled Egg Toast.jpeg",
+          "overlap": [
+            "egg",
+            "toast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 308,
+      "name": "Egg White Vegetable Frittata",
+      "dietary_type": "Eggetarian",
+      "current_image_url": "/images/recipes/breakfast/Egg White Vegetable Frittata.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Broccoli Egg Cheese Frittata.jpeg",
+          "overlap": [
+            "egg",
+            "frittata"
+          ]
+        },
+        {
+          "file": "Masala Egg White Omelette.jpeg",
+          "overlap": [
+            "egg",
+            "white"
+          ]
+        },
+        {
+          "file": "Vegetable Egg Breakfast Burrito.jpeg",
+          "overlap": [
+            "egg",
+            "vegetable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 309,
+      "name": "Poached Egg over Sautéed Spinach",
+      "dietary_type": "Eggetarian",
+      "current_image_url": "/images/recipes/breakfast/Poached Egg over Sautéed Spinach.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Carrot Spinach Egg Pancakes.jpeg",
+          "overlap": [
+            "egg",
+            "spinach"
+          ]
+        },
+        {
+          "file": "Spinach Egg Breakfast Muffins.jpeg",
+          "overlap": [
+            "egg",
+            "spinach"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 310,
+      "name": "Scrambled Egg Wrap with Capsicum",
+      "dietary_type": "Eggetarian",
+      "current_image_url": "/images/recipes/breakfast/Scrambled Egg Wrap with Capsicum.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Mushroom Scrambled Egg Toast.jpeg",
+          "overlap": [
+            "scrambled",
+            "egg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 311,
+      "name": "Tomato Bell Pepper Shakshuka",
+      "dietary_type": "Eggetarian",
+      "current_image_url": "/images/recipes/breakfast/Tomato Bell Pepper Shakshuka.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 312,
+      "name": "Sunny Side Up Egg on Rye Toast",
+      "dietary_type": "Eggetarian",
+      "current_image_url": "/images/recipes/breakfast/Sunny Side Up Egg on Rye Toast.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Mushroom Scrambled Egg Toast.jpeg",
+          "overlap": [
+            "egg",
+            "toast"
+          ]
+        },
+        {
+          "file": "Tomato Basil Egg Toast.jpeg",
+          "overlap": [
+            "egg",
+            "toast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 313,
+      "name": "Egg Onion Uttapam",
+      "dietary_type": "Eggetarian",
+      "current_image_url": "/images/recipes/breakfast/Egg Onion Uttapam.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 314,
+      "name": "Egg Methi Paratha",
+      "dietary_type": "Eggetarian",
+      "current_image_url": "/images/recipes/breakfast/Egg Methi Paratha.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 315,
+      "name": "Baked Egg in Avocado Cup",
+      "dietary_type": "Eggetarian",
+      "current_image_url": "/images/recipes/breakfast/Baked Egg in Avocado Cup.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Egg and Avocado Breakfast Pita.jpeg",
+          "overlap": [
+            "egg",
+            "avocado"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 316,
+      "name": "Grilled Chicken Breakfast Sausage with Eggs",
+      "dietary_type": "Non-Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Grilled Chicken Breakfast Sausage with Eggs.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Egg and Chicken Sausage Breakfast Bowl.jpeg",
+          "overlap": [
+            "chicken",
+            "breakfast",
+            "sausage"
+          ]
+        },
+        {
+          "file": "Grilled Chicken Egg Breakfast Sandwich.jpeg",
+          "overlap": [
+            "grilled",
+            "chicken",
+            "breakfast"
+          ]
+        },
+        {
+          "file": "Chicken and Vegetable Breakfast Bowl.jpeg",
+          "overlap": [
+            "chicken",
+            "breakfast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 317,
+      "name": "Smoked Salmon Whole Wheat Bagel",
+      "dietary_type": "Non-Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Smoked Salmon Whole Wheat Bagel.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Spinach Cheese Whole Wheat Toast.jpeg",
+          "overlap": [
+            "whole",
+            "wheat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 318,
+      "name": "Shredded Chicken Toast with Herbs",
+      "dietary_type": "Non-Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Shredded Chicken Toast with Herbs.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 319,
+      "name": "Chicken Ham and Cheese Roll",
+      "dietary_type": "Non-Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Chicken Ham and Cheese Roll.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Chicken and Vegetable Breakfast Bowl.jpeg",
+          "overlap": [
+            "chicken",
+            "and"
+          ]
+        },
+        {
+          "file": "Chicken Cheese Breakfast Pita.jpeg",
+          "overlap": [
+            "chicken",
+            "cheese"
+          ]
+        },
+        {
+          "file": "Egg and Chicken Sausage Breakfast Bowl.jpeg",
+          "overlap": [
+            "chicken",
+            "and"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 320,
+      "name": "Chicken Keema Toast",
+      "dietary_type": "Non-Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Chicken Keema Toast.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "No image found",
+      "candidateMatches": []
+    },
+    {
+      "id": 321,
+      "name": "Turkey Breast Spinach Wrap",
+      "dietary_type": "Non-Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Turkey Breast Spinach Wrap.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Spinach Mushroom Tofu Wrap.jpeg",
+          "overlap": [
+            "spinach",
+            "wrap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 322,
+      "name": "Scrambled Egg with Smoked Salmon",
+      "dietary_type": "Non-Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Scrambled Egg with Smoked Salmon.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Mushroom Scrambled Egg Toast.jpeg",
+          "overlap": [
+            "scrambled",
+            "egg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 323,
+      "name": "Masala Chicken Omelette",
+      "dietary_type": "Non-Vegetarian",
+      "current_image_url": "/images/recipes/breakfast/Masala Chicken Omelette.jpg",
+      "existingImageValid": false,
+      "matchedSource": null,
+      "matchedSourceFullPath": null,
+      "matchedSourceExt": null,
+      "proposedDestFile": null,
+      "proposedDestPath": null,
+      "proposedImageUrl": null,
+      "matchStatus": "Uncertain – skip",
+      "candidateMatches": [
+        {
+          "file": "Chicken Spinach Breakfast Omelette.jpeg",
+          "overlap": [
+            "chicken",
+            "omelette"
+          ]
+        },
+        {
+          "file": "Masala Egg White Omelette.jpeg",
+          "overlap": [
+            "masala",
+            "omelette"
+          ]
+        }
+      ]
+    }
+  ],
+  "unmatchedSourceFiles": [
+    {
+      "filename": "Apple Flaxseed Breakfast Smoothie Bowl.jpeg",
+      "fullPath": "D:\\breakfast\\Apple Flaxseed Breakfast Smoothie Bowl.jpeg",
+      "extension": ".jpeg",
+      "size": 35323
+    },
+    {
+      "filename": "Broccoli Cheese Breakfast Muffins.jpeg",
+      "fullPath": "D:\\breakfast\\Broccoli Cheese Breakfast Muffins.jpeg",
+      "extension": ".jpeg",
+      "size": 34816
+    },
+    {
+      "filename": "Broccoli Egg Cheese Frittata.jpeg",
+      "fullPath": "D:\\breakfast\\Broccoli Egg Cheese Frittata.jpeg",
+      "extension": ".jpeg",
+      "size": 55953
+    },
+    {
+      "filename": "Carrot Spinach Egg Pancakes.jpeg",
+      "fullPath": "D:\\breakfast\\Carrot Spinach Egg Pancakes.jpeg",
+      "extension": ".jpeg",
+      "size": 47848
+    },
+    {
+      "filename": "Cheese Mushroom Egg Crepes.jpeg",
+      "fullPath": "D:\\breakfast\\Cheese Mushroom Egg Crepes.jpeg",
+      "extension": ".jpeg",
+      "size": 37218
+    },
+    {
+      "filename": "Chicken and Vegetable Breakfast Bowl.jpeg",
+      "fullPath": "D:\\breakfast\\Chicken and Vegetable Breakfast Bowl.jpeg",
+      "extension": ".jpeg",
+      "size": 39433
+    },
+    {
+      "filename": "Chicken Cheese Breakfast Pita.jpeg",
+      "fullPath": "D:\\breakfast\\Chicken Cheese Breakfast Pita.jpeg",
+      "extension": ".jpeg",
+      "size": 34143
+    },
+    {
+      "filename": "Chicken Millet Breakfast Bowl.jpeg",
+      "fullPath": "D:\\breakfast\\Chicken Millet Breakfast Bowl.jpeg",
+      "extension": ".jpeg",
+      "size": 38903
+    },
+    {
+      "filename": "Chicken Mushroom Breakfast Quesadilla.jpeg",
+      "fullPath": "D:\\breakfast\\Chicken Mushroom Breakfast Quesadilla.jpeg",
+      "extension": ".jpeg",
+      "size": 56562
+    },
+    {
+      "filename": "Chicken Oat Breakfast Pancakes.jpeg",
+      "fullPath": "D:\\breakfast\\Chicken Oat Breakfast Pancakes.jpeg",
+      "extension": ".jpeg",
+      "size": 23891
+    },
+    {
+      "filename": "Chicken Spinach Breakfast Omelette.jpeg",
+      "fullPath": "D:\\breakfast\\Chicken Spinach Breakfast Omelette.jpeg",
+      "extension": ".jpeg",
+      "size": 55490
+    },
+    {
+      "filename": "Chicken Vegetable Savory Muffins.jpeg",
+      "fullPath": "D:\\breakfast\\Chicken Vegetable Savory Muffins.jpeg",
+      "extension": ".jpeg",
+      "size": 26119
+    },
+    {
+      "filename": "Corn Spinach Cheese Toast.jpeg",
+      "fullPath": "D:\\breakfast\\Corn Spinach Cheese Toast.jpeg",
+      "extension": ".jpeg",
+      "size": 34856
+    },
+    {
+      "filename": "Cottage Cheese Herb Toast.jpeg",
+      "fullPath": "D:\\breakfast\\Cottage Cheese Herb Toast.jpeg",
+      "extension": ".jpeg",
+      "size": 53141
+    },
+    {
+      "filename": "Egg and Chicken Sausage Breakfast Bowl.jpeg",
+      "fullPath": "D:\\breakfast\\Egg and Chicken Sausage Breakfast Bowl.jpeg",
+      "extension": ".jpeg",
+      "size": 58161
+    },
+    {
+      "filename": "Fish and Vegetable Breakfast Patties.jpeg",
+      "fullPath": "D:\\breakfast\\Fish and Vegetable Breakfast Patties.jpeg",
+      "extension": ".jpeg",
+      "size": 29473
+    },
+    {
+      "filename": "Grilled Chicken Egg Breakfast Sandwich.jpeg",
+      "fullPath": "D:\\breakfast\\Grilled Chicken Egg Breakfast Sandwich.jpeg",
+      "extension": ".jpeg",
+      "size": 30290
+    },
+    {
+      "filename": "Masala Boiled Egg Millet Bowl.jpeg",
+      "fullPath": "D:\\breakfast\\Masala Boiled Egg Millet Bowl.jpeg",
+      "extension": ".jpeg",
+      "size": 60613
+    },
+    {
+      "filename": "Millet Almond Breakfast Porridge.jpeg",
+      "fullPath": "D:\\breakfast\\Millet Almond Breakfast Porridge.jpeg",
+      "extension": ".jpeg",
+      "size": 44478
+    },
+    {
+      "filename": "Mushroom Paneer Breakfast Quesadilla.jpeg",
+      "fullPath": "D:\\breakfast\\Mushroom Paneer Breakfast Quesadilla.jpeg",
+      "extension": ".jpeg",
+      "size": 66318
+    },
+    {
+      "filename": "Mushroom Peas Cheese Toast.jpeg",
+      "fullPath": "D:\\breakfast\\Mushroom Peas Cheese Toast.jpeg",
+      "extension": ".jpeg",
+      "size": 39011
+    },
+    {
+      "filename": "Paneer Stuffed Breakfast Pita.jpeg",
+      "fullPath": "D:\\breakfast\\Paneer Stuffed Breakfast Pita.jpeg",
+      "extension": ".jpeg",
+      "size": 30093
+    },
+    {
+      "filename": "Peanut Butter Buckwheat Pancakes.jpeg",
+      "fullPath": "D:\\breakfast\\Peanut Butter Buckwheat Pancakes.jpeg",
+      "extension": ".jpeg",
+      "size": 37577
+    },
+    {
+      "filename": "Prawn Vegetable Breakfast Fried Rice.jpeg",
+      "fullPath": "D:\\breakfast\\Prawn Vegetable Breakfast Fried Rice.jpeg",
+      "extension": ".jpeg",
+      "size": 48446
+    },
+    {
+      "filename": "Pumpkin Seed Oat Breakfast Bars.jpeg",
+      "fullPath": "D:\\breakfast\\Pumpkin Seed Oat Breakfast Bars.jpeg",
+      "extension": ".jpeg",
+      "size": 45659
+    },
+    {
+      "filename": "Ragi Banana Breakfast Muffins.jpeg",
+      "fullPath": "D:\\breakfast\\Ragi Banana Breakfast Muffins.jpeg",
+      "extension": ".jpeg",
+      "size": 46845
+    },
+    {
+      "filename": "Ragi Yogurt Breakfast Bowl.jpeg",
+      "fullPath": "D:\\breakfast\\Ragi Yogurt Breakfast Bowl.jpeg",
+      "extension": ".jpeg",
+      "size": 42758
+    },
+    {
+      "filename": "Savory Chickpea Breakfast Bowl.jpeg",
+      "fullPath": "D:\\breakfast\\Savory Chickpea Breakfast Bowl.jpeg",
+      "extension": ".jpeg",
+      "size": 24723
+    },
+    {
+      "filename": "Spinach Cheese Whole Wheat Toast.jpeg",
+      "fullPath": "D:\\breakfast\\Spinach Cheese Whole Wheat Toast.jpeg",
+      "extension": ".jpeg",
+      "size": 39561
+    },
+    {
+      "filename": "Spinach Egg Breakfast Muffins.jpeg",
+      "fullPath": "D:\\breakfast\\Spinach Egg Breakfast Muffins.jpeg",
+      "extension": ".jpeg",
+      "size": 56705
+    },
+    {
+      "filename": "Spinach Mushroom Tofu Wrap.jpeg",
+      "fullPath": "D:\\breakfast\\Spinach Mushroom Tofu Wrap.jpeg",
+      "extension": ".jpeg",
+      "size": 46102
+    },
+    {
+      "filename": "Sweet Potato Chickpea Breakfast Hash.jpeg",
+      "fullPath": "D:\\breakfast\\Sweet Potato Chickpea Breakfast Hash.jpeg",
+      "extension": ".jpeg",
+      "size": 50539
+    },
+    {
+      "filename": "Sweet Potato Egg Breakfast Bowl.jpeg",
+      "fullPath": "D:\\breakfast\\Sweet Potato Egg Breakfast Bowl.jpeg",
+      "extension": ".jpeg",
+      "size": 44767
+    },
+    {
+      "filename": "Sweet Potato Yogurt Breakfast Bowl.jpeg",
+      "fullPath": "D:\\breakfast\\Sweet Potato Yogurt Breakfast Bowl.jpeg",
+      "extension": ".jpeg",
+      "size": 49520
+    },
+    {
+      "filename": "Tofu Scramble Breakfast Sandwich.jpeg",
+      "fullPath": "D:\\breakfast\\Tofu Scramble Breakfast Sandwich.jpeg",
+      "extension": ".jpeg",
+      "size": 49232
+    },
+    {
+      "filename": "Tuna Avocado Breakfast Toast.jpeg",
+      "fullPath": "D:\\breakfast\\Tuna Avocado Breakfast Toast.jpeg",
+      "extension": ".jpeg",
+      "size": 33846
+    },
+    {
+      "filename": "Tuna Corn Breakfast Wrap.jpeg",
+      "fullPath": "D:\\breakfast\\Tuna Corn Breakfast Wrap.jpeg",
+      "extension": ".jpeg",
+      "size": 29708
+    },
+    {
+      "filename": "Turkey Vegetable Breakfast Muffins.jpeg",
+      "fullPath": "D:\\breakfast\\Turkey Vegetable Breakfast Muffins.jpeg",
+      "extension": ".jpeg",
+      "size": 43794
+    },
+    {
+      "filename": "Vegetable Cheese Semolina Bake.jpeg",
+      "fullPath": "D:\\breakfast\\Vegetable Cheese Semolina Bake.jpeg",
+      "extension": ".jpeg",
+      "size": 56114
+    },
+    {
+      "filename": "Vegetable Egg Breakfast Burrito.jpeg",
+      "fullPath": "D:\\breakfast\\Vegetable Egg Breakfast Burrito.jpeg",
+      "extension": ".jpeg",
+      "size": 73344
+    },
+    {
+      "filename": "Vegetable Egg Rice Pancakes.jpeg",
+      "fullPath": "D:\\breakfast\\Vegetable Egg Rice Pancakes.jpeg",
+      "extension": ".jpeg",
+      "size": 39348
+    },
+    {
+      "filename": "Vegetable Lentil Cheese Pancakes.jpeg",
+      "fullPath": "D:\\breakfast\\Vegetable Lentil Cheese Pancakes.jpeg",
+      "extension": ".jpeg",
+      "size": 64727
+    },
+    {
+      "filename": "Vegetable Ricotta Breakfast Tart.jpeg",
+      "fullPath": "D:\\breakfast\\Vegetable Ricotta Breakfast Tart.jpeg",
+      "extension": ".jpeg",
+      "size": 46819
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "info": {
+    "_postman_id": "mealmate-day10-collection-2026",
+    "name": "MealMate - Day 10 Advanced Nutrition Management API",
+    "description": "Comprehensive Postman collection for Day 10 Advanced Nutrition Management, Goals, Detailed Recipe Micronutrients, Food Intake Tracking, Meal Analysis, Balance Analysis, and Suggestions.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Authentication",
+      "item": [
+        {
+          "name": "Login Test User",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"day4test@mealmate.app\",\n  \"password\": \"TestPass2026!\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/auth/login",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "auth", "login"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "1. Nutrition Goals & Targets",
+      "item": [
+        {
+          "name": "Get Nutrition Goals & Targets",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/nutrition/goals",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "nutrition", "goals"]
+            }
+          }
+        },
+        {
+          "name": "Update Custom Nutrition Targets",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"calories_target\": 2150,\n  \"protein_target\": 95,\n  \"carbohydrates_target\": 260,\n  \"fat_target\": 65,\n  \"fiber_target\": 30\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/nutrition/goals",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "nutrition", "goals"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "2. Detailed Recipe Nutrition",
+      "item": [
+        {
+          "name": "Get Recipe Detailed Nutrition",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/nutrition/recipes/1",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "nutrition", "recipes", "1"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "3. Food Intake Consumption Tracking",
+      "item": [
+        {
+          "name": "Log Food Consumption",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"recipe_id\": 1,\n  \"meal_category\": \"Breakfast\",\n  \"servings\": 2,\n  \"consumed_date\": \"2026-11-10\",\n  \"consumed_time\": \"08:30:00\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/nutrition/consumption",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "nutrition", "consumption"]
+            }
+          }
+        },
+        {
+          "name": "Get Consumed Food for Date",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/nutrition/consumption?date=2026-11-10",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "nutrition", "consumption"],
+              "query": [
+                {
+                  "key": "date",
+                  "value": "2026-11-10"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Update Consumption Entry",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"servings\": 1.5,\n  \"meal_category\": \"Breakfast\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/nutrition/consumption/1",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "nutrition", "consumption", "1"]
+            }
+          }
+        },
+        {
+          "name": "Delete Consumption Entry",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/nutrition/consumption/1",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "nutrition", "consumption", "1"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "4. Summaries & Analysis",
+      "item": [
+        {
+          "name": "Get Daily Nutrition Summary",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/nutrition/daily-summary?date=2026-11-10",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "nutrition", "daily-summary"],
+              "query": [
+                {
+                  "key": "date",
+                  "value": "2026-11-10"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Meal-Wise Analysis",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/nutrition/meal-analysis?date=2026-11-10",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "nutrition", "meal-analysis"],
+              "query": [
+                {
+                  "key": "date",
+                  "value": "2026-11-10"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Nutritional Balance Observations",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/nutrition/analysis?date=2026-11-10",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "nutrition", "analysis"],
+              "query": [
+                {
+                  "key": "date",
+                  "value": "2026-11-10"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Personalized Recipe Suggestions",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/nutrition/suggestions?date=2026-11-10",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "nutrition", "suggestions"],
+              "query": [
+                {
+                  "key": "date",
+                  "value": "2026-11-10"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "5. Reports",
+      "item": [
+        {
+          "name": "Get Daily Report",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/nutrition/reports/daily?date=2026-11-10",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "nutrition", "reports", "daily"],
+              "query": [
+                {
+                  "key": "date",
+                  "value": "2026-11-10"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Weekly Report",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/nutrition/reports/weekly?end_date=2026-11-10",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "nutrition", "reports", "weekly"],
+              "query": [
+                {
+                  "key": "end_date",
+                  "value": "2026-11-10"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000",
+      "type": "string"
+    }
+  ]
+}
