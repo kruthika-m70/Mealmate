@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="primaryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2E7D32" />
+      <stop offset="100%" stop-color="#1B5E20" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#81C784" />
+      <stop offset="100%" stop-color="#4CAF50" />
+    </linearGradient>
+  </defs>
+  <!-- Background Circle -->
+  <rect width="512" height="512" rx="128" fill="url(#primaryGrad)" />
+  <!-- Bowl Base -->
+  <path d="M112 256 C112 366.45 201.55 416 256 416 C310.45 416 400 366.45 400 256 Z" fill="#FFFFFF" opacity="0.95" />
+  <!-- Meal / Salad Leaf Details -->
+  <path d="M256 128 C200 128 176 180 184 240 C210 240 256 220 272 176 C288 220 334 240 360 240 C368 180 344 128 256 128 Z" fill="url(#accentGrad)" />
+  <path d="M256 128 C256 180 256 240 256 240" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+  <!-- Steam / Sparkle Accent -->
+  <circle cx="160" cy="180" r="14" fill="#FFB74D" />
+  <circle cx="352" cy="180" r="14" fill="#FF8A65" />
+</svg>

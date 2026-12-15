@@ -1,0 +1,842 @@
+/* ==============================================================
+   MealMate – Smart Grocery List Stylesheet (Day 6)
+   Theme: Natural Forest Green, Fresh Lime, Clean Cream & Gold
+   ============================================================== */
+
+.grocery-page-wrapper {
+  min-height: 100vh;
+  background-color: var(--color-cream-bg, #F9FBF7);
+  padding: 1.5rem 1rem 4rem;
+  overflow-y: auto;
+}
+
+.grocery-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* ── Top Header & Actions ────────────────────────────────────── */
+.grocery-header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.grocery-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-primary, #2E7D32);
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none;
+  background: #ffffff;
+  border: 1px solid var(--color-cream-border, #E2E8F0);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-md, 8px);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease;
+}
+
+.grocery-back-link:hover {
+  background: #E8F5E9;
+  border-color: #2E7D32;
+  transform: translateX(-2px);
+}
+
+.grocery-hero-card {
+  background: linear-gradient(135deg, #1B5E20 0%, #2E7D32 65%, #388E3C 100%);
+  color: #ffffff;
+  border-radius: var(--radius-lg, 14px);
+  padding: 2rem 2.25rem;
+  box-shadow: 0 4px 14px rgba(46, 125, 50, 0.25);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.grocery-hero-text h1 {
+  font-size: 1.9rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.4rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.grocery-hero-text p {
+  font-size: 0.98rem;
+  color: #E8F5E9;
+  max-width: 620px;
+  line-height: 1.5;
+}
+
+.grocery-hero-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* ── Meal Plan Selector & Generator Box ──────────────────────── */
+.grocery-plan-selector-card {
+  background: #ffffff;
+  border: 1px solid var(--color-cream-border, #E2E8F0);
+  border-radius: var(--radius-lg, 14px);
+  padding: 1.5rem 1.75rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.selector-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.selector-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1F2937;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.selector-row {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.plan-select-input {
+  flex: 1;
+  min-width: 260px;
+  padding: 0.75rem 1rem;
+  border: 1.5px solid #CBD5E1;
+  border-radius: var(--radius-md, 8px);
+  font-size: 0.95rem;
+  background-color: #F8FAFC;
+  color: #1E293B;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.plan-select-input:focus {
+  border-color: #2E7D32;
+  background-color: #FFFFFF;
+  box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.15);
+}
+
+.btn-generate-grocery {
+  background: #2E7D32;
+  color: #ffffff;
+  border: none;
+  padding: 0.75rem 1.4rem;
+  border-radius: var(--radius-md, 8px);
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.btn-generate-grocery:hover:not(:disabled) {
+  background: #1B5E20;
+  transform: translateY(-1px);
+  box-shadow: 0 3px 8px rgba(46, 125, 50, 0.25);
+}
+
+.btn-generate-grocery:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ── Progress & Stat Cards ───────────────────────────────────── */
+.grocery-progress-panel {
+  background: #ffffff;
+  border: 1px solid var(--color-cream-border, #E2E8F0);
+  border-radius: var(--radius-lg, 14px);
+  padding: 1.5rem 1.75rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.progress-title-block h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1F2937;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.progress-percentage {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #2E7D32;
+}
+
+.progress-bar-track {
+  width: 100%;
+  height: 12px;
+  background-color: #E2E8F0;
+  border-radius: 999px;
+  overflow: hidden;
+  position: relative;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4CAF50 0%, #2E7D32 100%);
+  border-radius: 999px;
+  transition: width 0.35s ease-in-out;
+}
+
+.progress-bar-fill.complete {
+  background: linear-gradient(90deg, #10B981 0%, #059669 100%);
+}
+
+.progress-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 0.75rem;
+}
+
+.progress-stat-card {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: var(--radius-md, 8px);
+  padding: 0.75rem 1rem;
+  text-align: center;
+}
+
+.stat-label {
+  font-size: 0.78rem;
+  color: #64748B;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.stat-value {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #1E293B;
+  margin-top: 0.2rem;
+}
+
+.stat-value.purchased {
+  color: #2E7D32;
+}
+
+.stat-value.remaining {
+  color: #D97706;
+}
+
+.complete-alert-banner {
+  background: linear-gradient(135deg, #ECFDF5 0%, #D1FAE5 100%);
+  border: 1.5px solid #10B981;
+  color: #065F46;
+  border-radius: var(--radius-md, 8px);
+  padding: 0.9rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* ── Shopping App Redirection Links ──────────────────────────── */
+.shopping-apps-card {
+  background: #ffffff;
+  border: 1px solid var(--color-cream-border, #E2E8F0);
+  border-radius: var(--radius-lg, 14px);
+  padding: 1.5rem 1.75rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.shopping-apps-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.shopping-apps-header h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1F2937;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.shopping-apps-header p {
+  font-size: 0.88rem;
+  color: #64748B;
+  margin-top: 0.2rem;
+}
+
+.btn-copy-list {
+  background: #F1F5F9;
+  border: 1px solid #CBD5E1;
+  color: #334155;
+  padding: 0.55rem 1rem;
+  border-radius: var(--radius-md, 8px);
+  font-weight: 700;
+  font-size: 0.88rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  transition: all 0.2s ease;
+}
+
+.btn-copy-list:hover {
+  background: #E2E8F0;
+  color: #0F172A;
+}
+
+.shopping-apps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.app-redirect-box {
+  border-radius: var(--radius-md, 8px);
+  padding: 1.1rem 1.25rem;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  transition: all 0.25s ease;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.app-redirect-box:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.app-info-block {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.app-icon-symbol {
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.app-name-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin-bottom: 0.15rem;
+}
+
+.app-badge-desc {
+  font-size: 0.76rem;
+  opacity: 0.88;
+  font-weight: 600;
+}
+
+.app-arrow-icon {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.shopping-disclaimer {
+  font-size: 0.78rem;
+  color: #94A3B8;
+  border-top: 1px solid #F1F5F9;
+  padding-top: 0.75rem;
+  line-height: 1.45;
+}
+
+/* ── Category & Items Grouping ───────────────────────────────── */
+.grocery-main-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.category-group-card {
+  background: #ffffff;
+  border: 1px solid var(--color-cream-border, #E2E8F0);
+  border-radius: var(--radius-lg, 14px);
+  overflow: visible;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.category-group-card.all-done {
+  border-color: #A7F3D0;
+  background: #FDFEFC;
+}
+
+.category-header {
+  padding: 1rem 1.4rem;
+  background: #F8FAFC;
+  border-bottom: 1px solid #E2E8F0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.15s ease;
+}
+
+.category-header:hover {
+  background: #F1F5F9;
+}
+
+.category-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.category-icon {
+  font-size: 1.35rem;
+}
+
+.category-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #1E293B;
+}
+
+.category-badge {
+  background: #E2E8F0;
+  color: #475569;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+.category-badge.done {
+  background: #D1FAE5;
+  color: #065F46;
+}
+
+.category-items-list {
+  padding: 0.5rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+/* ── Individual Grocery Item Row ─────────────────────────────── */
+.grocery-item-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 0.9rem;
+  border-radius: var(--radius-md, 8px);
+  border: 1px solid transparent;
+  transition: all 0.15s ease;
+  gap: 0.75rem;
+}
+
+.grocery-item-row:hover {
+  background: #F8FAFC;
+  border-color: #E2E8F0;
+}
+
+.grocery-item-row.purchased {
+  background: #F9FAFB;
+  opacity: 0.75;
+}
+
+.item-left {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  flex: 1;
+}
+
+.item-checkbox {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  accent-color: #2E7D32;
+}
+
+.item-text-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.item-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1E293B;
+}
+
+.item-name.crossed {
+  text-decoration: line-through;
+  color: #94A3B8;
+}
+
+.item-sources {
+  font-size: 0.76rem;
+  color: #64748B;
+}
+
+.item-right-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.item-quantity-pill {
+  background: #E8F5E9;
+  color: #1B5E20;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.btn-item-action {
+  background: transparent;
+  border: 1px solid #CBD5E1;
+  color: #64748B;
+  padding: 0.3rem 0.55rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.btn-item-action:hover {
+  background: #F1F5F9;
+  color: #1E293B;
+  border-color: #94A3B8;
+}
+
+.btn-item-action.delete:hover {
+  background: #FEE2E2;
+  color: #DC2626;
+  border-color: #F87171;
+}
+
+/* ── Inline Edit Mode ────────────────────────────────────────── */
+.item-edit-inline {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  width: 100%;
+  padding: 0.5rem;
+  background: #F8FAFC;
+  border-radius: 6px;
+}
+
+.edit-input-field {
+  padding: 0.35rem 0.55rem;
+  border: 1px solid #CBD5E1;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  outline: none;
+}
+
+.edit-input-field:focus {
+  border-color: #2E7D32;
+}
+
+.btn-edit-save {
+  background: #2E7D32;
+  color: #ffffff;
+  border: none;
+  padding: 0.35rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-edit-cancel {
+  background: #E2E8F0;
+  color: #475569;
+  border: none;
+  padding: 0.35rem 0.65rem;
+  border-radius: 4px;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+/* ── Shopping App Item Dropdown / Mini Launcher ──────────────── */
+.item-shop-launcher {
+  position: relative;
+  display: inline-block;
+}
+
+.btn-shop-item {
+  background: #FEF3C7;
+  color: #92400E;
+  border: 1px solid #FDE68A;
+  padding: 0.3rem 0.65rem;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  transition: all 0.15s ease;
+}
+
+.btn-shop-item:hover {
+  background: #FDE68A;
+}
+
+.shop-dropdown-menu {
+  position: absolute;
+  right: 0;
+  top: 115%;
+  z-index: 999;
+  background: #ffffff;
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+  min-width: 185px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.shop-dropdown-item {
+  padding: 0.55rem 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #1E293B;
+  text-decoration: none;
+  transition: background 0.15s ease;
+}
+
+.shop-dropdown-item:hover {
+  background: #F1F5F9;
+}
+
+/* ── Custom Item Adder Form ──────────────────────────────────── */
+.add-custom-card {
+  background: #ffffff;
+  border: 1.5px dashed #CBD5E1;
+  border-radius: var(--radius-lg, 14px);
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  transition: border-color 0.2s ease;
+}
+
+.add-custom-card:hover {
+  border-color: #2E7D32;
+}
+
+.add-custom-header {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #1E293B;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.add-custom-row {
+  display: flex;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.custom-input {
+  flex: 1;
+  min-width: 160px;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid #CBD5E1;
+  border-radius: 6px;
+  font-size: 0.88rem;
+}
+
+.custom-select {
+  padding: 0.55rem 0.75rem;
+  border: 1px solid #CBD5E1;
+  border-radius: 6px;
+  font-size: 0.88rem;
+  background-color: #F8FAFC;
+}
+
+.btn-add-custom {
+  background: #2E7D32;
+  color: #ffffff;
+  border: none;
+  padding: 0.55rem 1.1rem;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.88rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn-add-custom:hover {
+  background: #1B5E20;
+}
+
+/* ── Saved Lists Drawer / Modal / Cards ──────────────────────── */
+.saved-lists-section {
+  background: #ffffff;
+  border: 1px solid var(--color-cream-border, #E2E8F0);
+  border-radius: var(--radius-lg, 14px);
+  padding: 1.5rem 1.75rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.saved-lists-header {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1F2937;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.saved-lists-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.saved-list-card {
+  border: 1px solid #E2E8F0;
+  border-radius: var(--radius-md, 8px);
+  padding: 1rem 1.15rem;
+  background: #FAFAFA;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  transition: all 0.2s ease;
+}
+
+.saved-list-card:hover {
+  background: #ffffff;
+  border-color: #2E7D32;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.saved-list-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #1E293B;
+}
+
+.saved-list-meta {
+  font-size: 0.8rem;
+  color: #64748B;
+  display: flex;
+  justify-content: space-between;
+}
+
+.saved-list-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.btn-load-list {
+  flex: 1;
+  background: #E8F5E9;
+  color: #1B5E20;
+  border: 1px solid #C8E6C9;
+  padding: 0.45rem 0.75rem;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.btn-load-list:hover {
+  background: #C8E6C9;
+}
+
+.btn-del-list {
+  background: #FEE2E2;
+  color: #DC2626;
+  border: 1px solid #FECACA;
+  padding: 0.45rem 0.65rem;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.btn-del-list:hover {
+  background: #FCA5A5;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  .grocery-hero-card {
+    padding: 1.5rem 1.25rem;
+  }
+  .grocery-hero-text h1 {
+    font-size: 1.5rem;
+  }
+  .selector-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .btn-generate-grocery {
+    justify-content: center;
+  }
+}

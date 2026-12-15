@@ -1,0 +1,1177 @@
+/* ==============================================================
+   MealMate – Cooking Guide Stylesheet (Day 5)
+   Theme: Natural Leaf Green, Pure White, Warm Cream & Gold
+   ============================================================== */
+
+.cooking-guide-wrapper {
+  min-height: 100vh;
+  background-color: var(--color-cream-bg);
+  padding: 1.5rem 1rem 4rem;
+}
+
+.cooking-guide-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* ── Top Navigation Bar ──────────────────────────────────────── */
+.cooking-nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn-nav-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-primary);
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none;
+  background: #ffffff;
+  border: 1px solid var(--color-cream-border);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-fast);
+}
+
+.btn-nav-back:hover {
+  background: var(--color-primary-light);
+  border-color: var(--color-primary);
+  transform: translateX(-2px);
+}
+
+.cooking-mode-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: var(--color-green-100);
+  color: var(--color-green-900);
+  border: 1px solid var(--color-primary-border);
+  padding: 0.4rem 0.9rem;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.mode-pulse-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--color-primary);
+  border-radius: 50%;
+  box-shadow: 0 0 0 0 rgba(21, 128, 61, 0.7);
+  animation: modePulse 1.8s infinite;
+}
+
+@keyframes modePulse {
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(21, 128, 61, 0.7); }
+  70% { transform: scale(1); box-shadow: 0 0 0 8px rgba(21, 128, 61, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(21, 128, 61, 0); }
+}
+
+/* ── Hero Banner Card ────────────────────────────────────────── */
+.cooking-hero-card {
+  background: #ffffff;
+  border: 1px solid var(--color-cream-border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: row;
+}
+
+.cooking-hero-image-box {
+  width: 320px;
+  min-width: 280px;
+  max-height: 240px;
+  position: relative;
+  overflow: hidden;
+  background: var(--color-cream-subtle);
+}
+
+.cooking-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cooking-hero-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3.5rem;
+}
+
+.cooking-hero-content {
+  padding: 1.5rem 1.75rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.cooking-hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.cooking-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-full);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.cooking-badge.cat {
+  background: var(--color-green-100);
+  color: var(--color-green-900);
+}
+
+.cooking-badge.diet {
+  background: #EFF6FF;
+  color: #1D4ED8;
+}
+
+.cooking-hero-title {
+  font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+  font-weight: 900;
+  color: var(--color-text-title);
+  margin: 0;
+  line-height: 1.25;
+}
+
+.cooking-hero-desc {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  margin: 0;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.cooking-hero-specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  margin-top: 0.25rem;
+}
+
+.hero-spec-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.spec-caption {
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.spec-number {
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+/* ── Section Cards (General) ─────────────────────────────────── */
+.cooking-section-card {
+  background: #ffffff;
+  border: 1px solid var(--color-cream-border);
+  border-radius: var(--radius-xl);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cooking-card-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--color-text-title);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn-text-action {
+  background: none;
+  border: none;
+  color: var(--color-primary);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-fast);
+}
+
+.btn-text-action:hover:not(:disabled) {
+  background: var(--color-primary-light);
+  color: var(--color-primary-hover);
+}
+
+.btn-text-action:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* ── Main 2-Column Cooking Workspace ─────────────────────────── */
+.cooking-workspace-grid {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.cooking-workspace-left,
+.cooking-workspace-right {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* ── Ingredient Checklist Card ───────────────────────────────── */
+.checklist-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.checklist-title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.checklist-counter-badge {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+/* Serving Adjuster */
+.serving-adjuster {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--color-cream-subtle);
+  border: 1px solid var(--color-cream-border);
+  padding: 0.35rem 0.65rem;
+  border-radius: var(--radius-md);
+  flex-wrap: wrap;
+}
+
+.serving-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-text-body);
+}
+
+.serving-controls {
+  display: inline-flex;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid var(--color-cream-border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.serving-btn {
+  background: transparent;
+  border: none;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  cursor: pointer;
+  transition: background var(--transition-fast);
+}
+
+.serving-btn:hover:not(:disabled) {
+  background: var(--color-primary-light);
+}
+
+.serving-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.serving-number {
+  min-width: 28px;
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--color-text-title);
+}
+
+.serving-scale-hint {
+  font-size: 0.72rem;
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+/* Checklist Status Bar */
+.checklist-actions-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--color-cream-border);
+}
+
+.checklist-counts {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.count-tag {
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-full);
+}
+
+.count-tag.collected {
+  background: var(--color-green-100);
+  color: var(--color-green-900);
+}
+
+.count-tag.remaining {
+  background: #FEF3C7;
+  color: #92400E;
+}
+
+.checklist-buttons {
+  display: flex;
+  gap: 0.35rem;
+}
+
+/* Checklist All Done Banner */
+.checklist-all-done-banner {
+  background: linear-gradient(135deg, #F0FDF4, #DCFCE7);
+  border: 1px solid var(--color-primary-border);
+  border-radius: var(--radius-md);
+  padding: 0.85rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  animation: fadeIn 0.3s ease;
+}
+
+.checklist-all-done-banner .banner-icon {
+  font-size: 1.5rem;
+}
+
+.checklist-all-done-banner .banner-text strong {
+  display: block;
+  color: var(--color-green-900);
+  font-size: 0.88rem;
+}
+
+.checklist-all-done-banner .banner-text p {
+  margin: 0.15rem 0 0;
+  font-size: 0.78rem;
+  color: var(--color-green-800);
+}
+
+/* Ingredient Rows */
+.cooking-ingredients-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  max-height: 480px;
+  overflow-y: auto;
+  padding-right: 0.25rem;
+}
+
+.cooking-ingredient-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--color-cream-border);
+  border-radius: var(--radius-md);
+  background: #ffffff;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.cooking-ingredient-row:hover {
+  background: var(--color-cream-subtle);
+  border-color: var(--color-primary-border);
+}
+
+.cooking-ingredient-row.collected {
+  background: var(--color-green-50);
+  border-color: var(--color-primary-border);
+}
+
+/* Custom Checkbox */
+.checkbox-container {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.checkbox-container input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--color-primary);
+  cursor: pointer;
+}
+
+.ingredient-row-content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.ingredient-row-name {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-text-title);
+  line-height: 1.3;
+}
+
+.ingredient-row-name.strikethrough {
+  text-decoration: line-through;
+  color: var(--color-text-muted);
+}
+
+.ingredient-row-qty {
+  display: flex;
+  align-items: baseline;
+  gap: 0.25rem;
+  background: var(--color-cream-subtle);
+  border-radius: var(--radius-sm);
+  padding: 0.25rem 0.55rem;
+  font-weight: 700;
+}
+
+.qty-val {
+  font-size: 0.88rem;
+  color: var(--color-primary);
+  font-weight: 800;
+}
+
+.qty-unit {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+/* ── Cooking Timer Card ──────────────────────────────────────── */
+.cooking-timer-card {
+  background: #ffffff;
+}
+
+.timer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.timer-status-badge {
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-full);
+  background: var(--color-cream-subtle);
+  color: var(--color-text-body);
+}
+
+.timer-alert-box {
+  background: #FEF2F2;
+  border: 1px solid #FECACA;
+  border-radius: var(--radius-md);
+  padding: 0.85rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  animation: shake 0.5s ease;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  75% { transform: translateX(4px); }
+}
+
+.alert-bell-anim {
+  font-size: 1.6rem;
+  animation: ring 1s infinite;
+}
+
+@keyframes ring {
+  0%, 100% { transform: rotate(0); }
+  20%, 60% { transform: rotate(15deg); }
+  40%, 80% { transform: rotate(-15deg); }
+}
+
+.alert-text {
+  flex: 1;
+}
+
+.alert-text strong {
+  color: #991B1B;
+  font-size: 0.9rem;
+}
+
+.alert-text p {
+  margin: 0.15rem 0 0;
+  font-size: 0.78rem;
+  color: #B91C1C;
+}
+
+.btn-dismiss-alert {
+  background: #DC2626;
+  color: #ffffff;
+  border: none;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Clock Display */
+.timer-clock-display {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  background: var(--color-green-900);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1rem;
+  color: #ffffff;
+  font-family: 'Courier New', Courier, monospace;
+  box-shadow: inset 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.timer-clock-display.clock-running {
+  background: #14532D;
+  box-shadow: inset 0 2px 6px rgba(0,0,0,0.3), 0 0 12px rgba(22, 163, 74, 0.4);
+}
+
+.timer-clock-display.clock-finished {
+  background: #991B1B;
+}
+
+.clock-digits {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  line-height: 1;
+}
+
+.clock-separator {
+  font-size: 2.5rem;
+  font-weight: 900;
+  opacity: 0.8;
+  margin-bottom: 0.2rem;
+}
+
+.timer-mini-progress {
+  width: 100%;
+  height: 6px;
+  background: var(--color-cream-subtle);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.timer-mini-fill {
+  height: 100%;
+  background: var(--color-primary);
+  transition: width 1s linear;
+}
+
+/* Timer Controls */
+.timer-controls-row {
+  display: flex;
+  gap: 0.65rem;
+}
+
+.timer-btn {
+  flex: 1;
+  padding: 0.65rem 1rem;
+  border-radius: var(--radius-md);
+  font-size: 0.9rem;
+  font-weight: 800;
+  cursor: pointer;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  transition: all var(--transition-fast);
+}
+
+.timer-btn-start {
+  background: var(--color-primary);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(21, 128, 61, 0.3);
+}
+
+.timer-btn-start:hover {
+  background: var(--color-primary-hover);
+  transform: translateY(-1px);
+}
+
+.timer-btn-pause {
+  background: #D97706;
+  color: #ffffff;
+}
+
+.timer-btn-pause:hover {
+  background: #B45309;
+}
+
+.timer-btn-resume {
+  background: var(--color-primary);
+  color: #ffffff;
+}
+
+.timer-btn-reset {
+  background: var(--color-cream-subtle);
+  color: var(--color-text-body);
+  border: 1px solid var(--color-cream-border);
+}
+
+.timer-btn-reset:hover {
+  background: #E5E7EB;
+}
+
+/* Manual inputs */
+.timer-manual-inputs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: var(--color-cream-subtle);
+  border-radius: var(--radius-md);
+  padding: 0.5rem 0.75rem;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.input-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.timer-number-input {
+  width: 52px;
+  padding: 0.3rem 0.4rem;
+  border: 1px solid var(--color-cream-border);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-align: center;
+  background: #ffffff;
+}
+
+.input-unit-sep {
+  font-weight: 900;
+  color: var(--color-text-muted);
+}
+
+/* Quick presets */
+.timer-presets-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.presets-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.presets-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.preset-chip {
+  background: #ffffff;
+  border: 1px solid var(--color-cream-border);
+  padding: 0.25rem 0.55rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--color-text-body);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.preset-chip:hover:not(:disabled) {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  background: var(--color-primary-light);
+}
+
+.preset-chip.active {
+  background: var(--color-primary);
+  color: #ffffff;
+  border-color: var(--color-primary);
+}
+
+/* ── Cooking Progress Card ───────────────────────────────────── */
+.cooking-progress-card {
+  background: linear-gradient(135deg, #ffffff, #F0FDF4);
+  border: 1.5px solid var(--color-primary-border);
+}
+
+.progress-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.progress-title-group {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.progress-card-icon {
+  font-size: 1.5rem;
+}
+
+.progress-card-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--color-text-title);
+  margin: 0;
+}
+
+.progress-card-sub {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  margin: 0.15rem 0 0;
+}
+
+.progress-percentage-pill {
+  background: var(--color-primary);
+  color: #ffffff;
+  padding: 0.3rem 0.85rem;
+  border-radius: var(--radius-full);
+  font-size: 1.1rem;
+  font-weight: 900;
+  box-shadow: 0 2px 8px rgba(21, 128, 61, 0.3);
+}
+
+.progress-track {
+  width: 100%;
+  height: 12px;
+  background: #E5E7EB;
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #22C55E, #15803D);
+  border-radius: var(--radius-full);
+  transition: width 0.4s ease;
+}
+
+.progress-fill.complete {
+  background: linear-gradient(90deg, #16A34A, #15803D);
+}
+
+.progress-status-footer {
+  font-size: 0.82rem;
+  color: var(--color-green-900);
+  font-weight: 600;
+  text-align: left;
+}
+
+/* ── Step-by-Step Instructions Card ──────────────────────────── */
+.steps-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.steps-title-group {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.steps-counter-badge {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-full);
+  background: var(--color-green-100);
+  color: var(--color-green-900);
+}
+
+/* Current focus pill */
+.current-step-indicator-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  padding: 0.6rem 0.9rem;
+  border-radius: var(--radius-md);
+  font-size: 0.84rem;
+  color: #1E40AF;
+}
+
+.remaining-count-chip {
+  font-size: 0.78rem;
+  opacity: 0.8;
+}
+
+/* Steps Completion Banner */
+.steps-completion-banner {
+  background: linear-gradient(135deg, #15803D, #166534);
+  color: #ffffff;
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: var(--shadow-md);
+  animation: popIn 0.35s ease;
+}
+
+@keyframes popIn {
+  from { transform: scale(0.96); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.banner-celebrate-icon {
+  font-size: 2.2rem;
+}
+
+.steps-completion-banner h4 {
+  font-size: 1.15rem;
+  font-weight: 900;
+  margin: 0;
+}
+
+.steps-completion-banner p {
+  margin: 0.2rem 0 0;
+  font-size: 0.86rem;
+  opacity: 0.9;
+}
+
+/* Step Items */
+.cooking-steps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cooking-step-item {
+  display: flex;
+  gap: 1rem;
+  padding: 1.25rem;
+  border: 1.5px solid var(--color-cream-border);
+  border-radius: var(--radius-lg);
+  background: #ffffff;
+  transition: all var(--transition-normal);
+}
+
+.cooking-step-item:hover {
+  border-color: var(--color-primary-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.cooking-step-item.step-active {
+  border-color: var(--color-primary);
+  background: #F0FDF4;
+  box-shadow: 0 4px 14px rgba(21, 128, 61, 0.12);
+}
+
+.cooking-step-item.step-completed {
+  border-color: #E5E7EB;
+  background: #FAFAFA;
+  opacity: 0.85;
+}
+
+/* Step Left Gutter */
+.step-left-gutter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.step-checkbox-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid var(--color-cream-border);
+  background: #ffffff;
+  color: var(--color-text-muted);
+  font-weight: 800;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.cooking-step-item.step-active .step-checkbox-btn {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  background: var(--color-green-100);
+}
+
+.step-checkbox-btn.checked {
+  background: var(--color-primary);
+  color: #ffffff;
+  border-color: var(--color-primary);
+}
+
+/* Step Body */
+.step-body-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.step-top-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.step-tag {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.step-active-pulse {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  background: var(--color-green-100);
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-full);
+}
+
+.step-done-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #15803D;
+  background: #DCFCE7;
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-full);
+}
+
+.step-instruction-text {
+  font-size: 0.95rem;
+  color: var(--color-text-title);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.step-instruction-text.strikethrough-subtle {
+  color: var(--color-text-muted);
+}
+
+.step-footer-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+  margin-top: 0.25rem;
+}
+
+.btn-step-toggle {
+  padding: 0.4rem 0.85rem;
+  border-radius: var(--radius-md);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all var(--transition-fast);
+}
+
+.btn-step-done {
+  background: var(--color-primary);
+  color: #ffffff;
+}
+
+.btn-step-done:hover {
+  background: var(--color-primary-hover);
+}
+
+.btn-step-undo {
+  background: var(--color-cream-subtle);
+  color: var(--color-text-muted);
+  border-color: var(--color-cream-border);
+}
+
+.btn-step-undo:hover {
+  background: #E5E7EB;
+  color: var(--color-text-body);
+}
+
+.btn-quick-timer {
+  background: #EFF6FF;
+  color: #1D4ED8;
+  border: 1px solid #BFDBFE;
+  padding: 0.4rem 0.75rem;
+  border-radius: var(--radius-md);
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  transition: all var(--transition-fast);
+}
+
+.btn-quick-timer:hover {
+  background: #DBEAFE;
+}
+
+/* ── Cooking Tips Card ───────────────────────────────────────── */
+.cooking-tips-card {
+  background: #FFFBEB;
+  border: 1px solid #FDE68A;
+}
+
+.tips-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.tips-badge {
+  background: #FEF3C7;
+  color: #92400E;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-full);
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.cooking-tips-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.cooking-tip-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+
+.tip-bullet {
+  font-size: 0.9rem;
+  color: #D97706;
+  margin-top: 0.15rem;
+}
+
+.tip-text {
+  font-size: 0.88rem;
+  color: #78350F;
+  line-height: 1.5;
+}
+
+.cooking-tips-empty {
+  font-size: 0.85rem;
+  color: #92400E;
+  margin: 0;
+}
+
+/* ── Responsive Adjustments ──────────────────────────────────── */
+@media (max-width: 992px) {
+  .cooking-workspace-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cooking-hero-card {
+    flex-direction: column;
+  }
+
+  .cooking-hero-image-box {
+    width: 100%;
+    max-height: 220px;
+  }
+}
+
+@media (max-width: 600px) {
+  .cooking-hero-content {
+    padding: 1.25rem;
+  }
+
+  .clock-digits {
+    font-size: 2.2rem;
+  }
+
+  .clock-separator {
+    font-size: 1.8rem;
+  }
+
+  .timer-controls-row {
+    flex-direction: column;
+  }
+
+  .cooking-step-item {
+    padding: 1rem;
+    gap: 0.75rem;
+  }
+}
+

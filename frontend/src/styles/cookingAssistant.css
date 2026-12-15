@@ -1,0 +1,1143 @@
+/* ==============================================================
+   MealMate – Cooking Assistant Stylesheet (Day 5)
+   Theme: Natural Leaf Green, White, Cream & Gold Palette
+   ============================================================== */
+
+.cooking-assistant-wrapper {
+  min-height: 100vh;
+  background-color: var(--color-cream-bg);
+  padding: 1.5rem 1rem 4rem;
+}
+
+.cooking-assistant-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* ── Top Navigation Bar ──────────────────────────────────────── */
+.assistant-nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.assistant-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-primary);
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none;
+  background: #ffffff;
+  border: 1px solid var(--color-cream-border);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-fast);
+}
+
+.assistant-back-link:hover {
+  background: var(--color-primary-light);
+  border-color: var(--color-primary);
+  transform: translateX(-2px);
+}
+
+.assistant-mode-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: linear-gradient(135deg, var(--color-green-100), #FEF3C7);
+  border: 1px solid var(--color-primary-border);
+  padding: 0.4rem 0.95rem;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--color-green-900);
+}
+
+/* ── Hero Banner Card ────────────────────────────────────────── */
+.assistant-hero-card {
+  background: #ffffff;
+  border: 1px solid var(--color-cream-border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: row;
+}
+
+.assistant-hero-img-box {
+  width: 320px;
+  min-width: 280px;
+  max-height: 240px;
+  position: relative;
+  overflow: hidden;
+  background: var(--color-cream-subtle);
+}
+
+.assistant-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.assistant-hero-content {
+  padding: 1.5rem 1.75rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.65rem;
+}
+
+.assistant-hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.assistant-chip {
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-full);
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.assistant-chip.cat {
+  background: var(--color-green-100);
+  color: var(--color-green-900);
+}
+
+.assistant-chip.diet {
+  background: #EFF6FF;
+  color: #1D4ED8;
+}
+
+.assistant-hero-title {
+  font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+  font-weight: 900;
+  color: var(--color-text-title);
+  margin: 0;
+  line-height: 1.25;
+}
+
+.assistant-hero-desc {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  margin: 0;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.assistant-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 0.35rem;
+}
+
+.btn-launch-guide {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--color-primary);
+  color: #ffffff;
+  padding: 0.5rem 1.1rem;
+  border-radius: var(--radius-md);
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(21, 128, 61, 0.3);
+  transition: all var(--transition-fast);
+}
+
+.btn-launch-guide:hover {
+  background: var(--color-primary-hover);
+  transform: translateY(-1px);
+}
+
+/* Recipe Switcher in Hero */
+.recipe-switcher-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--color-cream-subtle);
+  border: 1px solid var(--color-cream-border);
+  padding: 0.35rem 0.65rem;
+  border-radius: var(--radius-md);
+}
+
+.recipe-switcher-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.recipe-switcher-select {
+  border: 1px solid var(--color-cream-border);
+  border-radius: var(--radius-sm);
+  padding: 0.25rem 0.5rem;
+  font-size: 0.84rem;
+  font-weight: 700;
+  background: #ffffff;
+  color: var(--color-text-title);
+  cursor: pointer;
+}
+
+/* ── Main Tab Navigation Bar ─────────────────────────────────── */
+.assistant-tabs-bar {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.35rem;
+  scrollbar-width: thin;
+}
+
+.assistant-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.7rem 1.25rem;
+  border-radius: var(--radius-md);
+  font-weight: 700;
+  font-size: 0.88rem;
+  cursor: pointer;
+  border: 1.5px solid var(--color-cream-border);
+  background: #ffffff;
+  color: var(--color-text-body);
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.assistant-tab-btn:hover {
+  border-color: var(--color-primary-border);
+  color: var(--color-primary);
+  background: var(--color-cream-subtle);
+}
+
+.assistant-tab-btn.active {
+  background: var(--color-primary);
+  color: #ffffff;
+  border-color: var(--color-primary);
+  box-shadow: 0 4px 12px rgba(21, 128, 61, 0.25);
+}
+
+/* ── Section Cards (General) ─────────────────────────────────── */
+.assistant-section-card {
+  background: #ffffff;
+  border: 1px solid var(--color-cream-border);
+  border-radius: var(--radius-xl);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.assistant-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.card-title-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.card-icon {
+  font-size: 1.75rem;
+  line-height: 1;
+}
+
+.assistant-card-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--color-text-title);
+  margin: 0;
+}
+
+.assistant-card-sub {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin: 0.2rem 0 0;
+}
+
+/* ── Module A: Recipe Preparation ────────────────────────────── */
+.prep-time-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+  background: var(--color-cream-subtle);
+  border: 1px solid var(--color-cream-border);
+  border-radius: var(--radius-md);
+  padding: 0.85rem 1rem;
+}
+
+.time-strip-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.strip-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+}
+
+.strip-val {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.sub-box-title {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--color-text-title);
+  margin: 0 0 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.methods-chips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0.85rem;
+}
+
+.method-pill-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  background: #F0FDF4;
+  border: 1px solid var(--color-primary-border);
+  border-radius: var(--radius-md);
+  padding: 0.85rem 1rem;
+}
+
+.method-pill-icon {
+  font-size: 1.6rem;
+}
+
+.method-pill-info strong {
+  display: block;
+  font-size: 0.95rem;
+  color: var(--color-green-900);
+}
+
+.method-pill-info p {
+  margin: 0.2rem 0 0;
+  font-size: 0.8rem;
+  color: var(--color-green-800);
+  line-height: 1.4;
+}
+
+.prep-tips-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.prep-tip-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  background: var(--color-cream-subtle);
+  border-radius: var(--radius-sm);
+  padding: 0.6rem 0.85rem;
+}
+
+.prep-tip-bullet {
+  color: var(--color-primary);
+  font-weight: 900;
+  font-size: 0.9rem;
+}
+
+.prep-tip-text {
+  font-size: 0.88rem;
+  color: var(--color-text-body);
+  line-height: 1.45;
+}
+
+.instructions-numbered-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.instruction-step-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--color-cream-border);
+  border-radius: var(--radius-md);
+  background: #ffffff;
+}
+
+.step-badge {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.step-text {
+  font-size: 0.9rem;
+  color: var(--color-text-title);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* ── Module B: Ingredient Substitutions ───────────────────────── */
+.sub-selector-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.sub-selector-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--color-text-body);
+}
+
+.sub-pills-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.sub-pill-btn {
+  background: #ffffff;
+  border: 1.5px solid var(--color-cream-border);
+  border-radius: var(--radius-full);
+  padding: 0.35rem 0.85rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--color-text-body);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.sub-pill-btn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.sub-pill-btn.active {
+  background: var(--color-primary);
+  color: #ffffff;
+  border-color: var(--color-primary);
+  box-shadow: 0 2px 8px rgba(21, 128, 61, 0.3);
+}
+
+.sub-loading-box,
+.sub-error-box {
+  padding: 1.5rem;
+  text-align: center;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  font-size: 0.9rem;
+}
+
+.sub-loading-box {
+  background: var(--color-cream-subtle);
+  color: var(--color-text-muted);
+}
+
+.sub-error-box {
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+  border: 1px solid var(--color-danger-border);
+}
+
+.sub-results-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.sub-entry-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.sub-entry-title {
+  font-size: 1.05rem;
+  color: var(--color-text-title);
+}
+
+.sub-entry-badge {
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-full);
+  background: var(--color-green-100);
+  color: var(--color-green-900);
+}
+
+.sub-warning-alert {
+  background: #FEF2F2;
+  border: 1px solid #FECACA;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-md);
+  color: #991B1B;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.alternatives-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.alt-card {
+  border-radius: var(--radius-lg);
+  padding: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  border: 1.5px solid var(--color-cream-border);
+  transition: all var(--transition-fast);
+}
+
+.alt-card-safe {
+  background: #ffffff;
+  border-color: var(--color-primary-border);
+}
+
+.alt-card-safe:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.alt-card-conflict {
+  background: #FFF7ED;
+  border-color: #FDBA74;
+  opacity: 0.9;
+}
+
+.alt-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.alt-name {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--color-text-title);
+  margin: 0;
+}
+
+.alt-status-chip {
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-full);
+  display: inline-block;
+  margin-top: 0.2rem;
+}
+
+.alt-status-chip.safe {
+  background: var(--color-green-100);
+  color: var(--color-green-900);
+}
+
+.alt-status-chip.conflict {
+  background: #FEE2E2;
+  color: #991B1B;
+}
+
+.alt-ratio-box {
+  background: var(--color-cream-subtle);
+  border: 1px solid var(--color-cream-border);
+  padding: 0.3rem 0.55rem;
+  border-radius: var(--radius-sm);
+  text-align: right;
+}
+
+.ratio-label {
+  display: block;
+  font-size: 0.68rem;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+}
+
+.ratio-text {
+  font-size: 0.78rem;
+  color: var(--color-primary);
+}
+
+.alt-benefit-text {
+  font-size: 0.85rem;
+  color: var(--color-text-body);
+  line-height: 1.45;
+  margin: 0;
+}
+
+.alt-meta-strip {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-top: auto;
+  padding-top: 0.5rem;
+  border-top: 1px dashed var(--color-cream-border);
+}
+
+.alt-best-for {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+}
+
+.alt-tags-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.alt-diet-tag {
+  background: var(--color-green-50);
+  color: var(--color-green-800);
+  border: 1px solid var(--color-primary-border);
+  border-radius: var(--radius-full);
+  padding: 0.15rem 0.45rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.alt-conflict-footer {
+  background: #FEE2E2;
+  color: #991B1B;
+  padding: 0.45rem 0.65rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+/* ── Module C: Healthy Cooking Tips ──────────────────────────── */
+.healthy-tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.healthy-tip-card {
+  background: #ffffff;
+  border: 1px solid var(--color-cream-border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.healthy-tip-top {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.healthy-tip-icon {
+  font-size: 1.5rem;
+}
+
+.healthy-tip-title {
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: var(--color-text-title);
+  margin: 0;
+}
+
+.healthy-tip-desc {
+  font-size: 0.86rem;
+  color: var(--color-text-body);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.healthy-tip-benefit {
+  background: var(--color-green-50);
+  border: 1px solid var(--color-primary-border);
+  border-radius: var(--radius-sm);
+  padding: 0.45rem 0.65rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  margin-top: auto;
+}
+
+.benefit-badge {
+  font-size: 0.68rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  text-transform: uppercase;
+}
+
+.benefit-text {
+  font-size: 0.78rem;
+  color: var(--color-green-900);
+  font-weight: 600;
+}
+
+.healthy-tips-disclaimer {
+  background: #FFFBEB;
+  border: 1px solid #FDE68A;
+  border-radius: var(--radius-md);
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  font-size: 0.8rem;
+  color: #92400E;
+}
+
+.healthy-tips-disclaimer p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* ── Module D: Cooking Methods Guide ─────────────────────────── */
+.methods-tabs-bar {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.4rem;
+  scrollbar-width: thin;
+}
+
+.method-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.55rem 0.95rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-cream-border);
+  background: #ffffff;
+  color: var(--color-text-body);
+  font-weight: 700;
+  font-size: 0.84rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--transition-fast);
+}
+
+.method-tab-btn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.method-tab-btn.active {
+  background: var(--color-primary);
+  color: #ffffff;
+  border-color: var(--color-primary);
+}
+
+.method-detail-panel {
+  background: var(--color-cream-subtle);
+  border: 1px solid var(--color-cream-border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.method-detail-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.method-detail-icon {
+  font-size: 2.4rem;
+  background: #ffffff;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-cream-border);
+  flex-shrink: 0;
+}
+
+.method-detail-title {
+  font-size: 1.2rem;
+  font-weight: 900;
+  color: var(--color-text-title);
+  margin: 0;
+}
+
+.method-meaning-text {
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+  margin: 0.2rem 0 0;
+  line-height: 1.45;
+}
+
+.method-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.method-info-card {
+  background: #ffffff;
+  border: 1px solid var(--color-cream-border);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.method-info-card.highlight-health {
+  background: #F0FDF4;
+  border-color: var(--color-primary-border);
+}
+
+.method-info-title {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--color-text-title);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.method-info-text {
+  font-size: 0.82rem;
+  color: var(--color-text-body);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* ── Module E: AI Cooking Chat Assistant ─────────────────────── */
+.chat-suggestions-strip {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.suggestions-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.suggestions-chips-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.suggestion-chip-btn {
+  background: var(--color-cream-subtle);
+  border: 1px solid var(--color-cream-border);
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius-full);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-text-body);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.suggestion-chip-btn:hover:not(:disabled) {
+  background: var(--color-primary-light);
+  border-color: var(--color-primary-border);
+  color: var(--color-primary);
+}
+
+.chat-messages-window {
+  background: var(--color-cream-bg);
+  border: 1px solid var(--color-cream-border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  height: 380px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.chat-bubble-row {
+  display: flex;
+  width: 100%;
+}
+
+.chat-bubble-row.user-row {
+  justify-content: flex-end;
+}
+
+.chat-bubble-row.assistant-row {
+  justify-content: flex-start;
+}
+
+.chat-bubble {
+  max-width: 80%;
+  padding: 1rem 1.15rem;
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  box-shadow: var(--shadow-sm);
+  animation: fadeIn 0.25s ease;
+}
+
+.user-bubble {
+  background: var(--color-primary);
+  color: #ffffff;
+  border-bottom-right-radius: 4px;
+}
+
+.user-bubble .bubble-author {
+  color: #DCFCE7;
+}
+
+.assistant-bubble {
+  background: #ffffff;
+  color: var(--color-text-title);
+  border: 1px solid var(--color-cream-border);
+  border-bottom-left-radius: 4px;
+}
+
+.bubble-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.bubble-source-tag {
+  background: var(--color-green-50);
+  color: var(--color-green-800);
+  border: 1px solid var(--color-primary-border);
+  padding: 0.1rem 0.45rem;
+  border-radius: var(--radius-full);
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.bubble-text {
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.bubble-safety-alert {
+  background: #FEF2F2;
+  border: 1px solid #FECACA;
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 0.75rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.45rem;
+  margin-top: 0.4rem;
+}
+
+.safety-alert-icon {
+  font-size: 1rem;
+}
+
+.safety-warning-text {
+  font-size: 0.78rem;
+  color: #991B1B;
+  font-weight: 700;
+  margin: 0;
+}
+
+.loading-bubble {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.85rem 1.1rem;
+}
+
+.assistant-typing-dots {
+  display: inline-flex;
+  gap: 0.25rem;
+}
+
+.assistant-typing-dots span {
+  width: 7px;
+  height: 7px;
+  background: var(--color-primary);
+  border-radius: 50%;
+  animation: typingBounce 1.2s infinite ease-in-out;
+}
+
+.assistant-typing-dots span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.assistant-typing-dots span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes typingBounce {
+  0%, 80%, 100% { transform: scale(0); }
+  40% { transform: scale(1); }
+}
+
+.typing-text {
+  font-size: 0.84rem;
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
+.chat-error-bar {
+  background: #FEE2E2;
+  color: #991B1B;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius-md);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.chat-input-form {
+  display: flex;
+  gap: 0.65rem;
+}
+
+.chat-text-input {
+  flex: 1;
+  padding: 0.75rem 1.15rem;
+  border: 1.5px solid var(--color-cream-border);
+  border-radius: var(--radius-md);
+  font-size: 0.92rem;
+  background: #ffffff;
+  color: var(--color-text-title);
+  transition: all var(--transition-fast);
+}
+
+.chat-text-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.15);
+}
+
+.btn-chat-send {
+  background: var(--color-primary);
+  color: #ffffff;
+  border: none;
+  padding: 0.75rem 1.4rem;
+  border-radius: var(--radius-md);
+  font-weight: 800;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.btn-chat-send:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+  transform: translateY(-1px);
+}
+
+.btn-chat-send:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.chat-security-footnote {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
+}
+
+.assistant-spinner {
+  width: 28px;
+  height: 28px;
+  border: 3px solid var(--color-primary-border);
+  border-top-color: var(--color-primary);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ── Responsive Media Queries ────────────────────────────────── */
+@media (max-width: 992px) {
+  .assistant-hero-card {
+    flex-direction: column;
+  }
+
+  .assistant-hero-img-box {
+    width: 100%;
+    max-height: 200px;
+  }
+
+  .method-detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .prep-time-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .chat-bubble {
+    max-width: 92%;
+  }
+
+  .chat-input-form {
+    flex-direction: column;
+  }
+
+  .btn-chat-send {
+    width: 100%;
+  }
+
+  .prep-time-strip {
+    grid-template-columns: 1fr;
+  }
+}

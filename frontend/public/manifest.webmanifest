@@ -1,0 +1,19 @@
+{
+  "name": "MealMate - Smart Meal Planner & Health Management",
+  "short_name": "MealMate",
+  "description": "Personalized meal planning, healthy recipe discovery, grocery tracking, and budget management.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F9FBF7",
+  "theme_color": "#2E7D32",
+  "orientation": "portrait-primary",
+  "categories": ["food", "health", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512 any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

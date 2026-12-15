@@ -1,0 +1,730 @@
+/* ==============================================================
+   MealMate – Global Master Responsive Design System
+   
+   Breakpoints:
+   - Small Mobile: 320px – 375px
+   - Standard Mobile: 376px – 767px
+   - Mobile Global: <= 767px
+   - Tablet: 768px – 1023px
+   - Laptop: 1024px – 1439px
+   - Large Desktop: 1440px and above
+   ============================================================== */
+
+/* ── 1. Global Viewport & Overflow Guards ───────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
+  touch-action: manipulation;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+img, svg, video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Ensure accessible minimum touch target (44px) for interactive elements on touch screens */
+@media (pointer: coarse) {
+  button, 
+  .btn,
+  .nav-link-login,
+  .pagination-btn,
+  .drawer-nav-link,
+  .planner-btn,
+  .category-tab-btn {
+    min-height: 44px;
+  }
+}
+
+/* ── 2. Fluid Typography System ──────────────────────────────── */
+.recipes-title,
+.welcome-title,
+.recipe-details-title {
+  font-size: clamp(1.5rem, 4vw + 0.5rem, 2.35rem) !important;
+}
+
+.auth-title,
+.form-title {
+  font-size: clamp(1.4rem, 3.5vw + 0.4rem, 1.95rem) !important;
+}
+
+.section-title {
+  font-size: clamp(1.2rem, 2.5vw + 0.4rem, 1.6rem) !important;
+}
+
+/* ── 3. Responsive Navigation Bar ────────────────────────────── */
+@media (max-width: 1120px) {
+  .navbar-content {
+    padding: 0.75rem 1.25rem !important;
+  }
+
+  .desktop-nav {
+    display: none !important;
+  }
+
+  .navbar-hamburger-btn {
+    display: flex !important;
+  }
+}
+
+/* ── 4. Responsive Authentication Pages (Login & Register) ───── */
+@media (max-width: 960px) {
+  .auth-page-wrapper {
+    padding: 2rem 1rem !important;
+  }
+
+  .auth-container {
+    grid-template-columns: 1fr !important;
+    max-width: 520px !important;
+    margin: 0 auto;
+  }
+
+  .auth-visual-panel {
+    border-right: none !important;
+    border-bottom: 1px solid var(--color-cream-border) !important;
+    padding: 2rem 1.75rem !important;
+  }
+
+  .visual-illustration-wrap {
+    display: none !important;
+  }
+
+  .auth-form-panel {
+    padding: 2.25rem 1.75rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-page-wrapper {
+    padding: 1rem 0.65rem !important;
+  }
+
+  .auth-form-panel {
+    padding: 1.75rem 1.15rem !important;
+  }
+
+  .auth-container {
+    border-radius: var(--radius-lg, 14px) !important;
+  }
+
+  .form-brand-badge {
+    margin-bottom: 0.5rem !important;
+  }
+}
+
+/* Small mobile 320px–375px adjustments */
+@media (max-width: 375px) {
+  .auth-form-panel {
+    padding: 1.5rem 0.85rem !important;
+  }
+
+  .btn-google-branded {
+    font-size: 0.85rem !important;
+    padding: 0.65rem 0.5rem !important;
+  }
+}
+
+/* ── 5. Responsive Dashboard Module ─────────────────────────── */
+@media (max-width: 1024px) {
+  .dashboard-wrapper {
+    padding: 1.75rem 1rem !important;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 1.25rem !important;
+  }
+
+  .welcome-banner-card {
+    padding: 2rem !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .dashboard-wrapper {
+    padding: 1.25rem 0.75rem !important;
+  }
+
+  .welcome-banner-card {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    padding: 1.5rem 1.25rem !important;
+    gap: 1.25rem !important;
+  }
+
+  .welcome-banner-actions {
+    flex-direction: column !important;
+    width: 100%;
+  }
+
+  .welcome-banner-actions .btn {
+    width: 100% !important;
+    justify-content: center;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+
+  .feature-card {
+    padding: 1.35rem 1.25rem !important;
+  }
+
+  .user-profile-meta-strip {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 0.65rem !important;
+    width: 100% !important;
+  }
+
+  .meta-divider {
+    display: none !important;
+  }
+}
+
+/* ── 6. Responsive Recipe Discovery & Details ───────────────── */
+@media (min-width: 1440px) {
+  .recipes-container {
+    max-width: 1400px !important;
+  }
+
+  .recipes-grid {
+    grid-template-columns: repeat(4, 1fr) !important;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+  .recipes-grid {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)) !important;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .recipes-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 1.25rem !important;
+  }
+
+  .recipes-page-wrapper {
+    padding: 1.5rem 1rem 3rem !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .recipes-page-wrapper {
+    padding: 1rem 0.75rem 2.5rem !important;
+  }
+
+  .recipes-header-top {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+
+  .header-action-links {
+    width: 100%;
+  }
+
+  .btn-favorites-link {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .recipes-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1.25rem !important;
+  }
+
+  .recipe-card-image-wrap {
+    height: 190px !important;
+  }
+
+  /* Filters panel adaptation */
+  .recipe-filters-panel {
+    padding: 1rem !important;
+    margin-bottom: 1.25rem !important;
+  }
+
+  .filter-controls-row {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0.75rem !important;
+  }
+
+  .filter-groups-left {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0.75rem !important;
+  }
+
+  .filter-select-group {
+    justify-content: space-between !important;
+    width: 100%;
+  }
+
+  .filter-select {
+    flex: 1;
+    max-width: 65%;
+  }
+
+  .filter-actions-right {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .btn-clear-filters {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Recipe Details Page Responsive */
+  .recipe-details-container {
+    padding: 0 !important;
+  }
+
+  .hero-image-container {
+    height: 230px !important;
+  }
+
+  .hero-content {
+    padding: 1.25rem 1rem !important;
+  }
+
+  .hero-quick-specs {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 0.75rem !important;
+    padding: 1rem !important;
+  }
+
+  .recipe-section-card {
+    padding: 1.25rem 1rem !important;
+    margin-bottom: 1.25rem !important;
+  }
+
+  .recipe-action-bar {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .recipe-action-bar .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Small mobile (320px–375px) */
+@media (max-width: 375px) {
+  .hero-quick-specs {
+    grid-template-columns: 1fr !important;
+  }
+
+  .recipe-card-metrics {
+    font-size: 0.76rem !important;
+  }
+
+  .category-tab-btn {
+    padding: 0.45rem 0.85rem !important;
+    font-size: 0.8rem !important;
+  }
+}
+
+/* ── 7. Responsive Meal Planner ─────────────────────────────── */
+@media (max-width: 1024px) {
+  .meal-planner-container {
+    padding: 0 0.75rem !important;
+  }
+
+  .planner-hero {
+    padding: 1.75rem 1.25rem !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .meal-planner-page {
+    padding: 1rem 0.5rem 3rem !important;
+  }
+
+  .planner-hero-content {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 1rem !important;
+  }
+
+  .planner-actions {
+    flex-direction: column !important;
+    width: 100%;
+    gap: 0.65rem !important;
+  }
+
+  .planner-actions .planner-btn {
+    width: 100% !important;
+    justify-content: center;
+  }
+
+  .day-plan-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+
+  .weekly-tabs {
+    gap: 0.4rem !important;
+    padding-bottom: 0.5rem !important;
+  }
+
+  .weekly-tab-btn {
+    min-width: 70px !important;
+    padding: 0.5rem 0.6rem !important;
+  }
+
+  .nutrition-grid,
+  .meal-card-nutrition {
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 0.4rem !important;
+  }
+
+  .meal-card-actions {
+    flex-direction: column !important;
+  }
+
+  .meal-card-actions .planner-btn {
+    width: 100%;
+  }
+
+  .date-nav-strip {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 0.5rem !important;
+  }
+}
+
+@media (max-width: 375px) {
+  .nutrition-grid,
+  .meal-card-nutrition {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .weekly-tab-btn {
+    min-width: 60px !important;
+  }
+}
+
+/* ── 8. Responsive Grocery List ──────────────────────────────── */
+@media (max-width: 767px) {
+  .grocery-page-wrapper {
+    padding: 1rem 0.65rem 3rem !important;
+  }
+
+  .grocery-hero-card {
+    padding: 1.5rem 1.25rem !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .grocery-hero-actions {
+    width: 100%;
+    flex-direction: column !important;
+  }
+
+  .grocery-hero-actions button,
+  .grocery-hero-actions a {
+    width: 100% !important;
+    justify-content: center;
+  }
+
+  .progress-stats-grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+
+  .grocery-item-row {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 0.65rem !important;
+    padding: 0.85rem !important;
+  }
+
+  .item-left {
+    width: 100%;
+  }
+
+  .item-right-actions {
+    width: 100%;
+    justify-content: space-between !important;
+    border-top: 1px dashed #E2E8F0;
+    padding-top: 0.5rem;
+  }
+
+  .shopping-apps-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .shopping-apps-header {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 0.75rem !important;
+  }
+
+  .btn-copy-list {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 375px) {
+  .progress-stats-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .category-header {
+    padding: 0.75rem 0.85rem !important;
+  }
+
+  .category-title {
+    font-size: 0.95rem !important;
+  }
+}
+
+/* ── 9. Responsive Food Budget Module ────────────────────────── */
+@media (max-width: 1024px) {
+  .budget-summary-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .budget-page-wrapper {
+    padding: 1rem 0.65rem 3rem !important;
+  }
+
+  .budget-hero-card {
+    padding: 1.5rem 1.25rem !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .budget-summary-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .period-selector-row {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0.75rem !important;
+  }
+
+  .period-buttons-group {
+    width: 100%;
+    display: flex;
+  }
+
+  .btn-period-toggle {
+    flex: 1;
+    text-align: center;
+  }
+
+  .budget-card-box {
+    padding: 1.25rem 1rem !important;
+  }
+
+  .budget-charts-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .expense-table-wrap {
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+    width: 100%;
+  }
+
+  .expense-form-row {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .expense-form-row .input-group,
+  .expense-form-row button {
+    width: 100% !important;
+  }
+}
+
+/* ── 10. Responsive Cooking Assistant ────────────────────────── */
+@media (max-width: 767px) {
+  .cooking-assistant-wrapper {
+    padding: 1rem 0.65rem 3rem !important;
+  }
+
+  .assistant-nav-bar {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 0.65rem !important;
+  }
+
+  .assistant-hero-card {
+    flex-direction: column !important;
+  }
+
+  .assistant-hero-img-box {
+    width: 100% !important;
+    height: 200px !important;
+  }
+
+  .assistant-hero-content {
+    padding: 1.25rem 1rem !important;
+  }
+
+  .assistant-tabs-bar {
+    display: flex !important;
+    overflow-x: auto !important;
+    flex-wrap: nowrap !important;
+    gap: 0.4rem !important;
+    padding-bottom: 0.5rem !important;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .assistant-tab-btn {
+    white-space: nowrap !important;
+    padding: 0.6rem 0.9rem !important;
+    font-size: 0.85rem !important;
+    flex-shrink: 0;
+  }
+
+  .assistant-hero-actions {
+    width: 100%;
+  }
+
+  .btn-launch-guide {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+  }
+}
+
+/* ── 11. Responsive Profile Management ───────────────────────── */
+@media (max-width: 900px) {
+  .profile-container {
+    padding: 1.5rem 1rem !important;
+  }
+
+  .profile-form-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .profile-hero-card {
+    flex-direction: column !important;
+    text-align: center !important;
+    align-items: center !important;
+  }
+
+  .profile-actions-bar {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .profile-actions-bar button {
+    width: 100% !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-card {
+    padding: 1.25rem 1rem !important;
+  }
+
+  .profile-chips-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media (max-width: 375px) {
+  .profile-chips-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ── 12. Responsive Admin Control Center ─────────────────────── */
+@media (max-width: 1024px) {
+  .admin-layout {
+    flex-direction: column !important;
+  }
+
+  .admin-sidebar {
+    width: 100% !important;
+    padding: 1rem 1.25rem !important;
+  }
+
+  .admin-nav-menu {
+    flex-direction: row !important;
+    overflow-x: auto !important;
+    flex-wrap: nowrap !important;
+    gap: 0.5rem !important;
+    padding-bottom: 0.5rem !important;
+  }
+
+  .admin-nav-item {
+    white-space: nowrap !important;
+    padding: 0.55rem 0.85rem !important;
+    width: auto !important;
+  }
+
+  .admin-main-content {
+    padding: 1.5rem 1rem !important;
+  }
+
+  .admin-stats-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .admin-table-container {
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+    width: 100%;
+  }
+
+  .admin-table {
+    min-width: 650px;
+  }
+}
+
+@media (max-width: 767px) {
+  .admin-stats-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .admin-header-row {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+
+  .admin-modal-container {
+    max-width: 95vw !important;
+    max-height: 92vh !important;
+    margin: 0.5rem !important;
+  }
+
+  .admin-modal-header {
+    padding: 1.25rem 1rem !important;
+  }
+
+  .admin-modal-body {
+    padding: 1rem 0.85rem !important;
+  }
+
+  .profile-metrics-grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+}
+
+@media (max-width: 375px) {
+  .profile-metrics-grid {
+    grid-template-columns: 1fr !important;
+  }
+}

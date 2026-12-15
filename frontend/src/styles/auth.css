@@ -1,0 +1,359 @@
+/* ==============================================================
+   MealMate Authentication Pages (Login & Register)
+   Theme: Natural Green, White, and Warm Cream
+   ============================================================== */
+
+.auth-page-wrapper {
+  min-height: calc(100vh - 72px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5rem 1.25rem;
+  background: radial-gradient(circle at 10% 20%, rgba(22, 163, 74, 0.06) 0%, rgba(250, 247, 242, 1) 90%);
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 1080px;
+  background-color: #ffffff;
+  border: 1px solid var(--color-cream-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-xl);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  margin: 0 auto;
+}
+
+/* --------------------------------------------------
+   Left Panel: Visuals & Illustrations
+   -------------------------------------------------- */
+.auth-visual-panel {
+  background: linear-gradient(135deg, #F0FDF4 0%, #FAF7F2 100%);
+  border-right: 1px solid var(--color-cream-border);
+  padding: 3rem 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-visual-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  text-align: left;
+}
+
+.badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #ffffff;
+  border: 1px solid var(--color-primary-border);
+  color: var(--color-primary);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.35rem 0.85rem;
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-sm);
+  align-self: flex-start;
+}
+
+.visual-heading {
+  font-size: 2rem;
+  line-height: 1.25;
+  color: var(--color-text-title);
+  font-weight: 800;
+}
+
+.highlight-text {
+  color: var(--color-primary);
+  position: relative;
+}
+
+.visual-subtext {
+  font-size: 0.98rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+.visual-illustration-wrap {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.food-hero-img {
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+  filter: drop-shadow(0 15px 25px rgba(22, 163, 74, 0.12));
+  transition: transform 0.4s ease;
+}
+
+.food-hero-img:hover {
+  transform: translateY(-4px) scale(1.02);
+}
+
+/* --------------------------------------------------
+   Right Panel: Form
+   -------------------------------------------------- */
+.auth-form-panel {
+  padding: 3rem 2.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #ffffff;
+}
+
+.auth-form-card {
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+.form-header {
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.form-brand-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.85rem;
+}
+
+.badge-logo {
+  width: 28px;
+  height: 28px;
+}
+
+.badge-title {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: var(--color-primary);
+}
+
+.form-title {
+  font-size: 1.85rem;
+  color: var(--color-text-title);
+  margin-bottom: 0.35rem;
+  letter-spacing: -0.02em;
+}
+
+.form-subtitle {
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+}
+
+/* --------------------------------------------------
+   Alert Banners
+   -------------------------------------------------- */
+.alert-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-md);
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.4;
+  animation: slideDown 0.25s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.alert-danger {
+  background-color: var(--color-danger-bg);
+  border: 1px solid var(--color-danger-border);
+  color: #B91C1C;
+}
+
+.alert-success {
+  background-color: var(--color-success-bg);
+  border: 1px solid var(--color-success-border);
+  color: var(--color-primary);
+}
+
+.alert-icon {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* --------------------------------------------------
+   Auth Form & Footer Links
+   -------------------------------------------------- */
+.auth-form {
+  margin-bottom: 1.5rem;
+}
+
+.form-footer-link {
+  text-align: center;
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-cream-border);
+}
+
+.link-highlight {
+  color: var(--color-primary);
+  font-weight: 700;
+  margin-left: 0.25rem;
+}
+
+.link-highlight:hover {
+  text-decoration: underline;
+}
+
+/* --------------------------------------------------
+   Responsive Breakpoints (Desktop, Tablet, Mobile)
+   -------------------------------------------------- */
+@media (max-width: 960px) {
+  .auth-container {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+  }
+
+  .auth-visual-panel {
+    border-right: none;
+    border-bottom: 1px solid var(--color-cream-border);
+    padding: 2.25rem 2rem;
+  }
+
+  .visual-illustration-wrap {
+    display: none; /* Hide large graphic on mobile to keep focus on signup */
+  }
+
+  .visual-heading {
+    font-size: 1.6rem;
+  }
+
+  .auth-form-panel {
+    padding: 2.25rem 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-page-wrapper {
+    padding: 1.25rem 0.85rem;
+  }
+
+  .auth-form-panel {
+    padding: 1.75rem 1.25rem;
+  }
+
+  .form-title {
+    font-size: 1.5rem;
+  }
+
+  .visual-heading {
+    font-size: 1.35rem;
+  }
+}
+
+/* --------------------------------------------------
+   Google Authentication & Visual Divider
+   -------------------------------------------------- */
+.auth-divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 1.25rem 0;
+  color: #94A3B8;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.auth-divider span {
+  padding: 0 0.85rem;
+}
+
+.btn-google-branded {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  background-color: #ffffff;
+  border: 1px solid #CBD5E1;
+  border-radius: var(--radius-md, 8px);
+  padding: 0.75rem 1rem;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1E293B;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  transition: all 0.2s ease;
+  min-height: 44px;
+}
+
+.btn-google-branded:hover {
+  background-color: #F8FAFC;
+  border-color: #94A3B8;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transform: translateY(-1px);
+}
+
+.btn-google-branded:active {
+  transform: translateY(0);
+}
+
+.google-gis-target {
+  width: 100%;
+  margin: 0.35rem 0;
+}
+
+.google-gis-target > div {
+  width: 100% !important;
+}
+
+/* Account Linking Box */
+.account-linking-box {
+  background: #F0FDF4;
+  border: 1.5px solid #86EFAC;
+  border-radius: var(--radius-md, 8px);
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+  animation: slideDown 0.25s ease-out;
+}
+
+.account-linking-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #166534;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.4rem;
+}
+
+.account-linking-desc {
+  font-size: 0.88rem;
+  color: #15803D;
+  line-height: 1.45;
+  margin-bottom: 1rem;
+}

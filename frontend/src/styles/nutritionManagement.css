@@ -1,0 +1,550 @@
+/* =====================================================
+   MealMate – Day 10: Advanced Nutrition Management Styles
+   Theme: Natural Green & Cream (#2E7D32, #F9FBF7)
+   ===================================================== */
+
+.nutrition-page {
+  min-height: 100vh;
+  background-color: var(--color-cream-bg, #F9FBF7);
+  font-family: var(--font-primary, 'Segoe UI', system-ui, sans-serif);
+  padding-bottom: 60px;
+}
+
+.nutrition-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 20px;
+}
+
+/* ── Top Bar & Date Selector ── */
+.nutrition-top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.nutrition-date-picker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  padding: 6px 14px;
+  border-radius: 12px;
+  border: 1px solid #C8E6C9;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+.nutrition-date-picker input[type="date"] {
+  border: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #2D3748;
+  outline: none;
+  cursor: pointer;
+  background: transparent;
+}
+
+.btn-nav-date {
+  background: none;
+  border: 1px solid #C8E6C9;
+  border-radius: 8px;
+  padding: 4px 10px;
+  color: #2E7D32;
+  cursor: pointer;
+  font-weight: 700;
+  transition: all 0.15s;
+}
+
+.btn-nav-date:hover {
+  background: #E8F5E9;
+}
+
+/* ── Hero Banner ── */
+.nutrition-hero {
+  background: linear-gradient(135deg, #1B5E20 0%, #2E7D32 60%, #388E3C 100%);
+  border-radius: 16px;
+  padding: 30px 36px;
+  color: #ffffff;
+  margin-bottom: 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.nutrition-hero-content h1 {
+  margin: 0 0 6px;
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.nutrition-hero-content p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #E8F5E9;
+  max-width: 650px;
+  line-height: 1.45;
+}
+
+.nutrition-hero-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-nutrition-goals {
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 9px 16px;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  backdrop-filter: blur(4px);
+  transition: background 0.15s;
+}
+
+.btn-nutrition-goals:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* ── Section Cards ── */
+.nutrition-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 24px;
+  border: 1px solid #E8F5E9;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.nutrition-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #F0F4F0;
+  padding-bottom: 12px;
+}
+
+.nutrition-card-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #2E7D32;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ── Macronutrient Progress Grid ── */
+.macro-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.macro-status-card {
+  background: #F9FBF7;
+  border: 1px solid #C8E6C9;
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.macro-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.macro-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #4A5568;
+  text-transform: uppercase;
+}
+
+.status-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 12px;
+  text-transform: uppercase;
+}
+
+.status-within { background: #E8F5E9; color: #2E7D32; }
+.status-below  { background: #E3F2FD; color: #1976D2; }
+.status-above  { background: #FFF3E0; color: #E65100; }
+.status-nodata { background: #EDF2F7; color: #718096; }
+
+.macro-values-row {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #1A202C;
+  margin-bottom: 2px;
+}
+
+.macro-target-text {
+  font-size: 0.8rem;
+  color: #718096;
+  margin-bottom: 12px;
+}
+
+.macro-meter-track {
+  height: 8px;
+  background: #E2E8F0;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: auto;
+}
+
+.macro-meter-fill {
+  height: 100%;
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.meter-green  { background: #2E7D32; }
+.meter-orange { background: #F57C00; }
+.meter-blue   { background: #1976D2; }
+.meter-purple { background: #7B1FA2; }
+
+/* ── Energy Distribution Bar ── */
+.distribution-bar {
+  display: flex;
+  height: 18px;
+  border-radius: 9px;
+  overflow: hidden;
+  margin: 12px 0 16px;
+  background: #EDF2F7;
+}
+
+.dist-segment {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #ffffff;
+  transition: width 0.4s ease;
+}
+
+.dist-carbs   { background: #2E7D32; }
+.dist-protein { background: #F57C00; }
+.dist-fat     { background: #1976D2; }
+
+.dist-legend {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 0.82rem;
+  color: #4A5568;
+}
+
+.dist-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+/* ── Micronutrient Cards Grid ── */
+.micro-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+}
+
+.micro-card {
+  background: #FAFAFA;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.micro-info h4 {
+  margin: 0 0 2px;
+  font-size: 0.9rem;
+  color: #2D3748;
+}
+
+.micro-info p {
+  margin: 0;
+  font-size: 0.78rem;
+  color: #718096;
+}
+
+.micro-amount {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #2E7D32;
+  text-align: right;
+}
+
+/* ── Food Consumption Logging Form ── */
+.consumption-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.form-group-custom {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group-custom label {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #4A5568;
+}
+
+.form-control-custom {
+  padding: 9px 12px;
+  border: 1px solid #C8E6C9;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  background: #ffffff;
+  outline: none;
+  color: #2D3748;
+}
+
+.form-control-custom:focus {
+  border-color: #2E7D32;
+}
+
+/* ── Meal-Wise Breakdown Cards ── */
+.meal-slot-card {
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  margin-bottom: 14px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.meal-slot-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  background: #F9FBF7;
+  cursor: pointer;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.meal-slot-title {
+  font-weight: 700;
+  font-size: 0.98rem;
+  color: #2D3748;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.meal-slot-stats {
+  display: flex;
+  gap: 14px;
+  font-size: 0.82rem;
+  color: #718096;
+  flex-wrap: wrap;
+}
+
+.meal-slot-body {
+  padding: 16px 18px;
+  border-top: 1px solid #EDF2F7;
+}
+
+.consumed-item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #F7FAFC;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.consumed-item-row:last-child {
+  border-bottom: none;
+}
+
+.item-name-part {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #2D3748;
+}
+
+.item-macro-chips {
+  display: flex;
+  gap: 8px;
+  font-size: 0.78rem;
+  color: #718096;
+}
+
+.btn-item-action {
+  background: none;
+  border: 1px solid #E2E8F0;
+  border-radius: 6px;
+  padding: 3px 8px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  color: #4A5568;
+  transition: all 0.15s;
+}
+
+.btn-item-action.delete {
+  color: #E53E3E;
+  border-color: #FEB2B2;
+}
+
+.btn-item-action.delete:hover {
+  background: #FFF5F5;
+}
+
+/* ── Nutrition Balance Observations ── */
+.balance-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 14px;
+}
+
+.balance-item-card {
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid #E8F5E9;
+  display: flex;
+  gap: 12px;
+}
+
+.balance-item-card.success { background: #E8F5E9; border-color: #C8E6C9; }
+.balance-item-card.info    { background: #E3F2FD; border-color: #BBDEFB; }
+.balance-item-card.warning { background: #FFF3E0; border-color: #FFE0B2; }
+.balance-item-card.neutral { background: #F5F5F5; border-color: #E0E0E0; }
+
+.balance-icon {
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+
+.balance-text h4 {
+  margin: 0 0 4px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #2D3748;
+}
+
+.balance-text p {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #4A5568;
+  line-height: 1.4;
+}
+
+/* ── Recipe Suggestions Grid ── */
+.suggestions-block {
+  margin-bottom: 20px;
+}
+
+.suggestions-block h3 {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #2E7D32;
+  margin: 0 0 6px;
+}
+
+.suggestions-reason {
+  font-size: 0.84rem;
+  color: #718096;
+  margin: 0 0 12px;
+}
+
+.suggested-recipes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+}
+
+.suggested-recipe-card {
+  background: #F9FBF7;
+  border: 1px solid #C8E6C9;
+  border-radius: 10px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+.suggested-recipe-name {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #2D3748;
+  margin-bottom: 4px;
+}
+
+.suggested-recipe-meta {
+  font-size: 0.78rem;
+  color: #718096;
+  margin-bottom: 10px;
+}
+
+/* ── Modal Dialog ── */
+.nutrition-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.nutrition-modal {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 28px;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.nutrition-modal h2 {
+  margin: 0 0 14px;
+  font-size: 1.2rem;
+  color: #2E7D32;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .nutrition-hero {
+    padding: 22px;
+  }
+  .nutrition-top-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .macro-cards-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
